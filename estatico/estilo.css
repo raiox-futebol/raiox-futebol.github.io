@@ -1,0 +1,150 @@
+/* Estilo do site do Raio-X. As cores e fontes vêm como variáveis CSS do base.html (gerador_de_pagina/identidade.py).
+   Cabeçalho na superfície "filme" (escura); conteúdo na superfície "laudo" (clara), como no sistema visual. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--laudo-fundo);
+  color: var(--laudo-texto-secundario);
+  font-family: var(--fonte-texto);
+  font-size: 17px;
+  line-height: 1.55;
+  font-variant-numeric: tabular-nums;
+}
+
+a { color: var(--laudo-destaque-texto); }
+strong { color: var(--laudo-texto); font-weight: 600; }
+h1, h2, h3 { color: var(--laudo-texto); line-height: 1.2; }
+h2 { font-size: 1.6rem; font-weight: 600; margin: 3rem 0 1rem; padding-top: 1rem; border-top: 1px solid var(--laudo-linha); }
+h3 { font-size: 1.15rem; font-weight: 600; margin: 2rem 0 .75rem; }
+
+.alerta { color: var(--cor-alerta); }
+.sub { font-family: var(--fonte-mono); font-size: .75rem; font-weight: 400; color: var(--laudo-apoio); }
+
+/* ------------------------------------------------------------ cabeçalho (filme) */
+
+.topo { background: var(--filme-fundo); color: var(--filme-texto-secundario); }
+.topo strong { color: var(--filme-texto); }
+
+.topo-conteudo {
+  max-width: 1080px; margin: 0 auto; padding: .9rem 1.25rem;
+  display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; align-items: center;
+  border-bottom: 1px solid var(--filme-linha);
+  font-family: var(--fonte-mono); font-size: .8rem; letter-spacing: .02em;
+}
+.marca { color: var(--filme-apoio); text-decoration: none; display: inline-flex; align-items: center; gap: .6rem; }
+.carimbo { display: block; width: 40px; height: 40px; flex: none; }
+.marca strong { color: var(--filme-texto-secundario); font-weight: 600; }
+.topo nav { display: flex; gap: 1.25rem; }
+.topo nav a { color: var(--filme-apoio); text-decoration: none; }
+.topo nav a:hover, .topo nav a[aria-current="page"] { color: var(--filme-destaque-texto); }
+
+.destaque { max-width: 1080px; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
+.destaque h1 { color: var(--filme-texto); font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 700; margin: 0 0 1rem; max-width: 22ch; }
+.destaque p { font-size: 1.15rem; max-width: 60ch; margin: 0; }
+/* página inicial: carimbo grande à esquerda do título (só nela) */
+.destaque-inicial { display: flex; align-items: center; gap: 1.75rem; }
+.destaque-inicial h1 { max-width: none; }
+.carimbo-grande { display: block; width: 140px; height: 140px; flex: none; }
+.destaque .alerta { color: #F0553A; } /* alerta na superfície filme */
+.destaque a { color: var(--filme-destaque-texto); }
+.voltar { font-family: var(--fonte-mono); font-size: .8rem; margin: 0 0 1rem !important; }
+
+/* ------------------------------------------------------------ conteúdo (laudo) */
+
+main { max-width: 1080px; margin: 0 auto; padding: 1rem 1.25rem 4rem; }
+main > section > p { max-width: 70ch; }
+
+.sumario {
+  display: flex; flex-wrap: wrap; gap: .5rem 1.25rem; margin: 1.5rem 0 0;
+  font-family: var(--fonte-mono); font-size: .8rem;
+}
+
+/* cartões da página inicial */
+.cartoes { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+.cartao {
+  display: block; padding: 1.25rem 1.5rem; background: #fff; border: 1px solid var(--laudo-linha); border-radius: 6px;
+  color: inherit; text-decoration: none;
+}
+.cartao:hover { border-color: var(--laudo-destaque-texto); }
+.cartao h2 { margin: .25rem 0 .5rem; padding: 0; border: 0; font-size: 1.3rem; }
+.cartao p { margin: 0; }
+.etiqueta { font-family: var(--fonte-mono); font-size: .75rem; color: var(--laudo-apoio); }
+
+/* ------------------------------------------------------------ gráficos */
+
+.grafico { margin: 1.5rem 0; }
+.grafico-area { width: 100%; min-height: 2rem; }
+.grafico-area .vega-embed { width: 100%; }
+.grafico figcaption { font-family: var(--fonte-mono); font-size: .75rem; color: var(--laudo-apoio); margin-top: .5rem; }
+
+.trio { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; }
+.indicador { text-align: center; }
+.indicador .grafico { margin: 0; }
+.grafico-pizza .grafico-area { display: flex; justify-content: center; min-height: 150px; }
+.indicador-numero { font-size: 2.2rem; font-weight: 700; margin: .25rem 0 0; line-height: 1; }
+.indicador-rotulo { margin: .25rem 0 0; color: var(--laudo-texto); font-weight: 500; }
+
+/* ------------------------------------------------------------ tabelas */
+
+.tabela-rolavel { overflow-x: auto; margin: 1rem 0 1.5rem; border: 1px solid var(--laudo-linha); border-radius: 6px; background: #fff; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; }
+th, td { padding: .55rem .8rem; text-align: left; border-bottom: 1px solid var(--laudo-linha); vertical-align: top; }
+thead th {
+  font-family: var(--fonte-mono); font-size: .75rem; font-weight: 500; color: var(--laudo-apoio);
+  text-transform: uppercase; letter-spacing: .03em; background: var(--laudo-fundo);
+  position: sticky; top: 0;
+}
+thead th .sub { text-transform: none; }
+tbody th { font-weight: 500; color: var(--laudo-texto); white-space: nowrap; }
+tbody tr:last-child th, tbody tr:last-child td { border-bottom: 0; }
+tfoot th, tfoot td { font-weight: 700; color: var(--laudo-texto); border-top: 2px solid var(--laudo-linha); border-bottom: 0; }
+.num { text-align: right; white-space: nowrap; }
+.pct { color: var(--laudo-apoio); }
+
+/* acervo jogo a jogo */
+.acervo tbody th a { color: var(--laudo-texto); text-decoration: none; }
+.acervo tbody th a:hover { color: var(--laudo-destaque-texto); text-decoration: underline; }
+.acervo tbody th .sub { display: block; white-space: normal; }
+.acervo tbody th { white-space: normal; min-width: 14rem; }
+.doc { white-space: nowrap; }
+.sumario strong { color: var(--laudo-destaque-texto); }
+
+/* barra fina proporcional dentro da célula (--p = porcentagem) */
+.barra { display: block; height: 3px; margin-top: .3rem; background: var(--laudo-vazio); border-radius: 2px; }
+.barra::before { content: ""; display: block; height: 100%; width: var(--p); background: var(--cor-alerta); border-radius: 2px; }
+
+/* competições */
+h4 { font-size: .95rem; font-weight: 600; color: var(--laudo-texto); margin: 1.25rem 0 .25rem; }
+.fases { padding-left: 1.2rem; max-width: 75ch; }
+.fases li { margin: .35rem 0; }
+.nota { font-size: .9rem; color: var(--laudo-apoio); max-width: 75ch; }
+.grafico-largo .grafico-area { max-width: 760px; }
+.classificacao tr.avancou th, .classificacao tr.avancou td { background: #E7F2F8; }
+.avancou-legenda { background: #E7F2F8; padding: 0 .3rem; border-radius: 3px; color: var(--laudo-texto); }
+.confrontos th { white-space: normal; min-width: 16rem; font-weight: 400; }
+.confrontos .vencedor { font-weight: 700; color: var(--laudo-texto); }
+.confrontos .sub { display: inline; }
+.confrontos th > .sub:last-child { display: block; }
+.jogo { display: block; white-space: nowrap; }
+
+/* ------------------------------------------------------------ rodapé */
+
+.rodape {
+  border-top: 1px solid var(--laudo-linha); padding: 1.5rem 1.25rem;
+  font-family: var(--fonte-mono); font-size: .75rem; color: var(--laudo-apoio);
+}
+.rodape-conteudo {
+  max-width: 1080px; margin: 0 auto;
+  display: flex; justify-content: space-between; align-items: center; gap: 1.5rem;
+}
+.carimbo-rodape { display: block; width: 64px; height: 64px; flex: none; }
+.rodape p { margin: .25rem 0; }
+
+@media (max-width: 600px) {
+  body { font-size: 16px; }
+  .destaque-inicial { gap: 1rem; }
+  .carimbo-grande { width: 88px; height: 88px; }
+  th, td { padding: .45rem .55rem; }
+}
