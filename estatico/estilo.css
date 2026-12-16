@@ -27,6 +27,31 @@ h3 { font-size: 1.15rem; font-weight: 600; margin: 2rem 0 .75rem; }
 .topo { background: var(--filme-fundo); color: var(--filme-texto-secundario); }
 .topo strong { color: var(--filme-texto); }
 
+/* faixa das edições (página da edição), abaixo da azul: botões para os outros anos da competição */
+.faixa-edicoes { background: var(--laudo-vazio); border-bottom: 1px solid var(--laudo-linha); }
+.faixa-edicoes div {
+  max-width: 1080px; margin: 0 auto; padding: .6rem 1.25rem;
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: .4rem .5rem;
+  font-family: var(--fonte-mono); font-size: .8rem; color: var(--laudo-texto-secundario);
+}
+.faixa-edicoes span { margin-right: .25rem; }
+.botao-ano {
+  display: inline-block; padding: .25rem .7rem; border: 1px solid var(--laudo-apoio); border-radius: 999px;
+  color: var(--laudo-texto); text-decoration: none; background: #fff;
+}
+a.botao-ano:hover { border-color: var(--laudo-destaque-texto); color: var(--laudo-destaque-texto); }
+.faixa-edicoes strong.botao-ano { background: var(--laudo-texto); border-color: var(--laudo-texto); color: #fff; font-weight: 600; }
+
+/* faixa fina das redes sociais, acima do menu, centralizada */
+/* faixa das redes sociais: azul da identidade, em contraste com o cabeçalho escuro */
+.faixa-redes { background: var(--cor-contraste); }
+.faixa-redes p {
+  max-width: 1080px; margin: 0 auto; padding: .3rem 1.25rem; text-align: center;
+  font-family: var(--fonte-mono); font-size: .75rem; letter-spacing: .02em; color: #fff;
+}
+.faixa-redes a { color: #fff; text-decoration: none; }
+.faixa-redes a:hover { text-decoration: underline; }
+
 .topo-conteudo {
   max-width: 1080px; margin: 0 auto; padding: .9rem 1.25rem;
   display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; align-items: center;
@@ -36,9 +61,9 @@ h3 { font-size: 1.15rem; font-weight: 600; margin: 2rem 0 .75rem; }
 .marca { color: var(--filme-apoio); text-decoration: none; display: inline-flex; align-items: center; gap: .6rem; }
 .carimbo { display: block; width: 40px; height: 40px; flex: none; }
 .marca strong { color: var(--filme-texto-secundario); font-weight: 600; }
-.topo nav { display: flex; gap: 1.25rem; }
-.topo nav a { color: var(--filme-apoio); text-decoration: none; }
-.topo nav a:hover, .topo nav a[aria-current="page"] { color: var(--filme-destaque-texto); }
+.topo-conteudo nav { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; }
+.topo-conteudo nav a { color: var(--filme-apoio); text-decoration: none; }
+.topo-conteudo nav a:hover, .topo-conteudo nav a[aria-current="page"] { color: var(--filme-destaque-texto); }
 
 .destaque { max-width: 1080px; margin: 0 auto; padding: 2.5rem 1.25rem 3rem; }
 .destaque h1 { color: var(--filme-texto); font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 700; margin: 0 0 1rem; max-width: 22ch; }
@@ -49,6 +74,13 @@ h3 { font-size: 1.15rem; font-weight: 600; margin: 2rem 0 .75rem; }
 .carimbo-grande { display: block; width: 140px; height: 140px; flex: none; }
 .destaque .alerta { color: #F0553A; } /* alerta na superfície filme */
 .destaque a { color: var(--filme-destaque-texto); }
+/* faixa do recorte de temporadas, na divisa entre o cabeçalho (filme) e o conteúdo (laudo) */
+/* botão no subtítulo (superfície filme) */
+.destaque a.botao {
+  display: inline-block; padding: .5rem 1rem; border: 1px solid var(--filme-destaque-texto); border-radius: 6px;
+  font-family: var(--fonte-mono); font-size: .9rem; text-decoration: none;
+}
+.destaque a.botao:hover { background: var(--filme-destaque-texto); color: var(--filme-fundo); }
 .voltar { font-family: var(--fonte-mono); font-size: .8rem; margin: 0 0 1rem !important; }
 
 /* ------------------------------------------------------------ conteúdo (laudo) */
@@ -69,6 +101,19 @@ main > section > p { max-width: 70ch; }
 }
 .cartao:hover { border-color: var(--laudo-destaque-texto); }
 .cartao h2 { margin: .25rem 0 .5rem; padding: 0; border: 0; font-size: 1.3rem; }
+ul.cartoes { list-style: none; padding: 0; }
+/* página de competições: seção por competição (título leva à competição) e um cartão por edição (leva à edição) */
+.titulo-competicao a { color: var(--laudo-texto); text-decoration-color: var(--laudo-linha); }
+.titulo-competicao a:hover { color: var(--laudo-destaque-texto); }
+.cartoes-de-edicao {
+  list-style: none; padding: 0; margin: .25rem 0 1.5rem;
+  display: flex; flex-wrap: wrap; gap: .4rem;
+}
+.cartoes-de-edicao .cartao {
+  padding: .25rem .7rem; font-family: var(--fonte-mono); font-size: .85rem; font-weight: 400;
+  color: var(--laudo-texto-secundario); border-radius: 4px;
+}
+.cartao h3 { margin: .25rem 0 .5rem; font-size: 1.2rem; }
 .cartao p { margin: 0; }
 .etiqueta { font-family: var(--fonte-mono); font-size: .75rem; color: var(--laudo-apoio); }
 
@@ -109,6 +154,11 @@ tfoot th, tfoot td { font-weight: 700; color: var(--laudo-texto); border-top: 2p
 .acervo tbody th .sub { display: block; white-space: normal; }
 .acervo tbody th { white-space: normal; min-width: 14rem; }
 .doc { white-space: nowrap; }
+/* colunas de súmula, boletim e relatório com a mesma largura */
+.tabela-documentos .col-doc { width: 22%; }
+.acervo .col-doc { width: 10.5rem; }
+/* temporada que a CBF não publica (gera_site.TEMPORADAS_NAO_PUBLICADAS): cartão vermelho a 50% no lugar das colunas */
+.cartao-nao-publicada { background: color-mix(in srgb, var(--cor-alerta) 50%, transparent); border-radius: 4px; padding: .5rem .75rem; font-size: .85rem; }
 .sumario strong { color: var(--laudo-destaque-texto); }
 
 /* barra fina proporcional dentro da célula (--p = porcentagem) */
@@ -129,22 +179,92 @@ h4 { font-size: .95rem; font-weight: 600; color: var(--laudo-texto); margin: 1.2
 .confrontos th > .sub:last-child { display: block; }
 .jogo { display: block; white-space: nowrap; }
 
+/* duas colunas no computador, uma no celular */
+.lado-a-lado { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; align-items: start; }
+.lado-a-lado h3 { margin-top: .5rem; }
+.motivos td:first-child { min-width: 20rem; white-space: normal; }
+
+/* bloco de incompletude de súmulas: linha de texto (título à esquerda, recorte à direita) e, embaixo,
+   a faixa das temporadas na largura da página */
+.incompletude {
+  display: flex; flex-wrap: wrap; align-items: center; gap: .5rem;
+  margin: 1.5rem 0 0; padding: .75rem 0; border-top: 1px solid var(--laudo-linha); border-bottom: 1px solid var(--laudo-linha);
+}
+.incompletude-texto {
+  flex: 1 1 100%; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: .25rem 2rem;
+}
+.incompletude h2 { font-size: 1rem; margin: 0; padding: 0; border: 0; }
+.incompletude p { margin: 0; font-size: .8rem; color: var(--laudo-apoio); }
+/* faixa por temporada: trechos de largura igual, ano pequeno em cima */
+.incompletude-anos { flex: 1 1 100%; list-style: none; padding: 0; margin: .25rem 0 0; display: flex; gap: 3px; }
+.incompletude-anos li { flex: 1 1 0; min-width: 0; }
+.incompletude-ano { display: block; font-family: var(--fonte-mono); font-size: .65rem; color: var(--laudo-apoio); text-align: center; }
+.incompletude-barra { display: block; height: 10px; border: 1px solid var(--laudo-linha); border-radius: 2px; overflow: hidden; }
+.incompletude-barra::before { content: ""; display: block; height: 100%; width: var(--p); background: var(--cor-alerta); }
+
+/* totais das páginas de competições */
+.totais {
+  list-style: none; padding: 0; margin: 1rem 0;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .75rem;
+}
+.totais li { background: #fff; border: 1px solid var(--laudo-linha); border-radius: 6px; padding: .75rem 1rem; }
+.totais strong { display: block; font-size: 1.6rem; font-weight: 700; line-height: 1.1; }
+.totais span { font-family: var(--fonte-mono); font-size: .75rem; color: var(--laudo-apoio); }
+
+/* páginas de listas (estádios, jogadoras, comissão, arbitragem) */
+.lista-de-nomes { list-style: none; padding: 0; margin: .5rem 0 1.5rem; columns: 3 15rem; column-gap: 2rem; }
+.lista-de-nomes li { break-inside: avoid; padding: .15rem 0; color: var(--laudo-texto); }
+.lista-de-nomes .sub { display: block; }
+
+/* clubes */
+.escudo { display: inline-block; flex: none; object-fit: contain; vertical-align: middle; }
+.escudo-vazio {
+  display: inline-flex; align-items: center; justify-content: center; border-radius: 50%;
+  background: var(--laudo-vazio); color: var(--laudo-apoio); font-family: var(--fonte-mono); font-size: .7rem;
+}
+.destaque .escudo-vazio { background: var(--filme-vazio); color: var(--filme-apoio); font-size: 1rem; }
+.destaque-clube { display: flex; align-items: center; gap: 1.5rem; }
+.destaque-clube h1 { margin-bottom: .5rem; }
+.grade-de-clubes { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: .75rem; }
+.grade-de-clubes a {
+  display: flex; align-items: center; gap: .75rem; padding: .6rem .8rem; height: 100%;
+  background: #fff; border: 1px solid var(--laudo-linha); border-radius: 6px; color: inherit; text-decoration: none;
+}
+.grade-de-clubes a:hover { border-color: var(--laudo-destaque-texto); }
+/* mesmo cartão, sem link (estádios ainda não têm página) */
+.grade-de-clubes .cartao-sem-link {
+  display: flex; align-items: center; gap: .75rem; padding: .6rem .8rem; height: 100%;
+  background: #fff; border: 1px solid var(--laudo-linha); border-radius: 6px;
+}
+.icone-estadio { color: var(--laudo-apoio); }
+.grade-de-clubes .sub { display: block; }
+h2 .sub { font-size: .8rem; margin-left: .5rem; }
+.link-clube { color: inherit; text-decoration-color: var(--laudo-linha); }
+.link-clube:hover { color: var(--laudo-destaque-texto); }
+.edicao-jogos { margin: .5rem 0; }
+.edicao-jogos summary { cursor: pointer; font-weight: 600; color: var(--laudo-texto); padding: .4rem 0; }
+.edicao-jogos summary .sub { margin-left: .5rem; }
+
 /* ------------------------------------------------------------ rodapé */
 
 .rodape {
   border-top: 1px solid var(--laudo-linha); padding: 1.5rem 1.25rem;
-  font-family: var(--fonte-mono); font-size: .75rem; color: var(--laudo-apoio);
+  font-family: var(--fonte-mono); font-size: .85rem; color: var(--laudo-apoio);
 }
-.rodape-conteudo {
-  max-width: 1080px; margin: 0 auto;
-  display: flex; justify-content: space-between; align-items: center; gap: 1.5rem;
-}
-.carimbo-rodape { display: block; width: 64px; height: 64px; flex: none; }
-.rodape p { margin: .25rem 0; }
+.rodape-conteudo { max-width: 1080px; margin: 0 auto; }
 
 @media (max-width: 600px) {
   body { font-size: 16px; }
   .destaque-inicial { gap: 1rem; }
   .carimbo-grande { width: 88px; height: 88px; }
+  .destaque-clube { gap: 1rem; }
   th, td { padding: .45rem .55rem; }
 }
+
+/* ranking (macro tabela_ranking): rótulo da linha e três colunas iguais */
+.tabela-ranking { table-layout: fixed; width: 100%; font-size: calc(.95rem - 2px); } /* 2px menor que as outras tabelas */
+.tabela-ranking th[scope="row"] { width: 22%; }
+.tabela-ranking td { vertical-align: top; }
+.tabela-ranking strong { display: block; }
+.tabela-ranking .sub { display: block; font-size: calc(.75rem - 2px); }
+.ranking-posicao { font-family: var(--fonte-mono); font-size: .75rem; color: var(--laudo-apoio); }
