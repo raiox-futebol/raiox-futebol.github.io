@@ -27,20 +27,24 @@ h3 { font-size: 1.15rem; font-weight: 600; margin: 2rem 0 .75rem; }
 .topo { background: var(--filme-fundo); color: var(--filme-texto-secundario); }
 .topo strong { color: var(--filme-texto); }
 
-/* faixa das edições (página da edição), abaixo da azul: botões para os outros anos da competição */
-.faixa-edicoes { background: var(--laudo-vazio); border-bottom: 1px solid var(--laudo-linha); }
+/* faixa das edições (páginas da competição e da edição), abaixo do título: botões para os anos da competição.
+   Fundo na cor da categoria (classe categoria-* na faixa); botões no formato dos cartões de ano da página
+   Competições (retângulo de cantos pouco arredondados), preenchidos na cor da categoria com o número branco em
+   negrito; o ano da página atual em branco com o número na cor da categoria. O número tem o tamanho do texto. */
+.faixa-edicoes { background: var(--cor-categoria, var(--laudo-texto-secundario)); }
 .faixa-edicoes div {
   max-width: 1080px; margin: 0 auto; padding: .6rem 1.25rem;
-  display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: .4rem .5rem;
-  font-family: var(--fonte-mono); font-size: .8rem; color: var(--laudo-texto-secundario);
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: .4rem;
+  font-family: var(--fonte-mono); font-size: .8rem; color: #fff;
 }
-.faixa-edicoes span { margin-right: .25rem; }
+.faixa-edicoes span { margin-right: .35rem; }
 .botao-ano {
-  display: inline-block; padding: .25rem .7rem; border: 1px solid var(--laudo-apoio); border-radius: 999px;
-  color: var(--laudo-texto); text-decoration: none; background: #fff;
+  display: inline-block; padding: .2rem .65rem; border: 1px solid rgba(255, 255, 255, .55); border-radius: 4px;
+  font-family: var(--fonte-mono); font-size: .8rem; font-weight: 600; color: #fff; text-decoration: none;
+  background: var(--cor-categoria, var(--laudo-texto-secundario));
 }
-a.botao-ano:hover { border-color: var(--laudo-destaque-texto); color: var(--laudo-destaque-texto); }
-.faixa-edicoes strong.botao-ano { background: var(--laudo-texto); border-color: var(--laudo-texto); color: #fff; font-weight: 600; }
+a.botao-ano:hover { border-color: #fff; }
+.faixa-edicoes strong.botao-ano { background: #fff; border-color: #fff; color: var(--cor-categoria, var(--laudo-texto)); }
 
 /* faixa fina das redes sociais, acima do menu, centralizada */
 /* faixa das redes sociais: azul da identidade, em contraste com o cabeçalho escuro */
@@ -102,14 +106,13 @@ main > section > p { max-width: 70ch; }
 .cartao:hover { border-color: var(--laudo-destaque-texto); }
 .cartao h2 { margin: .25rem 0 .5rem; padding: 0; border: 0; font-size: 1.3rem; }
 ul.cartoes { list-style: none; padding: 0; }
-/* página de competições: seção por competição (título leva à competição) e um cartão por edição (leva à edição) */
-.titulo-competicao a { color: var(--laudo-texto); text-decoration-color: var(--laudo-linha); }
-.titulo-competicao a:hover { color: var(--laudo-destaque-texto); }
+/* página de competições: um cartão por edição (leva à edição) */
 .cartoes-de-edicao {
   list-style: none; padding: 0; margin: .25rem 0 1.5rem;
   display: flex; flex-wrap: wrap; gap: .4rem;
 }
 .cartoes-de-edicao .cartao {
+  border-color: var(--cor-categoria, var(--laudo-linha));
   padding: .25rem .7rem; font-family: var(--fonte-mono); font-size: .85rem; font-weight: 400;
   color: var(--laudo-texto-secundario); border-radius: 4px;
 }
@@ -171,8 +174,9 @@ h4 { font-size: .95rem; font-weight: 600; color: var(--laudo-texto); margin: 1.2
 .fases li { margin: .35rem 0; }
 .nota { font-size: .9rem; color: var(--laudo-apoio); max-width: 75ch; }
 .grafico-largo .grafico-area { max-width: 760px; }
-.classificacao tr.avancou th, .classificacao tr.avancou td { background: #E7F2F8; }
-.avancou-legenda { background: #E7F2F8; padding: 0 .3rem; border-radius: 3px; color: var(--laudo-texto); }
+/* quem avançou de fase: o tom claro da cor da categoria (azul claro fora de uma seção de categoria) */
+.classificacao tr.avancou th, .classificacao tr.avancou td { background: color-mix(in srgb, var(--cor-categoria, var(--cor-contraste)) 12%, #fff); }
+.avancou-legenda { background: color-mix(in srgb, var(--cor-categoria, var(--cor-contraste)) 12%, #fff); padding: 0 .3rem; border-radius: 3px; color: var(--laudo-texto); }
 .confrontos th { white-space: normal; min-width: 16rem; font-weight: 400; }
 .confrontos .vencedor { font-weight: 700; color: var(--laudo-texto); }
 .confrontos .sub { display: inline; }
@@ -208,6 +212,13 @@ h4 { font-size: .95rem; font-weight: 600; color: var(--laudo-texto); margin: 1.2
   display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: .75rem;
 }
 .totais li { background: #fff; border: 1px solid var(--laudo-linha); border-radius: 6px; padding: .75rem 1rem; }
+/* totais da página Competições: em grupos de tema, com o fundo no tom claro da cor da categoria */
+.grupo-de-totais { margin-bottom: .75rem; }
+.grupo-de-totais .totais { margin: .25rem 0 0; }
+[class*="categoria-"] .totais li {
+  background: color-mix(in srgb, var(--cor-categoria) 10%, #fff);
+  border-color: color-mix(in srgb, var(--cor-categoria) 30%, #fff);
+}
 .totais strong { display: block; font-size: 1.6rem; font-weight: 700; line-height: 1.1; }
 .totais span { font-family: var(--fonte-mono); font-size: .75rem; color: var(--laudo-apoio); }
 
@@ -268,3 +279,87 @@ h2 .sub { font-size: .8rem; margin-left: .5rem; }
 .tabela-ranking strong { display: block; }
 .tabela-ranking .sub { display: block; font-size: calc(.75rem - 2px); }
 .ranking-posicao { font-family: var(--fonte-mono); font-size: .75rem; color: var(--laudo-apoio); }
+
+/* página do clube (templates/clubes/clube.html) */
+/* título das grandes seções (Geral, Adulto, Base): maior, centralizado e em azul, com um fio grosso acima,
+   para marcar a passagem de uma seção para a outra */
+h2.titulo-de-secao .sub { display: block; margin: .25rem 0 0; font-size: .8rem; }
+h2.titulo-de-secao {
+  font-size: 2.2rem; text-align: center; color: var(--cor-categoria, var(--cor-contraste));
+  margin-top: 4.5rem; padding-top: 1.5rem; border-top: 4px solid var(--cor-categoria, var(--cor-contraste));
+}
+/* cor de cada categoria (as mesmas de graficos.CORES_DAS_CATEGORIAS), nas seções das páginas do clube e Competições:
+   título e fio da seção, fundo claro dos totais e borda dos cartões de ano. Sem categoria (Geral), fica o azul. */
+.categoria-adulto { --cor-categoria: var(--cor-violeta); }
+.categoria-sub20 { --cor-categoria: var(--cor-rosa); }
+.categoria-sub17 { --cor-categoria: var(--cor-ambar); }
+/* locais mais frequentados: três rankings (UF, cidade, estádio) lado a lado; empilham na tela estreita */
+.locais { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; align-items: start; }
+.locais table { width: 100%; }
+.locais .sub { display: block; }
+.edicao-jogos .linha-doc, .edicao-jogos .data-do-jogo span { display: block; }
+.edicao-jogos .data-do-jogo { white-space: nowrap; }
+.edicao-jogos th[scope="row"] .sub { display: block; }
+/* dica dos gráficos (vega-tooltip): texto com quebras de linha, como a da trajetória do clube */
+#vg-tooltip-element { white-space: pre-line; }
+.sem-historico { color: var(--laudo-apoio); font-style: italic; }
+h5 { font-size: .9rem; font-weight: 600; color: var(--laudo-texto); margin: 1rem 0 .25rem; }
+
+/* Geral também é uma categoria: o azul de contraste (o mesmo da navegação) */
+.categoria-geral { --cor-categoria: var(--cor-contraste); }
+
+/* título de bloco dentro de uma seção de categoria (ex.: "Brasileiro A1" em Competições): maior, na cor da
+   categoria, com uma barra à esquerda; os subtítulos do bloco ("Dados gerais", "Edições") seguem h3 comuns */
+h3.titulo-de-bloco {
+  font-size: 1.6rem; font-weight: 700; margin: 3rem 0 1rem; padding: .1rem 0 .1rem .75rem;
+  border-left: 6px solid var(--cor-categoria, var(--cor-contraste));
+}
+h3.titulo-de-bloco a { color: var(--cor-categoria, var(--cor-contraste)); text-decoration: none; }
+h3.titulo-de-bloco a:hover { text-decoration: underline; }
+
+/* página Viz (só em desenvolvimento): amostras de cor */
+.amostras { list-style: none; padding: 0; margin: .5rem 0 1rem; display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; }
+.amostras li { display: flex; align-items: center; gap: .5rem; }
+.amostras .sub { margin-left: .25rem; }
+.amostra { display: inline-block; width: 28px; height: 28px; border-radius: 4px; border: 1px solid var(--laudo-linha); }
+.amostra-categoria { background: var(--cor-categoria); }
+.amostra-ponto { border-radius: 50%; background: var(--cor-categoria); border: 2px solid var(--cor-categoria); width: 18px; height: 18px; }
+.amostra-vazia { background: var(--laudo-fundo); }
+
+/* título de competição ou edição (macro titulo_da_competicao): o nome ("Brasileiro Sub-16") numa linha só, sem
+   quebrar no hífen, e o ano sempre na linha de baixo */
+.destaque h1.titulo-da-competicao { max-width: none; }
+.titulo-da-competicao .nome { white-space: nowrap; }
+.titulo-da-competicao .ano { display: block; }
+/* página Viz: cabeçalho de outra página mostrado como amostra, no meio do conteúdo */
+.amostra-topo { border-radius: 6px; margin: .5rem 0 1rem; }
+/* página da edição: campeão no cabeçalho (🏆: clube) */
+.destaque .campeao { font-size: 1.3rem; color: var(--filme-texto); }
+.destaque .campeao .link-clube { color: var(--filme-texto); text-decoration-color: var(--filme-apoio); }
+/* título de bloco sem link (ex.: UF na lista de Estádios): a cor vem do próprio título */
+h3.titulo-de-bloco { color: var(--cor-categoria, var(--cor-contraste)); }
+h3.titulo-de-bloco .sub { font-size: .8rem; font-weight: 400; margin-left: .5rem; }
+/* grupo recolhido das listas de pessoas reorganizadas: o título de bloco é o próprio "abrir e fechar",
+   com uma seta (▸ fechado, ▾ aberto) à esquerda da barra */
+.grupo-recolhido summary { list-style: none; display: flex; align-items: center; gap: .6rem; }
+.grupo-recolhido summary::-webkit-details-marker { display: none; }
+.grupo-recolhido summary::before { content: "▸"; color: var(--cor-categoria, var(--cor-contraste)); font-size: 1.2rem; }
+.grupo-recolhido[open] summary::before { content: "▾"; }
+.grupo-recolhido summary h3.titulo-de-bloco { margin: .35rem 0; }
+.grupo-recolhido { margin: 0; }
+.grupo-recolhido summary { padding: 0; }
+/* ranking agrupado (Comissão Técnica: duas linhas por posto): coluna do grupo e fio mais forte entre grupos */
+.tabela-ranking-agrupada .ranking-grupo { width: 16%; font-weight: 600; color: var(--laudo-texto); border-right: 1px solid var(--laudo-linha); }
+.tabela-ranking-agrupada th[scope="row"] { width: 14%; font-weight: 400; color: var(--laudo-texto-secundario); }
+.tabela-ranking-agrupada tr.novo-grupo > * { border-top: 2px solid var(--laudo-linha); }
+/* cartões da página principal em destaque: fundo azul de contraste, letras brancas; um tom mais escuro ao passar o mouse */
+.cartoes-inicio .cartao { background: var(--cor-contraste); border-color: var(--cor-contraste); color: #fff; }
+.cartoes-inicio .cartao h2, .cartoes-inicio .cartao p { color: #fff; }
+.cartoes-inicio .cartao .etiqueta { color: rgba(255, 255, 255, .75); }
+.cartoes-inicio .cartao:hover { background: color-mix(in srgb, var(--cor-contraste) 80%, #000); border-color: color-mix(in srgb, var(--cor-contraste) 80%, #000); }
+
+/* páginas individuais (jogadora, comissão, estádio, árbitra): linha de apoio sob o nome e escudo na tabela */
+.apoio-individual { margin: .25rem 0 0; font-family: var(--fonte-mono); color: var(--laudo-apoio); }
+.clube-com-escudo { display: inline-flex; align-items: center; gap: .4rem; }
+/* Elenco do clube: apelido na linha de baixo do nome, menor que o nome e maior que os jogos em campo (.sub) */
+.lista-de-nomes .apelido { display: block; font-size: .875rem; color: var(--laudo-texto); }
