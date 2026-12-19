@@ -1,826 +1,284 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html>
 <head>
-  <meta charset="utf-8">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QZ8F2M42MD"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-QZ8F2M42MD');
-  </script>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Oratorio · Clubes · Raio-X Futebol de Mulheres</title>
-  <meta name="description" content="Trajetória, campanhas, mando, calendário e emissoras do Oratorio nos Brasileiros Femininos">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
-  <style>
-:root {
-  --filme-fundo: #0B1118;
-  --filme-texto: #E8EEF3;
-  --filme-texto-secundario: #C9D3DC;
-  --filme-apoio: #8D9CAA;
-  --filme-linha: #26333F;
-  --filme-vazio: #1C2732;
-  --filme-destaque-texto: #7FD3F5;
-  --laudo-fundo: #F4F6F8;
-  --laudo-texto: #0F1A24;
-  --laudo-texto-secundario: #33424F;
-  --laudo-apoio: #56677A;
-  --laudo-linha: #D6DDE3;
-  --laudo-vazio: #E1E7EC;
-  --laudo-destaque-texto: #0B7FAE;
-  --cor-contraste: #0B7FAE;
-  --cor-alerta: #D9472B;
-  --cor-violeta: #6E4FD8;
-  --cor-ambar: #B7791F;
-  --cor-rosa: #C0407F;
-  --cor-mostarda: #977A0C;
-  --cor-indigo: #4A63D0;
-  --cor-turquesa: #0A8F7F;
-  --fonte-texto: &#39;IBM Plex Sans&#39;, system-ui, sans-serif;
-  --fonte-mono: &#39;IBM Plex Mono&#39;, ui-monospace, monospace;
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Clubes · Raio-X Futebol de Mulheres</title>
+
+<link rel="preload" as="style" href="../_import/estilo.ee9d6818.css">
+<link rel="stylesheet" type="text/css" href="../_import/estilo.ee9d6818.css">
+<link rel="modulepreload" href="../_observablehq/client.32764a53.js">
+<link rel="modulepreload" href="../_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="../_observablehq/stdlib.bff11564.js">
+<link rel="modulepreload" href="../_import/components/pecas.96a8d53e.js">
+<link rel="modulepreload" href="../_import/components/graficos.05c24154.js">
+<link rel="modulepreload" href="../_import/components/formato.8289f1f3.js">
+<link rel="modulepreload" href="../_npm/htl@1.0.0/11521f02.js">
+<link rel="modulepreload" href="../_npm/@observablehq/plot@0.6.19/2e9f152c.js">
+<link rel="modulepreload" href="../_npm/d3@7.9.2/172963d6.js">
+<link rel="modulepreload" href="../_npm/d3-array@3.2.5/52d144d7.js">
+<link rel="modulepreload" href="../_npm/d3-axis@3.0.1/c0e5fbdf.js">
+<link rel="modulepreload" href="../_npm/d3-brush@3.0.1/321ca391.js">
+<link rel="modulepreload" href="../_npm/d3-chord@3.0.2/468a53d3.js">
+<link rel="modulepreload" href="../_npm/d3-color@3.1.1/91613843.js">
+<link rel="modulepreload" href="../_npm/d3-contour@4.0.3/8e79d948.js">
+<link rel="modulepreload" href="../_npm/d3-delaunay@6.0.6/d6c84ddb.js">
+<link rel="modulepreload" href="../_npm/d3-dispatch@3.0.2/a70bd0ef.js">
+<link rel="modulepreload" href="../_npm/d3-drag@3.0.1/47229f37.js">
+<link rel="modulepreload" href="../_npm/d3-dsv@3.0.2/4a4147a2.js">
+<link rel="modulepreload" href="../_npm/d3-ease@3.0.2/ca4f77fd.js">
+<link rel="modulepreload" href="../_npm/d3-fetch@3.0.2/eef84249.js">
+<link rel="modulepreload" href="../_npm/d3-force@3.0.1/c1b23a7b.js">
+<link rel="modulepreload" href="../_npm/d3-format@3.1.3/b1442952.js">
+<link rel="modulepreload" href="../_npm/d3-geo@3.1.2/e07dc79e.js">
+<link rel="modulepreload" href="../_npm/d3-hierarchy@3.1.3/d3b0a1aa.js">
+<link rel="modulepreload" href="../_npm/d3-interpolate@3.0.2/6de199be.js">
+<link rel="modulepreload" href="../_npm/d3-path@3.1.1/9eb769d3.js">
+<link rel="modulepreload" href="../_npm/d3-polygon@3.0.2/93595b54.js">
+<link rel="modulepreload" href="../_npm/d3-quadtree@3.0.2/80bafd54.js">
+<link rel="modulepreload" href="../_npm/d3-random@3.0.2/8bf3f736.js">
+<link rel="modulepreload" href="../_npm/d3-scale@4.0.3/d15d690b.js">
+<link rel="modulepreload" href="../_npm/d3-scale-chromatic@3.1.1/287966da.js">
+<link rel="modulepreload" href="../_npm/d3-selection@3.0.1/c4158eb5.js">
+<link rel="modulepreload" href="../_npm/d3-shape@3.2.1/a41eab18.js">
+<link rel="modulepreload" href="../_npm/d3-time@3.1.1/acaa76bc.js">
+<link rel="modulepreload" href="../_npm/d3-time-format@4.1.1/d561e9cd.js">
+<link rel="modulepreload" href="../_npm/d3-timer@3.0.2/ea7e7cf7.js">
+<link rel="modulepreload" href="../_npm/d3-transition@3.0.2/f861168f.js">
+<link rel="modulepreload" href="../_npm/d3-zoom@3.0.1/c1f09323.js">
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QZ8F2M42MD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QZ8F2M42MD');
+</script>
+<meta name="description" content="Dados oficiais sobre o futebol de mulheres no Brasil">
+<link rel="icon" type="image/png" href="../_file/estatico/favicon.5df2eec0.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<script type="module">
+
+import {define} from "../_observablehq/client.32764a53.js";
+import {registerFile} from "../_observablehq/stdlib.bff11564.js";
+
+registerFile("../data/clubes/oratorio.json", {"name":"../data/clubes/oratorio.json","mimeType":"application/json","path":"../_file/data/clubes/oratorio.84f776e9.json","lastModified":1797687293997,"size":118532});
+registerFile("../data/site.json", {"name":"../data/site.json","mimeType":"application/json","path":"../_file/data/site.fff061e4.json","lastModified":1797687256548,"size":11090});
+
+define({id: "14d8a7c3", inputs: ["FileAttachment"], outputs: ["pecas","botoes","metadados","notaSemEmissora","grafico","dataBR","decimal","numeroCurto","porcentagem","sigla","site","d"], body: async (FileAttachment) => {
+const [{pecas, botoes, metadados, notaSemEmissora}, {grafico}, {dataBR, decimal, numeroCurto, porcentagem, sigla}] = await Promise.all([import("../_import/components/pecas.96a8d53e.js"), import("../_import/components/graficos.05c24154.js"), import("../_import/components/formato.8289f1f3.js")]);
+// Página de um clube (clubes/palmeiras.html), com o seletor de categoria (Geral, Adulto, Sub-20, Sub-17) e de ano
+// no lugar da navegação rápida: a página mostra a categoria escolhida, com todos os jogos ou só os do ano escolhido.
+// Dados: src/data/clubes.zip.py (gera_site.contexto_de_clubes), {todos, anos: {ano: ...}}, e src/data/site.json.py.
+const site = FileAttachment("../data/site.json").json();
+const d = FileAttachment("../data/clubes/oratorio.json").json();
+return {pecas,botoes,metadados,notaSemEmissora,grafico,dataBR,decimal,numeroCurto,porcentagem,sigla,site,d};
+}});
+
+define({id: "447f3b97", inputs: ["pecas","site","d","sigla","metadados"], outputs: ["m","clube","s","titulo","nomeDaEdicao","CATEGORIAS"], body: (pecas,site,d,sigla,metadados) => {
+// as pessoas dos anos são as mesmas de "todos": os endereços de "todos" servem para qualquer ano
+const m = pecas(site, d.todos.links);
+const clube = d.todos.clube;
+const s = (n) => (n !== 1 ? "s" : "");  // plural de um "s"
+// título no nível `n` (h3, h4...)
+function titulo(n, texto) {
+  const h = document.createElement(`h${n}`);
+  h.textContent = texto;
+  return h;
 }
-  </style>
-  <link rel="stylesheet" href="../estatico/estilo.css">
-  <link rel="icon" type="image/png" href="../estatico/favicon.png">
-</head>
-<body>
-  <header class="topo">
-    <div class="faixa-redes">
-      <p><a href="https://instagram.com/raiox_futebol">Instagram</a> · <a href="https://x.com/raiox_futebol">X (Twitter)</a> · @raiox_futebol</p>
-    </div>
-    <div class="topo-conteudo">
-      <a class="marca" href="../index.html"><img class="carimbo" src="../estatico/carimbo.png" alt="" width="40" height="40"><strong>Raio-X Futebol de Mulheres</strong></a>
-      <nav aria-label="Seções">
-        <a href="../competicoes/index.html">Competições</a>
-        <a href="../estadios/index.html">Estádios</a>
-        <a href="../clubes/index.html" aria-current="page">Clubes</a>
-        <a href="../jogadoras/index.html">Jogadoras</a>
-        <a href="../comissao/index.html">Comissão Técnica</a>
-        <a href="../arbitragem/index.html">Árbitras</a>
-        <a href="../emissoras/index.html">Emissoras</a>
-        <a href="../preservacao/index.html">Preservação</a>
-        <a href="../viz/index.html">Viz</a>
-      </nav>
-    </div>
-<div class="destaque">
+const nomeDaEdicao = (e) => `${sigla(e.competicao)} ${e.ano}`;
+const CATEGORIAS = [
+  {chave: "geral", titulo: "Geral", cor: "var(--cor-contraste)"},
+  {chave: "adulto", titulo: "Adulto", cor: "var(--cor-violeta)"},
+  {chave: "sub20", titulo: "Sub-20", cor: "var(--cor-rosa)"},
+  {chave: "sub17", titulo: "Sub-17", cor: "var(--cor-ambar)"}
+];
+metadados(`${clube.nome} · Clubes`,
+  `Trajetória, campanhas, mando, calendário e emissoras do ${clube.nome} nos Brasileiros Femininos`);
+return {m,clube,s,titulo,nomeDaEdicao,CATEGORIAS};
+}});
+
+define({id: "ba3d0d34", inputs: ["clube","display","html","m","sigla"], outputs: ["nEdicoes"], body: (clube,display,html,m,sigla) => {
+// ================================================================== topo
+const nEdicoes = clube.edicoes.length;
+display(html`<div class="destaque">
   <p class="voltar"><a href="index.html">← Todos os clubes</a></p>
   <div class="destaque-clube">
-    <img class="escudo" src="../escudos/oratorio.svg" alt="Escudo do Oratorio" width="96" height="96" loading="lazy">
-
+    ${m.escudo(clube, 96)}
     <div>
-      <h1>Oratorio</h1>
+      <h1>${clube.nome}</h1>
       <p>
-        AP · <strong>3 edições</strong>
+        ${clube.uf} · <strong>${nEdicoes} ediç${nEdicoes > 1 ? "ões" : "ão"}</strong>
+        ${clube.titulos.length ? html.fragment`<br>Campeão ${clube.titulos.length} vez${clube.titulos.length > 1 ? "es" : ""}:
+        ${clube.titulos.map((t) => `${sigla(t.competicao)} ${t.ano}`).join(", ")}.` : ""}
       </p>
     </div>
   </div>
-</div>
-  </header>
+</div>`);
+display(m.secaoIncompletude());
+return {nEdicoes};
+}});
 
-  <main>
-<nav class="sumario" aria-label="Nesta página">
-  <a href="#geral">Geral</a>
-  <a href="#adulto">Adulto</a>
-  <a href="#sub20">Sub-20</a>
-  <a href="#sub17">Sub-17</a>
-</nav>
+define({id: "467038f3", inputs: ["botoes","CATEGORIAS","Generators"], outputs: ["seletorDeCategoria","categoria"], body: (botoes,CATEGORIAS,Generators) => {
+// ================================================================== seletores
+// Categoria: Geral, Adulto, Sub-20 e Sub-17, cada uma na sua cor.
+const seletorDeCategoria = botoes(CATEGORIAS.map((c) => ({valor: c.chave, rotulo: c.titulo, cor: c.cor})), {rotulo: "Categoria"});
+const categoria = Generators.input(seletorDeCategoria);
+return {seletorDeCategoria,categoria};
+}});
 
-<section id="incompletude" class="incompletude">
-  <div class="incompletude-texto">
-    <h2>Incompletude: a falta de súmulas compromete os dados</h2>
-    <p>Acesse a aba <a href="../preservacao/index.html">Preservação</a> e saiba mais</p>
-  </div>
-  <ol class="incompletude-anos">
-    <li title="2013: a CBF não publica nada desta temporada (falta 100%)">
-      <span class="incompletude-ano">2013</span>
-      <span class="incompletude-barra" style="--p: 100%"></span>
-    </li>
-    <li title="2014: a CBF não publica nada desta temporada (falta 100%)">
-      <span class="incompletude-ano">2014</span>
-      <span class="incompletude-barra" style="--p: 100%"></span>
-    </li>
-    <li title="2015: a CBF não publica nada desta temporada (falta 100%)">
-      <span class="incompletude-ano">2015</span>
-      <span class="incompletude-barra" style="--p: 100%"></span>
-    </li>
-    <li title="2016: a CBF não publica nada desta temporada (falta 100%)">
-      <span class="incompletude-ano">2016</span>
-      <span class="incompletude-barra" style="--p: 100%"></span>
-    </li>
-    <li title="2017: 62 de 188 jogos sem súmula (33%)">
-      <span class="incompletude-ano">2017</span>
-      <span class="incompletude-barra" style="--p: 33.0%"></span>
-    </li>
-    <li title="2018: 78 de 201 jogos sem súmula (39%)">
-      <span class="incompletude-ano">2018</span>
-      <span class="incompletude-barra" style="--p: 38.8%"></span>
-    </li>
-    <li title="2019: 0 de 366 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2019</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2020: 1 de 366 jogos sem súmula (&lt;1%)">
-      <span class="incompletude-ano">2020</span>
-      <span class="incompletude-barra" style="--p: 0.3%"></span>
-    </li>
-    <li title="2021: 0 de 366 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2021</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2022: 0 de 372 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2022</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2023: 0 de 404 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2023</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2024: 0 de 408 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2024</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2025: 0 de 452 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2025</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2026: 0 de 599 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2026</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-  </ol>
-</section>
+define({id: "63db40f0", inputs: ["CATEGORIAS","categoria","d","clube","botoes","Generators"], outputs: ["cor","anosDoClube","seletorDeAno","ano"], body: (CATEGORIAS,categoria,d,clube,botoes,Generators) => {
+// Ano: os anos em que o clube jogou na categoria escolhida. Trocar a categoria refaz os botões e volta para "Todos".
+const cor = CATEGORIAS.find((c) => c.chave === categoria).cor;
+const anosDoClube = categoria === "geral"
+  ? Object.keys(d.anos).map(Number)
+  : clube.categorias.find((c) => c.chave === categoria).perfil?.anos ?? [];
+const seletorDeAno = botoes(
+  [{valor: null, rotulo: "Todos"}, ...anosDoClube.map((a) => ({valor: a, rotulo: String(a)}))].map((o) => ({...o, cor})),
+  {classe: "anos", rotulo: "Ano"}
+);
+const ano = Generators.input(seletorDeAno);
+return {cor,anosDoClube,seletorDeAno,ano};
+}});
 
+define({id: "3ba0d26f", mode: "inline", inputs: ["seletorDeCategoria","display"], body: async (seletorDeCategoria,display) => {
+display(await(
+seletorDeCategoria
+))
+}});
 
-<section id="geral">
-  <h2 class="titulo-de-secao">Geral</h2>
+define({id: "6f33aded", mode: "inline", inputs: ["seletorDeAno","display"], body: async (seletorDeAno,display) => {
+display(await(
+seletorDeAno
+))
+}});
 
-  <h3>Trajetória</h3>
-  <p>A fase alcançada em cada edição, uma linha por categoria.</p>
-  <figure class="grafico grafico-largo">
-  <div class="grafico-area" data-grafico="esp-geral-trajetoria" role="img" aria-label="Fase alcançada pelo clube em cada edição, por categoria">
-    <noscript>Fase alcançada pelo clube em cada edição, por categoria</noscript>
-  </div>
-  <script type="application/json" id="esp-geral-trajetoria">{"$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "config": {"axis": {"domainColor": "#D6DDE3", "gridColor": "#D6DDE3", "labelColor": "#33424F", "labelFontSize": 13, "tickColor": "#D6DDE3", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontSize": 12, "titleFontWeight": "normal"}, "background": "transparent", "font": "IBM Plex Sans", "legend": {"labelColor": "#33424F", "labelFontSize": 13, "orient": "bottom", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontWeight": "normal"}, "range": {"category": ["#0B7FAE", "#D9472B", "#6E4FD8", "#B7791F", "#C0407F", "#977A0C", "#4A63D0", "#0A8F7F"]}, "text": {"color": "#0F1A24", "font": "IBM Plex Sans"}, "title": {"anchor": "start", "color": "#0F1A24", "font": "IBM Plex Sans", "fontSize": 15}, "view": {"stroke": null}}, "data": {"name": "data-a3e171048f9191b6d2f13d4bfaf417ca"}, "datasets": {"data-a3e171048f9191b6d2f13d4bfaf417ca": [{"ano": "2019", "camada": 0, "campanha": "Saiu na 1\u00aa fase", "competicao": "Brasileiro A2", "contorno": "rgba(110, 79, 216, 0.65)", "dica": "Brasileiro A2 \u00b7 2019 \u00b7 Primeira fase", "fase": "Primeira fase", "preenchimento": "rgba(110, 79, 216, 0.65)", "serie": "Adulto"}, {"ano": "2020", "camada": 0, "campanha": "Saiu na 1\u00aa fase", "competicao": "Brasileiro A2", "contorno": "rgba(110, 79, 216, 0.65)", "dica": "Brasileiro A2 \u00b7 2020 \u00b7 Primeira fase", "fase": "Primeira fase", "preenchimento": "rgba(110, 79, 216, 0.65)", "serie": "Adulto"}, {"ano": "2021", "camada": 0, "campanha": "Saiu na 1\u00aa fase", "competicao": "Brasileiro A2", "contorno": "rgba(110, 79, 216, 0.65)", "dica": "Brasileiro A2 \u00b7 2021 \u00b7 Primeira fase", "fase": "Primeira fase", "preenchimento": "rgba(110, 79, 216, 0.65)", "serie": "Adulto"}]}, "height": 136, "layer": [{"encoding": {"color": {"field": "serie", "legend": {"orient": "bottom", "symbolStrokeWidth": 2}, "scale": {"domain": ["Adulto"], "range": ["#6E4FD8"]}, "title": null, "type": "nominal"}, "x": {"axis": {"domain": false, "labelAngle": 0, "ticks": false}, "field": "ano", "scale": {"domain": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]}, "title": null, "type": "ordinal"}, "y": {"axis": {"domain": false, "minExtent": 90, "ticks": false}, "field": "fase", "scale": {"domain": ["Campe\u00e3o", "Vice-campe\u00e3o", "Mata-mata", "Primeira fase"]}, "title": null, "type": "nominal"}}, "mark": {"strokeWidth": 2, "type": "line"}}, {"encoding": {"x": {"axis": {"domain": false, "labelAngle": 0, "ticks": false}, "field": "ano", "scale": {"domain": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]}, "title": null, "type": "ordinal"}, "y": {"axis": {"domain": false, "minExtent": 90, "ticks": false}, "field": "fase", "scale": {"domain": ["Campe\u00e3o", "Vice-campe\u00e3o", "Mata-mata", "Primeira fase"]}, "title": null, "type": "nominal"}}, "mark": {"color": "#F4F6F8", "filled": true, "opacity": 1, "size": 120, "type": "point"}}, {"encoding": {"fill": {"field": "preenchimento", "scale": null, "type": "nominal"}, "order": {"field": "camada", "type": "quantitative"}, "stroke": {"field": "contorno", "scale": null, "type": "nominal"}, "x": {"axis": {"domain": false, "labelAngle": 0, "ticks": false}, "field": "ano", "scale": {"domain": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]}, "title": null, "type": "ordinal"}, "y": {"axis": {"domain": false, "minExtent": 90, "ticks": false}, "field": "fase", "scale": {"domain": ["Campe\u00e3o", "Vice-campe\u00e3o", "Mata-mata", "Primeira fase"]}, "title": null, "type": "nominal"}}, "mark": {"filled": true, "opacity": 1, "size": 120, "strokeWidth": 2, "tooltip": {"expr": "datum.dica"}, "type": "point"}}], "width": "container"}</script>
-</figure>
+define({id: "f74cb821", inputs: ["html","m","site","titulo","porcentagem","clube","s","dataBR","grafico","ano","nomeDaEdicao","numeroCurto","notaSemEmissora","decimal","d"], outputs: ["tabelaPorEdicao","tabelaDeLocais","celulaDeEmissoras","linhaDeDocumento","blocoDoLado","blocoDeConfrontos","blocoDeResultados","blocoDoPerfil","blocoDeEquipes","blocoDaComissao","blocoDoElenco","blocoDaCategoria","secaoGeral"], body: (html,m,site,titulo,porcentagem,clube,s,dataBR,grafico,ano,nomeDaEdicao,numeroCurto,notaSemEmissora,decimal,d) => {
+// ================================================================== peças da página
 
-  <p class="nota">
-    A campanha segue a classificação calculada pelo site, com pontos, vitórias, saldo de gols e gols pró como
-    critérios provisórios, enquanto os regulamentos de cada edição são conferidos.
-  </p>
-
-  <h3>Divisões por ano</h3>
-  <p>A competição que o clube disputou em cada categoria, ano a ano.</p>
-  <div class="tabela-rolavel">
-  <table>
-    <thead><tr><th scope="col">Ano</th><th scope="col">Adulto</th><th scope="col">Sub-20</th><th scope="col">Sub-17</th></tr></thead>
-    <tbody>
-      <tr>
-        <th scope="row">2019</th>
-        <td><a href="../competicoes/2019_brasileiro-a2.html">A2 2019</a></td>
-        <td>–</td>
-        <td>–</td>
-      </tr>
-      <tr>
-        <th scope="row">2020</th>
-        <td><a href="../competicoes/2020_brasileiro-a2.html">A2 2020</a></td>
-        <td>–</td>
-        <td>–</td>
-      </tr>
-      <tr>
-        <th scope="row">2021</th>
-        <td><a href="../competicoes/2021_brasileiro-a2.html">A2 2021</a></td>
-        <td>–</td>
-        <td>–</td>
-      </tr>
-    </tbody>
-  </table>
-  </div>
-
-  <h3>Desempenho</h3>
-  <div class="tabela-rolavel">
-  <table>
-    <thead><tr><th scope="col">Categoria</th><th scope="col" class="num" title="Jogos">J</th>
-<th scope="col" class="num" title="Vitórias">V</th>
-<th scope="col" class="num" title="Empates">E</th>
-<th scope="col" class="num" title="Derrotas">D</th>
-<th scope="col" class="num" title="Gols pró">GP</th>
-<th scope="col" class="num" title="Gols contra">GC</th>
-<th scope="col" class="num" title="Saldo de gols">SG</th>
-<th scope="col" class="num" title="Aproveitamento">%</th>
-</tr></thead>
-    <tbody>
-      <tr><th scope="row">Adulto</th><td class="num">14</td>
-<td class="num">0</td>
-<td class="num">2</td>
-<td class="num">12</td>
-<td class="num">10</td>
-<td class="num">59</td>
-<td class="num">-49</td>
-<td class="num">5%</td>
-</tr>
-    </tbody>
-    <tfoot>
-      <tr><th scope="row">Total</th><td class="num">14</td>
-<td class="num">0</td>
-<td class="num">2</td>
-<td class="num">12</td>
-<td class="num">10</td>
-<td class="num">59</td>
-<td class="num">-49</td>
-<td class="num">5%</td>
-</tr>
-    </tfoot>
-  </table>
-  </div>
-
-  <h3>Confrontos</h3>
-<p>O clube enfrentou <strong>10 adversários diferentes</strong>:</p>
-<div class="tabela-rolavel">
-<table>
-  <thead><tr><th scope="col">Adversário</th><th scope="col" class="num" title="Jogos">J</th>
-<th scope="col" class="num" title="Vitórias">V</th>
-<th scope="col" class="num" title="Empates">E</th>
-<th scope="col" class="num" title="Derrotas">D</th>
-<th scope="col" class="num" title="Gols pró">GP</th>
-<th scope="col" class="num" title="Gols contra">GC</th>
-<th scope="col" class="num" title="Saldo de gols">SG</th>
-<th scope="col" class="num" title="Aproveitamento">%</th>
-</tr></thead>
-  <tbody>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/esmac.html">Esmac</a></th><td class="num">3</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">3</td>
-<td class="num">0</td>
-<td class="num">20</td>
-<td class="num">-20</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/ceara.html">Ceara</a></th><td class="num">2</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">2</td>
-<td class="num">0</td>
-<td class="num">9</td>
-<td class="num">-9</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/tiradentes-pi.html">Tiradentes-PI</a></th><td class="num">2</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">1</td>
-<td class="num">2</td>
-<td class="num">7</td>
-<td class="num">-5</td>
-<td class="num">17%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/assermurb.html">ASSERMURB</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">0</td>
-<td class="num">2</td>
-<td class="num">2</td>
-<td class="num">0</td>
-<td class="num">33%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/iranduba.html">Iranduba</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">1</td>
-<td class="num">7</td>
-<td class="num">-6</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/luminense.html">Luminense</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">0</td>
-<td class="num">3</td>
-<td class="num">-3</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/real-ariquemes.html">Real Ariquemes</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">0</td>
-<td class="num">3</td>
-<td class="num">-3</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/santos-dumont.html">Santos Dumont</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">2</td>
-<td class="num">3</td>
-<td class="num">-1</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/sao-raimundo-rr.html">Sao Raimundo-RR</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">1</td>
-<td class="num">2</td>
-<td class="num">-1</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/sao-valerio.html">Sao Valerio</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">2</td>
-<td class="num">3</td>
-<td class="num">-1</td>
-<td class="num">0%</td>
-</tr>
-  </tbody>
-</table>
-</div>
-<p class="nota">W.O. conta, com o placar registrado.</p>
-
-
-  <h3>Emissoras</h3>
-  <p>
-    <strong class="alerta">6 de 14 jogos do clube (43%)</strong> não tiveram emissora,
-    e 8 (57%) tiveram ao menos uma.
-  </p>
-  <figure class="grafico grafico-pizza">
-  <div class="grafico-area" data-grafico="esp-geral-transmissao" role="img" aria-label="Jogos do clube com e sem emissora: 8 com, 6 sem">
-    <noscript>Jogos do clube com e sem emissora: 8 com, 6 sem</noscript>
-  </div>
-  <script type="application/json" id="esp-geral-transmissao">{"$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "config": {"axis": {"domainColor": "#D6DDE3", "gridColor": "#D6DDE3", "labelColor": "#33424F", "labelFontSize": 13, "tickColor": "#D6DDE3", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontSize": 12, "titleFontWeight": "normal"}, "background": "transparent", "font": "IBM Plex Sans", "legend": {"labelColor": "#33424F", "labelFontSize": 13, "orient": "bottom", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontWeight": "normal"}, "range": {"category": ["#0B7FAE", "#D9472B", "#6E4FD8", "#B7791F", "#C0407F", "#977A0C", "#4A63D0", "#0A8F7F"]}, "text": {"color": "#0F1A24", "font": "IBM Plex Sans"}, "title": {"anchor": "start", "color": "#0F1A24", "font": "IBM Plex Sans", "fontSize": 15}, "view": {"stroke": null}}, "data": {"name": "dados"}, "datasets": {"dados": [{"jogos": 8, "ordem": 0, "parte": "Com emissora"}, {"jogos": 6, "ordem": 1, "parte": "Sem emissora"}]}, "encoding": {"color": {"field": "parte", "legend": null, "scale": {"domain": ["Com emissora", "Sem emissora"], "range": ["#0B7FAE", "rgba(217, 71, 43, 0.4)"]}, "type": "nominal"}, "order": {"field": "ordem", "type": "quantitative"}, "theta": {"field": "jogos", "stack": true, "type": "quantitative"}, "tooltip": [{"field": "parte", "title": "Situa\u00e7\u00e3o", "type": "nominal"}, {"field": "jogos", "format": ",", "title": "Jogos", "type": "quantitative"}]}, "height": 150, "mark": {"innerRadius": 42.00000000000001, "outerRadius": 70.5, "stroke": "#F4F6F8", "strokeWidth": 2, "type": "arc"}, "width": 150}</script>
-</figure>
-
-  <p class="nota">Sem emissora: a CBF não registra emissora para o jogo. Nesse caso, o clube pode transmitir por conta própria, o que o projeto não levanta.</p>
-
-</section>
-
-<section id="adulto" class="categoria-adulto">
-  <h2 class="titulo-de-secao">Adulto</h2>
-  
-<h3>Trajetória</h3>
-<figure class="grafico grafico-largo">
-  <div class="grafico-area" data-grafico="esp-adulto-trajetoria" role="img" aria-label="Fase alcançada pelo clube em cada edição">
-    <noscript>Fase alcançada pelo clube em cada edição</noscript>
-  </div>
-  <script type="application/json" id="esp-adulto-trajetoria">{"$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "config": {"axis": {"domainColor": "#D6DDE3", "gridColor": "#D6DDE3", "labelColor": "#33424F", "labelFontSize": 13, "tickColor": "#D6DDE3", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontSize": 12, "titleFontWeight": "normal"}, "background": "transparent", "font": "IBM Plex Sans", "legend": {"labelColor": "#33424F", "labelFontSize": 13, "orient": "bottom", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontWeight": "normal"}, "range": {"category": ["#0B7FAE", "#D9472B", "#6E4FD8", "#B7791F", "#C0407F", "#977A0C", "#4A63D0", "#0A8F7F"]}, "text": {"color": "#0F1A24", "font": "IBM Plex Sans"}, "title": {"anchor": "start", "color": "#0F1A24", "font": "IBM Plex Sans", "fontSize": 15}, "view": {"stroke": null}}, "data": {"name": "data-8721991d684202d0f9f6ef39d5b6d22b"}, "datasets": {"data-8721991d684202d0f9f6ef39d5b6d22b": [{"ano": "2019", "camada": 0, "campanha": "Saiu na 1\u00aa fase", "competicao": "Brasileiro A2", "contorno": "rgba(110, 79, 216, 0.65)", "dica": "Brasileiro A2 \u00b7 2019 \u00b7 Primeira fase", "fase": "Primeira fase", "preenchimento": "rgba(110, 79, 216, 0.65)", "serie": "Brasileiro A2"}, {"ano": "2020", "camada": 0, "campanha": "Saiu na 1\u00aa fase", "competicao": "Brasileiro A2", "contorno": "rgba(110, 79, 216, 0.65)", "dica": "Brasileiro A2 \u00b7 2020 \u00b7 Primeira fase", "fase": "Primeira fase", "preenchimento": "rgba(110, 79, 216, 0.65)", "serie": "Brasileiro A2"}, {"ano": "2021", "camada": 0, "campanha": "Saiu na 1\u00aa fase", "competicao": "Brasileiro A2", "contorno": "rgba(110, 79, 216, 0.65)", "dica": "Brasileiro A2 \u00b7 2021 \u00b7 Primeira fase", "fase": "Primeira fase", "preenchimento": "rgba(110, 79, 216, 0.65)", "serie": "Brasileiro A2"}]}, "height": 136, "layer": [{"encoding": {"x": {"axis": {"domain": false, "labelAngle": 0, "ticks": false}, "field": "ano", "scale": {"domain": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]}, "title": null, "type": "ordinal"}, "y": {"axis": {"domain": false, "minExtent": 90, "ticks": false}, "field": "fase", "scale": {"domain": ["Campe\u00e3o", "Vice-campe\u00e3o", "Mata-mata", "Primeira fase"]}, "title": null, "type": "nominal"}}, "mark": {"color": "#F4F6F8", "filled": true, "opacity": 1, "size": 120, "type": "point"}}, {"encoding": {"fill": {"field": "serie", "legend": {"orient": "bottom", "symbolStrokeWidth": 2}, "scale": {"domain": ["Brasileiro A2"], "range": ["rgba(110, 79, 216, 0.65)"]}, "title": null, "type": "nominal"}, "order": {"field": "camada", "type": "quantitative"}, "stroke": {"field": "serie", "legend": {"orient": "bottom", "symbolStrokeWidth": 2}, "scale": {"domain": ["Brasileiro A2"], "range": ["rgba(110, 79, 216, 0.65)"]}, "title": null, "type": "nominal"}, "x": {"axis": {"domain": false, "labelAngle": 0, "ticks": false}, "field": "ano", "scale": {"domain": ["2017", "2018", "2019", "2020", "2021", "2022", "2023", "2024", "2025", "2026"]}, "title": null, "type": "ordinal"}, "y": {"axis": {"domain": false, "minExtent": 90, "ticks": false}, "field": "fase", "scale": {"domain": ["Campe\u00e3o", "Vice-campe\u00e3o", "Mata-mata", "Primeira fase"]}, "title": null, "type": "nominal"}}, "mark": {"filled": true, "opacity": 1, "size": 120, "strokeWidth": 2, "tooltip": {"expr": "datum.dica"}, "type": "point"}}], "width": "container"}</script>
-</figure>
-
-
-<h3>Campanha</h3>
-<div class="tabela-rolavel">
+// Desempenho por edição (campanha, mandante, visitante), com o total quando há mais de uma edição.
+// `linhas`: [{competicao, ano, desempenho, campanha (opcional)}].
+const tabelaPorEdicao = (linhas, total, comCampanha = false) => html`<div class="tabela-rolavel">
 <table>
   <thead>
     <tr>
       <th scope="col">Edição</th>
-<th scope="col">Campanha</th>      <th scope="col" class="num" title="Jogos">J</th>
-<th scope="col" class="num" title="Vitórias">V</th>
-<th scope="col" class="num" title="Empates">E</th>
-<th scope="col" class="num" title="Derrotas">D</th>
-<th scope="col" class="num" title="Gols pró">GP</th>
-<th scope="col" class="num" title="Gols contra">GC</th>
-<th scope="col" class="num" title="Saldo de gols">SG</th>
-<th scope="col" class="num" title="Aproveitamento">%</th>
-
+      ${comCampanha ? html`<th scope="col">Campanha</th>` : ""}
+      ${m.cabecalhoDeDesempenho()}
     </tr>
   </thead>
-  <tbody>
-    <tr>
-      <th scope="row"><a href="../competicoes/2019_brasileiro-a2.html">A2 2019</a></th>
-<td>Saiu na 1ª fase</td>      <td class="num">5</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">4</td>
-<td class="num">3</td>
-<td class="num">18</td>
-<td class="num">-15</td>
-<td class="num">7%</td>
-
-    </tr>
-    <tr>
-      <th scope="row"><a href="../competicoes/2020_brasileiro-a2.html">A2 2020</a></th>
-<td>Saiu na 1ª fase</td>      <td class="num">4</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">4</td>
-<td class="num">3</td>
-<td class="num">22</td>
-<td class="num">-19</td>
-<td class="num">0%</td>
-
-    </tr>
-    <tr>
-      <th scope="row"><a href="../competicoes/2021_brasileiro-a2.html">A2 2021</a></th>
-<td>Saiu na 1ª fase</td>      <td class="num">5</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">4</td>
-<td class="num">4</td>
-<td class="num">19</td>
-<td class="num">-15</td>
-<td class="num">7%</td>
-
-    </tr>
-  </tbody>
-  <tfoot>
+  <tbody>${linhas.map((e) => html`<tr>
+    <th scope="row">${m.linkDaEdicao(e.competicao, e.ano)}</th>
+    ${comCampanha ? html`<td>${e.campanha.categoria === "Campeão" ? html`<strong>${e.campanha.texto}</strong>` : e.campanha.texto}</td>` : ""}
+    ${m.colunasDeDesempenho(e.desempenho)}
+  </tr>`)}</tbody>
+  ${linhas.length > 1 ? html`<tfoot>
     <tr>
       <th scope="row">Total</th>
-<td></td>      <td class="num">14</td>
-<td class="num">0</td>
-<td class="num">2</td>
-<td class="num">12</td>
-<td class="num">10</td>
-<td class="num">59</td>
-<td class="num">-49</td>
-<td class="num">5%</td>
-
+      ${comCampanha ? html`<td></td>` : ""}
+      ${m.colunasDeDesempenho(total)}
     </tr>
-  </tfoot>
+  </tfoot>` : ""}
 </table>
-</div>
+</div>`;
 
+// Locais mais frequentados de um lado (analise_clube.locais): três rankings, um embaixo do outro, com o número de
+// jogos pequeno embaixo do nome.
+const tabelaDeLocais = (locais) => html`<div class="locais">${[["UF", locais.ufs], ["Cidade", locais.cidades], ["Estádio", locais.estadios]]
+  .map(([rotulo, itens]) => html`<table>
+    <thead><tr><th scope="col">${rotulo}</th></tr></thead>
+    <tbody>${itens.map((l) => html`<tr><td><strong>${l.nome}</strong><span class="sub">${l.jogos} jogo${l.jogos > 1 ? "s" : ""}</span></td></tr>`)}</tbody>
+  </table>`)}</div>`;
 
-<h3>Como mandante</h3>
+// Jogo a jogo: as emissoras do jogo, ou "Sem emissora".
+const celulaDeEmissoras = (emissoras) => (emissoras.length
+  ? emissoras.map((e, i) => html.fragment`${i ? ", " : ""}${m.emissora(e)}`)
+  : html`<span class="alerta">${m.emissora(site.sem_emissora)}</span>`);
+
+// Jogo a jogo: um documento numa linha da célula "Documentos" (súmula, boletim, relatório). O nome leva ao link da
+// CBF; "· Indisponível" quando o documento não está no acervo. Sem link da CBF, o nome fica sem link.
+const linhaDeDocumento = (nome, documento) => html`<span class="linha-doc">${documento ? html`<a href=${documento.original}>${nome}</a>` : nome}${
+  documento?.remoto ? "" : html.fragment` · <span class="alerta">Indisponível</span>`}</span>`;
+
+// O clube como mandante ou visitante numa categoria (analise_clube.lado).
+const blocoDoLado = (lado, rotulo, n) => html.fragment`${titulo(n, rotulo)}
+${lado.total.jogos ? html.fragment`${tabelaPorEdicao(lado.por_edicao, lado.total)}
+  ${lado.fora_da_uf ? html`<p>Em <strong>${lado.fora_da_uf} de ${lado.total.jogos} jogos</strong> (${porcentagem(lado.fora_da_uf, lado.total.jogos)}), o estádio ficava fora da UF do clube (${clube.uf}).</p>` : ""}
+  ${titulo(n + 1, "Locais mais frequentados")}
+  ${tabelaDeLocais(lado.locais)}` : html`<p>Nenhum jogo disputado.</p>`}`;
+
+// Histórico contra os adversários (analise_clube.confrontos_do_clube).
+const blocoDeConfrontos = (cf, n) => html.fragment`${titulo(n, "Confrontos")}
+<p>O clube enfrentou <strong>${cf.adversarios} adversário${s(cf.adversarios)} diferente${s(cf.adversarios)}</strong>${
+  cf.adversarios > cf.linhas.length ? `. Os ${cf.linhas.length} que mais enfrentou:` : ":"}</p>
 <div class="tabela-rolavel">
 <table>
-  <thead>
-    <tr>
-      <th scope="col">Edição</th>
-      <th scope="col" class="num" title="Jogos">J</th>
-<th scope="col" class="num" title="Vitórias">V</th>
-<th scope="col" class="num" title="Empates">E</th>
-<th scope="col" class="num" title="Derrotas">D</th>
-<th scope="col" class="num" title="Gols pró">GP</th>
-<th scope="col" class="num" title="Gols contra">GC</th>
-<th scope="col" class="num" title="Saldo de gols">SG</th>
-<th scope="col" class="num" title="Aproveitamento">%</th>
-
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th scope="row"><a href="../competicoes/2019_brasileiro-a2.html">A2 2019</a></th>
-      <td class="num">2</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">1</td>
-<td class="num">1</td>
-<td class="num">8</td>
-<td class="num">-7</td>
-<td class="num">17%</td>
-
-    </tr>
-    <tr>
-      <th scope="row"><a href="../competicoes/2020_brasileiro-a2.html">A2 2020</a></th>
-      <td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">2</td>
-<td class="num">3</td>
-<td class="num">-1</td>
-<td class="num">0%</td>
-
-    </tr>
-    <tr>
-      <th scope="row"><a href="../competicoes/2021_brasileiro-a2.html">A2 2021</a></th>
-      <td class="num">2</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">2</td>
-<td class="num">0</td>
-<td class="num">8</td>
-<td class="num">-8</td>
-<td class="num">0%</td>
-
-    </tr>
-  </tbody>
-  <tfoot>
-    <tr>
-      <th scope="row">Total</th>
-      <td class="num">5</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">4</td>
-<td class="num">3</td>
-<td class="num">19</td>
-<td class="num">-16</td>
-<td class="num">7%</td>
-
-    </tr>
-  </tfoot>
+  <thead><tr><th scope="col">Adversário</th>${m.cabecalhoDeDesempenho()}</tr></thead>
+  <tbody>${cf.linhas.map((l) => html`<tr><th scope="row">${m.clube(l.adversario)}</th>${m.colunasDeDesempenho(l.desempenho)}</tr>`)}</tbody>
 </table>
 </div>
+<p class="nota">W.O. conta, com o placar registrado.</p>`;
 
-<h4>Locais mais frequentados</h4>
-<div class="locais">
+// Maiores séries e maiores vitórias e derrotas numa categoria (analise_clube.sequencias e extremos).
+function blocoDeResultados(sq, ex, n) {
+  const serie = (sr, rotulo) => html`<li>${rotulo}: ${sr
+    ? html.fragment`<strong>${sr.jogos} jogo${s(sr.jogos)}</strong>, ${sr.inicio === sr.fim ? `em ${dataBR(sr.inicio)}` : `de ${dataBR(sr.inicio)} a ${dataBR(sr.fim)}`}`
+    : "nenhuma"}</li>`;
+  const tabelaDeExtremos = (itens) => (itens.length ? html`<div class="tabela-rolavel">
   <table>
-    <thead><tr><th scope="col">UF</th></tr></thead>
-    <tbody>
-      <tr><td><strong>AP</strong><span class="sub">5 jogos</span></td></tr>
-    </tbody>
+    <thead><tr><th scope="col">Data</th><th scope="col">Edição</th><th scope="col">Adversário</th><th scope="col" class="num">Placar</th></tr></thead>
+    <tbody>${itens.map((i) => html`<tr>
+      <td>${dataBR(i.data)}</td>
+      <td>${m.linkDaEdicao(i.competicao, i.ano)}</td>
+      <td>${m.clube(i.adversario)}</td>
+      <td class="num">${i.gols_pro} x ${i.gols_contra}</td>
+    </tr>`)}</tbody>
   </table>
-  <table>
-    <thead><tr><th scope="col">Cidade</th></tr></thead>
-    <tbody>
-      <tr><td><strong>Macapa (AP)</strong><span class="sub">5 jogos</span></td></tr>
-    </tbody>
-  </table>
-  <table>
-    <thead><tr><th scope="col">Estádio</th></tr></thead>
-    <tbody>
-      <tr><td><strong>Zerao (AP)</strong><span class="sub">5 jogos</span></td></tr>
-    </tbody>
-  </table>
-</div>
+  </div>` : html`<p>Nenhuma.</p>`);
+  return html.fragment`${titulo(n, "Sequências")}
+  <ul>
+    ${serie(sq.invicta, "Maior série invicta")}
+    ${serie(sq.vitorias, "Maior série de vitórias")}
+  </ul>
+  <p class="nota">Em ordem de data, atravessando as edições da categoria. W.O. conta.</p>
+  ${titulo(n, "Maiores vitórias e derrotas")}
+  <div>
+    <div>${titulo(n + 1, "Maiores vitórias")}${tabelaDeExtremos(ex.vitorias)}</div>
+    <div>${titulo(n + 1, "Maiores derrotas")}${tabelaDeExtremos(ex.derrotas)}</div>
+  </div>
+  <p class="nota">Pela diferença de gols; no empate, pelos gols do vencedor. W.O. fica fora.</p>`;
+}
 
+// Tudo o que uma categoria mostra (analise_clube.perfil). `g`: os gráficos da categoria; `trajetoria`: a de todos
+// os anos (com o ano escolhido em destaque).
+function blocoDoPerfil(r, g, trajetoria, n, largura) {
+  const al = r.alteracoes;
+  const tr = r.transmissao;
+  const gt = r.gols_cartoes_e_trocas;
+  const ar = r.arbitragem;
+  const reais = tr.por_emissora.filter((e) => e.emissora !== site.sem_emissora);
+  const golsDoClube = Object.values(gt.tipos).reduce((a, b) => a + b, 0);
+  return html.fragment`
+${titulo(n, "Trajetória")}
+${grafico(trajetoria, {descricao: "Fase alcançada pelo clube em cada edição", classe: "grafico-largo", largura: Math.min(largura, 760), anoDestacado: ano})}
 
-<h3>Como visitante</h3>
-<div class="tabela-rolavel">
-<table>
-  <thead>
-    <tr>
-      <th scope="col">Edição</th>
-      <th scope="col" class="num" title="Jogos">J</th>
-<th scope="col" class="num" title="Vitórias">V</th>
-<th scope="col" class="num" title="Empates">E</th>
-<th scope="col" class="num" title="Derrotas">D</th>
-<th scope="col" class="num" title="Gols pró">GP</th>
-<th scope="col" class="num" title="Gols contra">GC</th>
-<th scope="col" class="num" title="Saldo de gols">SG</th>
-<th scope="col" class="num" title="Aproveitamento">%</th>
+${titulo(n, "Campanha")}
+${tabelaPorEdicao(r.edicoes, r.desempenho, true)}
 
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <th scope="row"><a href="../competicoes/2019_brasileiro-a2.html">A2 2019</a></th>
-      <td class="num">3</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">3</td>
-<td class="num">2</td>
-<td class="num">10</td>
-<td class="num">-8</td>
-<td class="num">0%</td>
+${blocoDoLado(r.mandante, "Como mandante", n)}
+${blocoDoLado(r.visitante, "Como visitante", n)}
 
-    </tr>
-    <tr>
-      <th scope="row"><a href="../competicoes/2020_brasileiro-a2.html">A2 2020</a></th>
-      <td class="num">3</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">3</td>
-<td class="num">1</td>
-<td class="num">19</td>
-<td class="num">-18</td>
-<td class="num">0%</td>
+${blocoDeConfrontos(r.confrontos, n)}
+${blocoDeResultados(r.sequencias, r.extremos, n)}
 
-    </tr>
-    <tr>
-      <th scope="row"><a href="../competicoes/2021_brasileiro-a2.html">A2 2021</a></th>
-      <td class="num">3</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">2</td>
-<td class="num">4</td>
-<td class="num">11</td>
-<td class="num">-7</td>
-<td class="num">11%</td>
-
-    </tr>
-  </tbody>
-  <tfoot>
-    <tr>
-      <th scope="row">Total</th>
-      <td class="num">9</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">8</td>
-<td class="num">7</td>
-<td class="num">40</td>
-<td class="num">-33</td>
-<td class="num">4%</td>
-
-    </tr>
-  </tfoot>
-</table>
-</div>
-
-<p>Em <strong>9 de 9 jogos</strong> (100%), o estádio ficava fora da UF do clube (AP).</p>
-<h4>Locais mais frequentados</h4>
-<div class="locais">
-  <table>
-    <thead><tr><th scope="col">UF</th></tr></thead>
-    <tbody>
-      <tr><td><strong>CE</strong><span class="sub">2 jogos</span></td></tr>
-      <tr><td><strong>AC</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>AM</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>MA</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>PA</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>PI</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>RR</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>TO</strong><span class="sub">1 jogo</span></td></tr>
-    </tbody>
-  </table>
-  <table>
-    <thead><tr><th scope="col">Cidade</th></tr></thead>
-    <tbody>
-      <tr><td><strong>Itaitinga (CE)</strong><span class="sub">2 jogos</span></td></tr>
-      <tr><td><strong>Belem (PA)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Boa Vista (RR)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Manaus (AM)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Palmas (TO)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Rio Branco (AC)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Sao Luis (MA)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Teresina (PI)</strong><span class="sub">1 jogo</span></td></tr>
-    </tbody>
-  </table>
-  <table>
-    <thead><tr><th scope="col">Estádio</th></tr></thead>
-    <tbody>
-      <tr><td><strong>Cidade Vozao (CE)</strong><span class="sub">2 jogos</span></td></tr>
-      <tr><td><strong>Albertao (PI)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Canarinho (RR)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Carlos Zamith (AM)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Castelao (MA)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Domingos Santos (TO)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Florestao (AC)</strong><span class="sub">1 jogo</span></td></tr>
-      <tr><td><strong>Mangueirao (PA)</strong><span class="sub">1 jogo</span></td></tr>
-    </tbody>
-  </table>
-</div>
-
-
-
-<h3>Confrontos</h3>
-<p>O clube enfrentou <strong>10 adversários diferentes</strong>:</p>
-<div class="tabela-rolavel">
-<table>
-  <thead><tr><th scope="col">Adversário</th><th scope="col" class="num" title="Jogos">J</th>
-<th scope="col" class="num" title="Vitórias">V</th>
-<th scope="col" class="num" title="Empates">E</th>
-<th scope="col" class="num" title="Derrotas">D</th>
-<th scope="col" class="num" title="Gols pró">GP</th>
-<th scope="col" class="num" title="Gols contra">GC</th>
-<th scope="col" class="num" title="Saldo de gols">SG</th>
-<th scope="col" class="num" title="Aproveitamento">%</th>
-</tr></thead>
-  <tbody>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/esmac.html">Esmac</a></th><td class="num">3</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">3</td>
-<td class="num">0</td>
-<td class="num">20</td>
-<td class="num">-20</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/ceara.html">Ceara</a></th><td class="num">2</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">2</td>
-<td class="num">0</td>
-<td class="num">9</td>
-<td class="num">-9</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/tiradentes-pi.html">Tiradentes-PI</a></th><td class="num">2</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">1</td>
-<td class="num">2</td>
-<td class="num">7</td>
-<td class="num">-5</td>
-<td class="num">17%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/assermurb.html">ASSERMURB</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">0</td>
-<td class="num">2</td>
-<td class="num">2</td>
-<td class="num">0</td>
-<td class="num">33%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/iranduba.html">Iranduba</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">1</td>
-<td class="num">7</td>
-<td class="num">-6</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/luminense.html">Luminense</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">0</td>
-<td class="num">3</td>
-<td class="num">-3</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/real-ariquemes.html">Real Ariquemes</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">0</td>
-<td class="num">3</td>
-<td class="num">-3</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/santos-dumont.html">Santos Dumont</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">2</td>
-<td class="num">3</td>
-<td class="num">-1</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/sao-raimundo-rr.html">Sao Raimundo-RR</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">1</td>
-<td class="num">2</td>
-<td class="num">-1</td>
-<td class="num">0%</td>
-</tr>
-    <tr><th scope="row"><a class="link-clube" href="../clubes/sao-valerio.html">Sao Valerio</a></th><td class="num">1</td>
-<td class="num">0</td>
-<td class="num">0</td>
-<td class="num">1</td>
-<td class="num">2</td>
-<td class="num">3</td>
-<td class="num">-1</td>
-<td class="num">0%</td>
-</tr>
-  </tbody>
-</table>
-</div>
-<p class="nota">W.O. conta, com o placar registrado.</p>
-
-<h3>Sequências</h3>
-<ul>
-  <li>Maior série invicta: <strong>1 jogo</strong>, em 30/04/2019</li>
-  <li>Maior série de vitórias: nenhuma</li>
-</ul>
-<p class="nota">Em ordem de data, atravessando as edições da categoria. W.O. conta.</p>
-<h3>Maiores vitórias e derrotas</h3>
-<div class="lado-a-lado">
-  <div><h4>Maiores vitórias</h4><p>Nenhuma.</p>
-</div>
-  <div><h4>Maiores derrotas</h4><div class="tabela-rolavel">
-<table>
-  <thead><tr><th scope="col">Data</th><th scope="col">Edição</th><th scope="col">Adversário</th><th scope="col" class="num">Placar</th></tr></thead>
-  <tbody>
-    <tr>
-      <td>30/10/2020</td>
-      <td><a href="../competicoes/2020_brasileiro-a2.html">A2 2020</a></td>
-      <td><a class="link-clube" href="../clubes/esmac.html">Esmac</a></td>
-      <td class="num">0 x 8</td>
-    </tr>
-    <tr>
-      <td>08/05/2019</td>
-      <td><a href="../competicoes/2019_brasileiro-a2.html">A2 2019</a></td>
-      <td><a class="link-clube" href="../clubes/esmac.html">Esmac</a></td>
-      <td class="num">0 x 7</td>
-    </tr>
-    <tr>
-      <td>16/05/2021</td>
-      <td><a href="../competicoes/2021_brasileiro-a2.html">A2 2021</a></td>
-      <td><a class="link-clube" href="../clubes/iranduba.html">Iranduba</a></td>
-      <td class="num">1 x 7</td>
-    </tr>
-  </tbody>
-</table>
-</div>
-</div>
-</div>
-<p class="nota">Pela diferença de gols; no empate, pelos gols do vencedor. W.O. fica fora.</p>
-
-
-<h3>Calendário</h3>
-<h4>Dias e horários</h4>
+${titulo(n, "Calendário")}
+${titulo(n + 1, "Dias e horários")}
 <p>Jogos do clube por dia da semana e faixa de horário, arredondada para a hora cheia.</p>
-<figure class="grafico grafico-largo">
-  <div class="grafico-area" data-grafico="esp-adulto-dia-hora" role="img" aria-label="Mapa de calor com o número de jogos do clube por dia da semana e faixa de horário">
-    <noscript>Mapa de calor com o número de jogos do clube por dia da semana e faixa de horário</noscript>
-  </div>
-  <script type="application/json" id="esp-adulto-dia-hora">{"$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "config": {"axis": {"domainColor": "#D6DDE3", "gridColor": "#D6DDE3", "labelColor": "#33424F", "labelFontSize": 13, "tickColor": "#D6DDE3", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontSize": 12, "titleFontWeight": "normal"}, "background": "transparent", "font": "IBM Plex Sans", "legend": {"labelColor": "#33424F", "labelFontSize": 13, "orient": "bottom", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontWeight": "normal"}, "range": {"category": ["#0B7FAE", "#D9472B", "#6E4FD8", "#B7791F", "#C0407F", "#977A0C", "#4A63D0", "#0A8F7F"]}, "text": {"color": "#0F1A24", "font": "IBM Plex Sans"}, "title": {"anchor": "start", "color": "#0F1A24", "font": "IBM Plex Sans", "fontSize": 15}, "view": {"stroke": null}}, "data": {"name": "dados"}, "datasets": {"dados": [{"dia": "Segunda", "hora": "15:00", "jogos": 0, "ordem_dia": 0}, {"dia": "Segunda", "hora": "16:00", "jogos": 0, "ordem_dia": 0}, {"dia": "Segunda", "hora": "17:00", "jogos": 0, "ordem_dia": 0}, {"dia": "Segunda", "hora": "19:00", "jogos": 0, "ordem_dia": 0}, {"dia": "Ter\u00e7a", "hora": "15:00", "jogos": 0, "ordem_dia": 1}, {"dia": "Ter\u00e7a", "hora": "16:00", "jogos": 0, "ordem_dia": 1}, {"dia": "Ter\u00e7a", "hora": "17:00", "jogos": 0, "ordem_dia": 1}, {"dia": "Ter\u00e7a", "hora": "19:00", "jogos": 2, "ordem_dia": 1}, {"dia": "Quarta", "hora": "15:00", "jogos": 0, "ordem_dia": 2}, {"dia": "Quarta", "hora": "16:00", "jogos": 0, "ordem_dia": 2}, {"dia": "Quarta", "hora": "17:00", "jogos": 1, "ordem_dia": 2}, {"dia": "Quarta", "hora": "19:00", "jogos": 0, "ordem_dia": 2}, {"dia": "Quinta", "hora": "15:00", "jogos": 0, "ordem_dia": 3}, {"dia": "Quinta", "hora": "16:00", "jogos": 0, "ordem_dia": 3}, {"dia": "Quinta", "hora": "17:00", "jogos": 0, "ordem_dia": 3}, {"dia": "Quinta", "hora": "19:00", "jogos": 0, "ordem_dia": 3}, {"dia": "Sexta", "hora": "15:00", "jogos": 1, "ordem_dia": 4}, {"dia": "Sexta", "hora": "16:00", "jogos": 2, "ordem_dia": 4}, {"dia": "Sexta", "hora": "17:00", "jogos": 0, "ordem_dia": 4}, {"dia": "Sexta", "hora": "19:00", "jogos": 0, "ordem_dia": 4}, {"dia": "S\u00e1bado", "hora": "15:00", "jogos": 1, "ordem_dia": 5}, {"dia": "S\u00e1bado", "hora": "16:00", "jogos": 2, "ordem_dia": 5}, {"dia": "S\u00e1bado", "hora": "17:00", "jogos": 1, "ordem_dia": 5}, {"dia": "S\u00e1bado", "hora": "19:00", "jogos": 1, "ordem_dia": 5}, {"dia": "Domingo", "hora": "15:00", "jogos": 1, "ordem_dia": 6}, {"dia": "Domingo", "hora": "16:00", "jogos": 2, "ordem_dia": 6}, {"dia": "Domingo", "hora": "17:00", "jogos": 0, "ordem_dia": 6}, {"dia": "Domingo", "hora": "19:00", "jogos": 0, "ordem_dia": 6}]}, "height": 104, "layer": [{"encoding": {"color": {"condition": {"field": "jogos", "legend": null, "scale": {"range": ["#DFD8F6", "#6E4FD8"]}, "test": "datum.jogos \u003e 0", "type": "quantitative"}, "value": "#E1E7EC"}, "tooltip": [{"field": "dia", "title": "Dia", "type": "nominal"}, {"field": "hora", "title": "Faixa", "type": "ordinal"}, {"field": "jogos", "title": "Jogos", "type": "quantitative"}], "x": {"axis": {"domain": false, "labelAngle": 0, "orient": "top", "ticks": false}, "field": "dia", "sort": ["Segunda", "Ter\u00e7a", "Quarta", "Quinta", "Sexta", "S\u00e1bado", "Domingo"], "title": null, "type": "nominal"}, "y": {"axis": {"domain": false, "ticks": false}, "field": "hora", "title": "FAIXA DE HOR\u00c1RIO", "type": "ordinal"}}, "mark": {"stroke": "#F4F6F8", "strokeWidth": 2, "type": "rect"}, "transform": [{"joinaggregate": [{"as": "maximo", "field": "jogos", "op": "max"}]}]}, {"encoding": {"color": {"condition": {"test": "datum.jogos \u003e datum.maximo * 0.55", "value": "#FFFFFF"}, "value": "#0F1A24"}, "text": {"condition": {"field": "jogos", "test": "datum.jogos \u003e 0", "type": "quantitative"}, "value": ""}, "x": {"axis": {"domain": false, "labelAngle": 0, "orient": "top", "ticks": false}, "field": "dia", "sort": ["Segunda", "Ter\u00e7a", "Quarta", "Quinta", "Sexta", "S\u00e1bado", "Domingo"], "title": null, "type": "nominal"}, "y": {"axis": {"domain": false, "ticks": false}, "field": "hora", "title": "FAIXA DE HOR\u00c1RIO", "type": "ordinal"}}, "mark": {"fontSize": 12, "type": "text"}, "transform": [{"joinaggregate": [{"as": "maximo", "field": "jogos", "op": "max"}]}]}], "width": "container"}</script>
-</figure>
+${grafico(g.dia_hora, {descricao: "Mapa de calor com o número de jogos do clube por dia da semana e faixa de horário", classe: "grafico-largo", largura: Math.min(largura, 760)})}
 
-
-<h4>Descanso entre jogos</h4>
+${titulo(n + 1, "Descanso entre jogos")}
 <p>Dias entre um jogo e o seguinte do clube, dentro de cada edição.</p>
 <div class="tabela-rolavel">
 <table>
@@ -833,38 +291,23 @@
       <th scope="col" class="num">Intervalos de até 2 dias</th>
     </tr>
   </thead>
-  <tbody>
-    <tr>
-      <th scope="row">A2 2019</th>
-      <td class="num">5</td>
-      <td class="num">4 dias</td>
-      <td class="num">9 dias</td>
-      <td class="num">0 de 4</td>
-    </tr>
-    <tr>
-      <th scope="row">A2 2020</th>
-      <td class="num">4</td>
-      <td class="num">6 dias</td>
-      <td class="num">9 dias</td>
-      <td class="num">0 de 3</td>
-    </tr>
-    <tr>
-      <th scope="row">A2 2021</th>
-      <td class="num">5</td>
-      <td class="num">6 dias</td>
-      <td class="num">7 dias</td>
-      <td class="num">0 de 4</td>
-    </tr>
-  </tbody>
+  <tbody>${r.edicoes.map((e) => html`<tr>
+    <th scope="row">${nomeDaEdicao(e)}</th>
+    <td class="num">${e.desempenho.jogos}</td>
+    ${e.descanso ? html.fragment`<td class="num">${e.descanso.menor} dia${s(e.descanso.menor)}</td>
+    <td class="num">${numeroCurto(e.descanso.mediana)} dias</td>
+    <td class="num">${e.descanso.ate_2_dias} de ${e.descanso.intervalos}</td>`
+    : html.fragment`<td class="num">–</td><td class="num">–</td><td class="num">–</td>`}
+  </tr>`)}</tbody>
 </table>
 </div>
 <p class="nota">Intervalo típico é a mediana: metade dos intervalos é menor ou igual a ele.</p>
 
-<h4>Alterações de agenda</h4>
-<p>
-  <strong>6 de 14 jogos do clube (43%)</strong>
+${titulo(n + 1, "Alterações de agenda")}
+${al.alterados ? html.fragment`<p>
+  <strong>${al.alterados} de ${al.jogos} jogos do clube (${porcentagem(al.alterados, al.jogos)})</strong>
   tiveram a agenda alterada depois de publicada. Nas mesmas edições, contando todos os clubes, a proporção foi de
-  43%.
+  ${porcentagem(r.alteracoes_nas_edicoes ?? 0, 1)}.
 </p>
 <div class="tabela-rolavel">
 <table>
@@ -875,52 +318,28 @@
       <th scope="col" class="num">Na edição</th>
     </tr>
   </thead>
-  <tbody>
-    <tr>
-      <th scope="row">A2 2019</th>
-      <td class="num">2 de 5 <span class="pct">(40%)</span></td>
-      <td class="num">48%</td>
-    </tr>
-    <tr>
-      <th scope="row">A2 2020</th>
-      <td class="num">4 de 4 <span class="pct">(100%)</span></td>
-      <td class="num">53%</td>
-    </tr>
-    <tr>
-      <th scope="row">A2 2021</th>
-      <td class="num">0 de 5 <span class="pct">(0%)</span></td>
-      <td class="num">29%</td>
-    </tr>
-  </tbody>
+  <tbody>${r.edicoes.map((e) => html`<tr>
+    <th scope="row">${nomeDaEdicao(e)}</th>
+    <td class="num">${e.alteracoes.alterados} de ${e.alteracoes.jogos} <span class="pct">(${porcentagem(e.alteracoes.alterados, e.alteracoes.jogos)})</span></td>
+    <td class="num">${porcentagem(e.alteracoes_da_edicao ?? 0, 1)}</td>
+  </tr>`)}</tbody>
 </table>
-</div>
+</div>` : html`<p>Nenhum jogo do clube teve alteração de agenda registrada.</p>`}
 
-<h3>Emissoras</h3>
+${titulo(n, "Emissoras")}
 <p>
-  <strong class="alerta">6 de 14 jogos do clube (43%)</strong> não tiveram emissora,
-  e 8 (57%) tiveram ao menos uma.
-  Nas mesmas edições, contando todos os clubes, 62% dos jogos tiveram emissora.
+  <strong class="alerta">${tr.sem} de ${tr.jogos} jogos do clube (${porcentagem(tr.sem, tr.jogos)})</strong> não tiveram emissora,
+  e ${tr.com} (${porcentagem(tr.com, tr.jogos)}) tiveram ao menos uma.
+  Nas mesmas edições, contando todos os clubes, ${porcentagem(r.transmissao_nas_edicoes ?? 0, 1)} dos jogos tiveram emissora.
 </p>
-<figure class="grafico grafico-pizza">
-  <div class="grafico-area" data-grafico="esp-adulto-transmissao" role="img" aria-label="Jogos do clube com e sem emissora: 8 com, 6 sem">
-    <noscript>Jogos do clube com e sem emissora: 8 com, 6 sem</noscript>
-  </div>
-  <script type="application/json" id="esp-adulto-transmissao">{"$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "config": {"axis": {"domainColor": "#D6DDE3", "gridColor": "#D6DDE3", "labelColor": "#33424F", "labelFontSize": 13, "tickColor": "#D6DDE3", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontSize": 12, "titleFontWeight": "normal"}, "background": "transparent", "font": "IBM Plex Sans", "legend": {"labelColor": "#33424F", "labelFontSize": 13, "orient": "bottom", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontWeight": "normal"}, "range": {"category": ["#0B7FAE", "#D9472B", "#6E4FD8", "#B7791F", "#C0407F", "#977A0C", "#4A63D0", "#0A8F7F"]}, "text": {"color": "#0F1A24", "font": "IBM Plex Sans"}, "title": {"anchor": "start", "color": "#0F1A24", "font": "IBM Plex Sans", "fontSize": 15}, "view": {"stroke": null}}, "data": {"name": "dados"}, "datasets": {"dados": [{"jogos": 8, "ordem": 0, "parte": "Com emissora"}, {"jogos": 6, "ordem": 1, "parte": "Sem emissora"}]}, "encoding": {"color": {"field": "parte", "legend": null, "scale": {"domain": ["Com emissora", "Sem emissora"], "range": ["#6E4FD8", "rgba(217, 71, 43, 0.4)"]}, "type": "nominal"}, "order": {"field": "ordem", "type": "quantitative"}, "theta": {"field": "jogos", "stack": true, "type": "quantitative"}, "tooltip": [{"field": "parte", "title": "Situa\u00e7\u00e3o", "type": "nominal"}, {"field": "jogos", "format": ",", "title": "Jogos", "type": "quantitative"}]}, "height": 150, "mark": {"innerRadius": 42.00000000000001, "outerRadius": 70.5, "stroke": "#F4F6F8", "strokeWidth": 2, "type": "arc"}, "width": 150}</script>
-</figure>
-
-<p class="nota">Sem emissora: a CBF não registra emissora para o jogo. Nesse caso, o clube pode transmitir por conta própria, o que o projeto não levanta.</p>
-
-<h4>Jogos por emissora</h4>
+${grafico(g.transmissao, {descricao: `Jogos do clube com e sem emissora: ${tr.com} com, ${tr.sem} sem`, classe: "grafico-pizza"})}
+${notaSemEmissora()}
+${g.emissoras ? html.fragment`${titulo(n + 1, "Jogos por emissora")}
 <p class="nota">
-A emissora que mais transmitiu jogos do clube foi <strong><a href="../emissoras/eleven-sports.html">Eleven Sports</a></strong>, com 5 jogos.  Um jogo com duas emissoras conta nas duas; "Sem emissora" entra como uma emissora.
+  ${reais.length ? html.fragment`A emissora que mais transmitiu jogos do clube foi <strong>${m.emissora(reais[0].emissora)}</strong>, com ${reais[0].jogos} jogo${reais[0].jogos > 1 ? "s" : ""}.` : ""}
+  Um jogo com duas emissoras conta nas duas; "Sem emissora" entra como uma emissora.
 </p>
-<figure class="grafico ">
-  <div class="grafico-area" data-grafico="esp-adulto-emissoras" role="img" aria-label="Barras com o número de jogos do clube por emissora">
-    <noscript>Barras com o número de jogos do clube por emissora</noscript>
-  </div>
-  <script type="application/json" id="esp-adulto-emissoras">{"$schema": "https://vega.github.io/schema/vega-lite/v6.4.1.json", "config": {"axis": {"domainColor": "#D6DDE3", "gridColor": "#D6DDE3", "labelColor": "#33424F", "labelFontSize": 13, "tickColor": "#D6DDE3", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontSize": 12, "titleFontWeight": "normal"}, "background": "transparent", "font": "IBM Plex Sans", "legend": {"labelColor": "#33424F", "labelFontSize": 13, "orient": "bottom", "titleColor": "#56677A", "titleFont": "IBM Plex Mono", "titleFontWeight": "normal"}, "range": {"category": ["#0B7FAE", "#D9472B", "#6E4FD8", "#B7791F", "#C0407F", "#977A0C", "#4A63D0", "#0A8F7F"]}, "text": {"color": "#0F1A24", "font": "IBM Plex Sans"}, "title": {"anchor": "start", "color": "#0F1A24", "font": "IBM Plex Sans", "fontSize": 15}, "view": {"stroke": null}}, "data": {"name": "dados"}, "datasets": {"dados": [{"emissora": "Sem emissora", "jogos": 6}, {"emissora": "Eleven Sports", "jogos": 5}, {"emissora": "CBF TV", "jogos": 3}]}, "height": 66, "layer": [{"encoding": {"color": {"condition": {"test": {"field": "emissora", "oneOf": ["Sem emissora"]}, "value": "#D9472B"}, "value": "#6E4FD8"}, "tooltip": [{"field": "emissora", "title": "Emissora", "type": "nominal"}, {"field": "jogos", "title": "Jogos", "type": "quantitative"}], "x": {"axis": null, "field": "jogos", "type": "quantitative"}, "y": {"field": "emissora", "sort": "-x", "title": null, "type": "nominal"}}, "mark": {"cornerRadiusEnd": 2, "type": "bar"}}, {"encoding": {"text": {"field": "jogos", "type": "quantitative"}, "x": {"axis": null, "field": "jogos", "type": "quantitative"}, "y": {"field": "emissora", "sort": "-x", "title": null, "type": "nominal"}}, "mark": {"align": "left", "dx": 4, "fontSize": 12, "type": "text"}}], "width": "container"}</script>
-</figure>
-
+${grafico(g.emissoras, {descricao: "Barras com o número de jogos do clube por emissora", largura})}` : ""}
 <div class="tabela-rolavel">
 <table>
   <thead>
@@ -930,54 +349,35 @@ A emissora que mais transmitiu jogos do clube foi <strong><a href="../emissoras/
       <th scope="col" class="num">Na edição</th>
     </tr>
   </thead>
-  <tbody>
-    <tr>
-      <th scope="row">A2 2019</th>
-      <td class="num">0 de 5 <span class="pct">(0%)</span></td>
-      <td class="num">3%</td>
-    </tr>
-    <tr>
-      <th scope="row">A2 2020</th>
-      <td class="num">3 de 4 <span class="pct">(75%)</span></td>
-      <td class="num">85%</td>
-    </tr>
-    <tr>
-      <th scope="row">A2 2021</th>
-      <td class="num">5 de 5 <span class="pct">(100%)</span></td>
-      <td class="num">99%</td>
-    </tr>
-  </tbody>
+  <tbody>${r.edicoes.map((e) => html`<tr>
+    <th scope="row">${nomeDaEdicao(e)}</th>
+    <td class="num">${e.transmissao.com} de ${e.transmissao.jogos} <span class="pct">(${porcentagem(e.transmissao.com, e.transmissao.jogos)})</span></td>
+    <td class="num">${porcentagem(e.transmissao_da_edicao ?? 0, 1)}</td>
+  </tr>`)}</tbody>
 </table>
 </div>
 
-<h3>Gols, cartões e trocas</h3>
-<div class="lado-a-lado">
+${titulo(n, "Gols, cartões e trocas")}
+${gt.jogos ? html.fragment`<div>
   <div>
-    <h4>Gols do clube por tipo</h4>
+    ${titulo(n + 1, "Gols do clube por tipo")}
     <div class="tabela-rolavel">
     <table>
       <thead><tr><th scope="col">Tipo</th><th scope="col" class="num">Gols</th></tr></thead>
-      <tbody>
-        <tr><th scope="row">Jogada</th><td class="num">7 <span class="pct">(70%)</span></td></tr>
-        <tr><th scope="row">Pênalti</th><td class="num">3 <span class="pct">(30%)</span></td></tr>
-        <tr><th scope="row">Falta</th><td class="num">0 <span class="pct">(0%)</span></td></tr>
-        <tr><th scope="row">Contra (das adversárias)</th><td class="num">0 <span class="pct">(0%)</span></td></tr>
-      </tbody>
+      <tbody>${[["Jogada", "normais"], ["Pênalti", "penalti"], ["Falta", "falta"], ["Contra (das adversárias)", "contra"]].map(([rotulo, chave]) =>
+        html`<tr><th scope="row">${rotulo}</th><td class="num">${gt.tipos[chave]} <span class="pct">(${porcentagem(gt.tipos[chave], golsDoClube)})</span></td></tr>`)}</tbody>
     </table>
     </div>
   </div>
   <div>
-    <h4>Cartões e trocas por jogo</h4>
+    ${titulo(n + 1, "Cartões e trocas por jogo")}
     <div class="tabela-rolavel">
     <table>
       <thead><tr><th scope="col"></th><th scope="col" class="num">Clube</th><th scope="col" class="num">Nas mesmas edições</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Cartões de atletas</th><td class="num">1,50</td><td class="num">1,80</td></tr>
-        <tr><th scope="row">Substituições</th><td class="num">3,21</td><td class="num">3,71</td></tr>
-        <tr><th scope="row">Trocas: 1º tempo</th><td class="num">9%</td><td class="num">7%</td></tr>
-        <tr><th scope="row">Trocas: intervalo</th><td class="num">29%</td><td class="num">14%</td></tr>
-        <tr><th scope="row">Trocas: 2º tempo</th><td class="num">62%</td><td class="num">76%</td></tr>
-        <tr><th scope="row">Trocas: acréscimos</th><td class="num">0%</td><td class="num">3%</td></tr>
+        <tr><th scope="row">Cartões de atletas</th><td class="num">${decimal(gt.cartoes_por_jogo ?? 0, 2)}</td><td class="num">${decimal(gt.cartoes_por_jogo_nas_edicoes ?? 0, 2)}</td></tr>
+        <tr><th scope="row">Substituições</th><td class="num">${decimal(gt.trocas_por_jogo ?? 0, 2)}</td><td class="num">${decimal(gt.trocas_por_jogo_nas_edicoes ?? 0, 2)}</td></tr>
+        ${gt.momento.map((l) => html`<tr><th scope="row">Trocas: ${l.momento.toLowerCase()}</th><td class="num">${porcentagem(l.clube, gt.trocas)}</td><td class="num">${porcentagem(l.edicoes, gt.trocas_nas_edicoes)}</td></tr>`)}
       </tbody>
     </table>
     </div>
@@ -986,31 +386,26 @@ A emissora que mais transmitiu jogos do clube foi <strong><a href="../emissoras/
 <p class="nota">
   Jogos com a bola rolando (sem W.O.). Cartões de atletas, inclusive no banco e depois do jogo. "Nas mesmas edições": a média por clube por jogo
   de todos os jogos das edições do clube nesta categoria. As linhas "Trocas" dizem em que momento as substituições aconteceram (proporção do total).
-</p>
+</p>` : html`<p>O clube não tem jogo com a bola rolando nesta categoria.</p>`}
 
-<h3>Arbitragem</h3>
-<p>
-  14 de 14 jogos do clube têm a árbitra principal informada.
-  Em 5 (36%), ela era da UF do clube.
-Nenhum jogo com VAR.</p>
-<h4>Árbitras principais com mais jogos do clube</h4>
+${titulo(n, "Arbitragem")}
+${ar.com_arbitra ? html.fragment`<p>
+  ${ar.com_arbitra} de ${ar.jogos} jogos do clube têm a árbitra principal informada.
+  Em ${ar.uf_do_clube} (${porcentagem(ar.uf_do_clube, ar.com_arbitra)}), ela era da UF do clube.
+  ${ar.com_var ? `${ar.com_var} jogo${ar.com_var > 1 ? "s" : ""} com VAR.` : "Nenhum jogo com VAR."}
+</p>
+${titulo(n + 1, "Árbitras principais com mais jogos do clube")}
 <div class="tabela-rolavel">
 <table>
   <thead><tr><th scope="col">Árbitra</th><th scope="col">UF</th><th scope="col" class="num">Jogos</th></tr></thead>
-  <tbody>
-    <tr><th scope="row"><a href="../arbitragem/samuel-dos-santos-santos.html">Samuel dos Santos Santos</a></th><td>AP</td><td class="num">3</td></tr>
-    <tr><th scope="row"><a href="../arbitragem/valdicleuson-silva-da-costa.html">Valdicleuson Silva da Costa</a></th><td>AP</td><td class="num">2</td></tr>
-    <tr><th scope="row"><a href="../arbitragem/amarilia-sampaio-coelho.html">Amarilia Sampaio Coelho</a></th><td>CE</td><td class="num">1</td></tr>
-    <tr><th scope="row"><a href="../arbitragem/antonio-carlos-pequeno-frutuoso.html">Antonio Carlos Pequeno Frutuoso</a></th><td>AM</td><td class="num">1</td></tr>
-    <tr><th scope="row"><a href="../arbitragem/antonio-magno-lima-cordeiro.html">Antonio Magno Lima Cordeiro</a></th><td>CE</td><td class="num">1</td></tr>
-  </tbody>
+  <tbody>${ar.mais_jogos.map((l) => html`<tr><th scope="row">${m.oficial(l.id_oficial, l.nome)}</th><td>${l.uf}</td><td class="num">${l.jogos}</td></tr>`)}</tbody>
 </table>
-</div>
+</div>` : html`<p>A CBF não informou a arbitragem dos jogos do clube nesta categoria.</p>`}
 
-<h3>Jogo a jogo</h3>
+${titulo(n, "Jogo a jogo")}
 <p>Os jogos do clube, por edição. Clique numa edição para abrir.</p>
-<details class="edicao-jogos">
-  <summary>A2 2019 <span class="sub">5 jogos · Saiu na 1ª fase</span></summary>
+${r.edicoes.map((e) => html`<details class="edicao-jogos" open=${r.edicoes.length === 1}>
+  <summary>${nomeDaEdicao(e)} <span class="sub">${e.jogos.length} jogo${e.jogos.length > 1 ? "s" : ""} · ${e.campanha.texto}</span></summary>
   <div class="tabela-rolavel">
   <table class="acervo">
     <thead>
@@ -1024,370 +419,198 @@ Nenhum jogo com VAR.</p>
         <th scope="col">Documentos</th>
       </tr>
     </thead>
-    <tbody>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2019/813395">CBF</a></td>
-        <td class="data-do-jogo">30/03/2019<span>Sábado</span><span>15:00</span></td>
-        <th scope="row">Ceara 4 x 0 Oratorio        </th>
-        <td>1ª fase</td>
-        <td>Cidade Vozao <span class="sub">Itaitinga (CE)</span></td>
-        <td><span class="alerta"><a href="../emissoras/sem-emissora.html">Sem emissora</a></span></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/16710162se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/16710162b.pdf">Boletim financeiro</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/16710162rdj.pdf">Relatório de jogo</a> · <span class="alerta">Indisponível</span></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2019/813412">CBF</a></td>
-        <td class="data-do-jogo">16/04/2019<span>Terça</span><span>19:00</span></td>
-        <th scope="row">Sao Valerio 3 x 2 Oratorio        </th>
-        <td>1ª fase</td>
-        <td>Domingos Santos <span class="sub">Palmas (TO)</span></td>
-        <td><span class="alerta"><a href="../emissoras/sem-emissora.html">Sem emissora</a></span></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101619se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101619b.pdf">Boletim financeiro</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101619rdj.pdf">Relatório de jogo</a></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2019/813430">CBF</a></td>
-        <td class="data-do-jogo">30/04/2019<span>Terça</span><span>19:00</span></td>
-        <th scope="row">Oratorio 1 x 1 Tiradentes-PI        </th>
-        <td>1ª fase</td>
-        <td>Zerao <span class="sub">Macapa (AP)</span></td>
-        <td><span class="alerta"><a href="../emissoras/sem-emissora.html">Sem emissora</a></span></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101637se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101637b.pdf">Boletim financeiro</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101637rdj.pdf">Relatório de jogo</a> · <span class="alerta">Indisponível</span></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2019/813449">CBF</a></td>
-        <td class="data-do-jogo">26/04/2019<span>Sexta</span><span>16:00</span></td>
-        <th scope="row">Luminense 3 x 0 Oratorio        </th>
-        <td>1ª fase</td>
-        <td>Castelao <span class="sub">Sao Luis (MA)</span></td>
-        <td><span class="alerta"><a href="../emissoras/sem-emissora.html">Sem emissora</a></span></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101656se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101656b.pdf">Boletim financeiro</a> · <span class="alerta">Indisponível</span></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101656rdj.pdf">Relatório de jogo</a></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2019/813466">CBF</a></td>
-        <td class="data-do-jogo">08/05/2019<span>Quarta</span><span>17:00</span></td>
-        <th scope="row">Oratorio 0 x 7 Esmac        </th>
-        <td>1ª fase</td>
-        <td>Zerao <span class="sub">Macapa (AP)</span></td>
-        <td><span class="alerta"><a href="../emissoras/sem-emissora.html">Sem emissora</a></span></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101673se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101673b.pdf">Boletim financeiro</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2019/167101673rdj.pdf">Relatório de jogo</a> · <span class="alerta">Indisponível</span></span></td>
-      </tr>
-    </tbody>
+    <tbody>${e.jogos.map((jogo) => html`<tr>
+      <td><a href=${jogo.jogo_url}>CBF</a></td>
+      <td class="data-do-jogo">${dataBR(jogo.data)}<span>${site.dias_da_semana[jogo.dia] ?? jogo.dia ?? "–"}</span><span>${jogo.hora ?? "–"}</span></td>
+      <th scope="row">${jogo.particularidade === "cancelado"
+        ? `${jogo.mandante} x ${jogo.visitante} (cancelado)`
+        : `${jogo.mandante} ${jogo.mandante_gols} x ${jogo.visitante_gols} ${jogo.visitante}`}${
+        jogo.mandante_penaltis != null ? html`<span class="sub">pênaltis ${jogo.mandante_penaltis} x ${jogo.visitante_penaltis}</span>` : ""}${
+        jogo.particularidade === "wo" ? html`<span class="sub">W.O.</span>` : ""}</th>
+      <td>${jogo.fase}</td>
+      <td>${jogo.estadio} <span class="sub">${jogo.cidade} (${jogo.uf})</span></td>
+      <td>${celulaDeEmissoras(jogo.emissoras)}</td>
+      <td class="doc">${Object.entries(site.tipos_de_documento).map(([tipo, nome]) => linhaDeDocumento(nome, jogo.documentos[tipo]))}</td>
+    </tr>`)}</tbody>
   </table>
   </div>
-</details>
-<details class="edicao-jogos">
-  <summary>A2 2020 <span class="sub">5 jogos · Saiu na 1ª fase</span></summary>
-  <div class="tabela-rolavel">
-  <table class="acervo">
-    <thead>
-      <tr>
-        <th scope="col">CBF</th>
-        <th scope="col">Data</th>
-        <th scope="col">Jogo</th>
-        <th scope="col">Fase</th>
-        <th scope="col">Local</th>
-        <th scope="col">Emissoras</th>
-        <th scope="col">Documentos</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2020/814977">CBF</a></td>
-        <td class="data-do-jogo">15/03/2020<span>Domingo</span><span>15:00</span></td>
-        <th scope="row">Ceara 5 x 0 Oratorio        </th>
-        <td>1ª fase</td>
-        <td>Cidade Vozao <span class="sub">Itaitinga (CE)</span></td>
-        <td><span class="alerta"><a href="../emissoras/sem-emissora.html">Sem emissora</a></span></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/16710161se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/16710161b.pdf">Boletim financeiro</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/16710161rdj.pdf">Relatório de jogo</a> · <span class="alerta">Indisponível</span></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2020/814995">CBF</a></td>
-        <td class="data-do-jogo">24/10/2020<span>Sábado</span><span>16:00</span></td>
-        <th scope="row">Oratorio 2 x 3 Santos Dumont        </th>
-        <td>1ª fase</td>
-        <td>Zerao <span class="sub">Macapa (AP)</span></td>
-        <td><a href="../emissoras/cbf-tv.html">CBF TV</a></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/167101619se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/167101619b.pdf">Boletim financeiro</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/167101619rdj.pdf">Relatório de jogo</a></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2020/815019">CBF</a></td>
-        <td class="data-do-jogo">30/10/2020<span>Sexta</span><span>15:30</span></td>
-        <th scope="row">Esmac 8 x 0 Oratorio        </th>
-        <td>1ª fase</td>
-        <td>Mangueirao <span class="sub">Belem (PA)</span></td>
-        <td><a href="../emissoras/cbf-tv.html">CBF TV</a></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/167101639se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/167101639b.pdf">Boletim financeiro</a> · <span class="alerta">Indisponível</span></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/167101639rdj.pdf">Relatório de jogo</a> · <span class="alerta">Indisponível</span></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2020/815037">CBF</a></td>
-        <td class="data-do-jogo">08/11/2020<span>Domingo</span><span>16:00</span></td>
-        <th scope="row">Tiradentes-PI 6 x 1 Oratorio        </th>
-        <td>1ª fase</td>
-        <td>Albertao <span class="sub">Teresina (PI)</span></td>
-        <td><a href="../emissoras/cbf-tv.html">CBF TV</a></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/167101657se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/167101657b.pdf">Boletim financeiro</a> · <span class="alerta">Indisponível</span></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2020/167101657rdj.pdf">Relatório de jogo</a></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2020/815054">CBF</a></td>
-        <td class="data-do-jogo">13/11/2020<span>Sexta</span><span>16:00</span></td>
-        <th scope="row">Oratorio x Timonense (cancelado)        </th>
-        <td>1ª fase</td>
-        <td>Zerao <span class="sub">Macapa (AP)</span></td>
-        <td><a href="../emissoras/cbf-tv.html">CBF TV</a></td>
-        <td class="doc"><span class="linha-doc">Súmula · <span class="alerta">Indisponível</span></span><span class="linha-doc">Boletim financeiro · <span class="alerta">Indisponível</span></span><span class="linha-doc">Relatório de jogo · <span class="alerta">Indisponível</span></span></td>
-      </tr>
-    </tbody>
-  </table>
-  </div>
-</details>
-<details class="edicao-jogos">
-  <summary>A2 2021 <span class="sub">5 jogos · Saiu na 1ª fase</span></summary>
-  <div class="tabela-rolavel">
-  <table class="acervo">
-    <thead>
-      <tr>
-        <th scope="col">CBF</th>
-        <th scope="col">Data</th>
-        <th scope="col">Jogo</th>
-        <th scope="col">Fase</th>
-        <th scope="col">Local</th>
-        <th scope="col">Emissoras</th>
-        <th scope="col">Documentos</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2021/819458">CBF</a></td>
-        <td class="data-do-jogo">16/05/2021<span>Domingo</span><span>16:00</span></td>
-        <th scope="row">Iranduba 7 x 1 Oratorio        </th>
-        <td>1ª fase</td>
-        <td>Carlos Zamith <span class="sub">Manaus (AM)</span></td>
-        <td><a href="../emissoras/eleven-sports.html">Eleven Sports</a></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/16710161se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/16710161b.pdf">Boletim financeiro</a> · <span class="alerta">Indisponível</span></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/16710161rdj.pdf">Relatório de jogo</a></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2021/819476">CBF</a></td>
-        <td class="data-do-jogo">22/05/2021<span>Sábado</span><span>16:00</span></td>
-        <th scope="row">Oratorio 0 x 3 Real Ariquemes        </th>
-        <td>1ª fase</td>
-        <td>Zerao <span class="sub">Macapa (AP)</span></td>
-        <td><a href="../emissoras/eleven-sports.html">Eleven Sports</a></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101619se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101619b.pdf">Boletim financeiro</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101619rdj.pdf">Relatório de jogo</a></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2021/819496">CBF</a></td>
-        <td class="data-do-jogo">29/05/2021<span>Sábado</span><span>19:00</span></td>
-        <th scope="row">ASSERMURB 2 x 2 Oratorio        </th>
-        <td>1ª fase</td>
-        <td>Florestao <span class="sub">Rio Branco (AC)</span></td>
-        <td><a href="../emissoras/eleven-sports.html">Eleven Sports</a></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101639se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101639b.pdf">Boletim financeiro</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101639rdj.pdf">Relatório de jogo</a></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2021/819514">CBF</a></td>
-        <td class="data-do-jogo">05/06/2021<span>Sábado</span><span>17:00</span></td>
-        <th scope="row">Sao Raimundo-RR 2 x 1 Oratorio        </th>
-        <td>1ª fase</td>
-        <td>Canarinho <span class="sub">Boa Vista (RR)</span></td>
-        <td><a href="../emissoras/eleven-sports.html">Eleven Sports</a></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101657se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101657b.pdf">Boletim financeiro</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101657rdj.pdf">Relatório de jogo</a></span></td>
-      </tr>
-      <tr>
-        <td><a href="https://www.cbf.com.br/futebol-brasileiro/jogos/campeonato-brasileiro/feminino-a2/2021/819531">CBF</a></td>
-        <td class="data-do-jogo">18/06/2021<span>Sexta</span><span>16:30</span></td>
-        <th scope="row">Oratorio 0 x 5 Esmac        </th>
-        <td>1ª fase</td>
-        <td>Zerao <span class="sub">Macapa (AP)</span></td>
-        <td><a href="../emissoras/eleven-sports.html">Eleven Sports</a></td>
-        <td class="doc"><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101674se.pdf">Súmula</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101674b.pdf">Boletim financeiro</a></span><span class="linha-doc"><a href="https://conteudo.cbf.com.br/sumulas/2021/167101674rdj.pdf">Relatório de jogo</a> · <span class="alerta">Indisponível</span></span></td>
-      </tr>
-    </tbody>
-  </table>
-  </div>
-</details>
+</details>`)}`;
+}
 
-<h3>Elenco</h3>
-<p>As atletas relacionadas pelo clube em cada ano, das que mais jogaram em campo para as que menos jogaram.</p>
+// Equipe titular mais frequente por ano (analise_clube.equipes_titulares), com a técnica e as trocas mais frequentes.
+const blocoDeEquipes = (anos, n) => html.fragment`${titulo(n, "Equipe titular mais frequente")}
+<p>Por ano: as 11 atletas que mais foram titulares, as 3 substituições mais frequentes e a técnica do ano. Clique num ano para abrir.</p>
+${anos.map((a) => html`<details class="edicao-jogos">
+  <summary>${a.ano} <span class="sub">${a.jogos} jogo${s(a.jogos)}</span></summary>
+  <p>
+    Técnica:
+    ${a.tecnica ? html.fragment`<strong>${m.profissional(a.tecnica.id, a.tecnica.nome)}</strong> (${a.tecnica.jogos} de ${a.jogos} jogos).`
+    : "não informada (a técnica vem da súmula, que entrou no banco só em 2026)."}
+  </p>
+  ${a.atletas.length ? html.fragment`${m.listaDeTitulares(a.atletas, a.jogos)}
+  ${a.substituicoes.length ? html.fragment`<p>Substituições mais frequentes:</p>
+  <ol>${a.substituicoes.map((t) => html`<li>saiu ${m.jogadora(t.saiu.id, t.saiu.nome || "atleta sem nome conhecido")},
+    entrou ${m.jogadora(t.entrou.id, t.entrou.nome || "atleta sem nome conhecido")}
+    <span class="sub">${t.jogos} jogo${s(t.jogos)}</span></li>`)}</ol>` : html`<p>Substituições: nenhuma.</p>`}`
+  : html`<p>As titulares do clube não foram informadas nesse ano.</p>`}
+</details>`)}
+<p class="nota">Jogos com a bola rolando (sem W.O.). A equipe não é uma formação que se repetiu: é a goleira que mais foi titular no gol e as 10 atletas que mais foram titulares na linha; no empate, vale a ordem alfabética. Substituições: todas as trocas do clube no ano; no empate, vale a ordem alfabética. Técnica: a que esteve em mais jogos do ano, pela súmula. A posição em campo não vem nos dados.</p>`;
+
+// Comissão técnica de uma categoria (analise_clube.comissao_tecnica, view profissional_por_clube): as técnicas de
+// cada edição, com período, jogos e desempenho; embaixo, a comissão completa, recolhida por ano.
+function blocoDaComissao(ct, n) {
+  const pessoas = (a) => Object.values(a.postos).reduce((soma, ps) => soma + ps.length, 0);
+  return html.fragment`${titulo(n, "Comissão técnica")}
+${ct.tecnicas.length ? html.fragment`<p>As técnicas de cada edição, na ordem em que dirigiram o clube, com o desempenho nos jogos em que estiveram no posto.</p>
 <div class="tabela-rolavel">
-<table class="tabela-ranking">
-  <tbody>
+<table>
+  <thead>
     <tr>
-      <th scope="row">Mais edições pelo clube</th>
-      <td>
-        <span class="ranking-posicao">1º</span>
-        <strong><a href="../jogadoras/clarissa-oliveira-de-freitas.html">Clarissa Oliveira de Freitas</a></strong>
-        <span class="sub">3 edições</span>
-      </td>
-      <td>
-        <span class="ranking-posicao">2º</span>
-        <strong><a href="../jogadoras/ediane-pereira-da-silva.html">Ediane Pereira da Silva</a></strong>
-        <span class="sub">3 edições</span>
-      </td>
-      <td>
-        <span class="ranking-posicao">3º</span>
-        <strong><a href="../jogadoras/emy-tayna-fontes-tavares.html">Emy Tayna Fontes Tavares</a></strong>
-        <span class="sub">3 edições</span>
-      </td>
+      <th scope="col">Edição</th>
+      <th scope="col">Técnica</th>
+      <th scope="col">Período</th>
+      ${m.cabecalhoDeDesempenho()}
     </tr>
-    <tr>
-      <th scope="row">Mais jogos pelo clube</th>
-      <td>
-        <span class="ranking-posicao">1º</span>
-        <strong><a href="../jogadoras/maiza-flexa-teixeira.html">Maiza Flexa Teixeira</a></strong>
-        <span class="sub">12 jogos</span>
-      </td>
-      <td>
-        <span class="ranking-posicao">2º</span>
-        <strong><a href="../jogadoras/keila-thais-soares-da-cunha.html">Keila Thais Soares da Cunha</a></strong>
-        <span class="sub">11 jogos</span>
-      </td>
-      <td>
-        <span class="ranking-posicao">3º</span>
-        <strong><a href="../jogadoras/adely-ruany-monteiro-de-carvalho.html">Adely Ruany Monteiro de Carvalho</a></strong>
-        <span class="sub">9 jogos</span>
-      </td>
-    </tr>
-    <tr>
-      <th scope="row">Mais gols pelo clube</th>
-      <td>
-        <span class="ranking-posicao">1º</span>
-        <strong><a href="../jogadoras/livia-figueira-tavares.html">Livia Figueira Tavares</a></strong>
-        <span class="sub">3 gols</span>
-      </td>
-      <td>
-        <span class="ranking-posicao">2º</span>
-        <strong><a href="../jogadoras/julle-soares-da-costa.html">Julle Soares da Costa</a></strong>
-        <span class="sub">2 gols</span>
-      </td>
-      <td>
-        <span class="ranking-posicao">3º</span>
-        <strong><a href="../jogadoras/ciranete-costa-almeida.html">Ciranete Costa Almeida</a></strong>
-        <span class="sub">1 gol</span>
-      </td>
-    </tr>
-  </tbody>
+  </thead>
+  <tbody>${ct.tecnicas.map((t) => html`<tr>
+    <th scope="row">${m.linkDaEdicao(t.competicao, t.ano)}</th>
+    <td>${m.profissional(t.id_profissional, t.nome)}</td>
+    <td>${m.periodo(t.data_primeiro_jogo_como_tecnica, t.data_ultimo_jogo_como_tecnica)}</td>
+    ${m.colunasDeDesempenho(t.desempenho)}
+  </tr>`)}</tbody>
 </table>
+</div>` : ""}
+${ct.anos.length ? html.fragment`<p>A comissão completa de cada ano, por posto, com os jogos de cada pessoa. Clique num ano para abrir.</p>
+${ct.anos.map((a) => html`<details class="edicao-jogos">
+  <summary>${a.ano} <span class="sub">${pessoas(a)} pessoa${s(pessoas(a))}</span></summary>
+  ${site.postos_da_comissao.filter(({posto}) => posto in a.postos).map(({posto, rotulo}) => html.fragment`<p><strong>${rotulo}</strong></p>
+  <ul class="lista-de-nomes">${a.postos[posto].map((p) => html`<li>${m.profissional(p.id, p.nome)} <span class="sub">${p.jogos} jogo${s(p.jogos)}</span></li>`)}</ul>`)}
+</details>`)}` : html`<p>Nenhuma comissão técnica registrada.</p>`}
+<p class="nota">A comissão técnica vem da súmula, que entrou no banco só em 2026. Jogos com a bola rolando (sem W.O.). Cada pessoa aparece no posto que mais ocupou na edição. Técnicas: dois técnicos registrados no mesmo jogo contam os dois.</p>`;
+}
+
+// Elenco do clube numa categoria (gera_site.elenco): ranking e, recolhido, um grupo por ano.
+const blocoDoElenco = (el, n) => html.fragment`${titulo(n, "Elenco")}
+<p>As atletas relacionadas pelo clube em cada ano, das que mais jogaram em campo para as que menos jogaram.</p>
+${m.tabelaRanking(el.ranking)}
+${el.anos.map((a) => html`<details class="edicao-jogos">
+  <summary>${a.ano} <span class="sub">${a.atletas.length} atleta${s(a.atletas.length)}</span></summary>
+  <ul class="lista-de-nomes">${a.atletas.map((at) => html`<li>${at.link ? html`<a href=${at.link}>${at.nome}</a>` : at.nome}${at.apelido ? html`<span class="apelido">${at.apelido}</span>` : ""}
+    <span class="sub">${at.jogos} jogo${s(at.jogos)} em campo${at.titular ? ` · ${at.titular} como titular` : ""}${at.gols ? ` · ${at.gols} gol${s(at.gols)}` : ""}</span></li>`)}</ul>
+</details>`)}
+<p class="nota">Em campo: como titular ou citada numa substituição do clube, entrando ou saindo. W.O. não conta. Gols: sem os contra.${
+  el.sem_nome ? ` ${el.sem_nome} atleta${el.sem_nome > 1 ? "s" : ""} sem nome conhecido ${el.sem_nome > 1 ? "ficam" : "fica"} fora da lista.` : ""}</p>`;
+
+// Uma categoria (Adulto, Sub-20, Sub-17): o perfil do clube nela, ou o aviso de que não a disputou.
+function blocoDaCategoria(contexto, chave, n, largura) {
+  const cat = contexto.clube.categorias.find((c) => c.chave === chave);
+  if (!cat.perfil) return html`<p class="sem-historico">O clube não tem histórico de disputa nesta categoria.</p>`;
+  return html.fragment`${blocoDoPerfil(cat.perfil, contexto.graficos_das_categorias[chave],
+    d.todos.graficos_das_categorias[chave].trajetoria, n, largura)}
+${blocoDoElenco(contexto.elencos[chave], n)}
+${blocoDeEquipes(cat.perfil.equipes_titulares, n)}
+${blocoDaComissao(cat.perfil.comissao_tecnica, n)}`;
+}
+
+// A Geral: trajetória, divisões por ano, desempenho por categoria, confrontos e emissoras.
+function secaoGeral(contexto, largura) {
+  const c = contexto.clube;
+  const tr = c.geral.transmissao;
+  const categorias = c.categorias;
+  return html`<section id="geral">
+  <h2 class="titulo-de-secao">Geral${ano ? ` · ${ano}` : ""}</h2>
+
+  <h3>Trajetória</h3>
+  <p>A fase alcançada em cada edição, uma linha por categoria.</p>
+  ${grafico(d.todos.grafico_trajetoria, {descricao: "Fase alcançada pelo clube em cada edição, por categoria", classe: "grafico-largo", largura: Math.min(largura, 760), anoDestacado: ano})}
+  <p class="nota">
+    A campanha segue a classificação calculada pelo site, com pontos, vitórias, saldo de gols e gols pró como
+    critérios provisórios, enquanto os regulamentos de cada edição são conferidos.
+  </p>
+
+  <h3>Divisões por ano</h3>
+  <p>A competição que o clube disputou em cada categoria, ano a ano.</p>
+  <div class="tabela-rolavel">
+  <table>
+    <thead><tr><th scope="col">Ano</th>${categorias.map((k) => html`<th scope="col">${k.titulo}</th>`)}</tr></thead>
+    <tbody>${c.geral.divisoes.map((l) => html`<tr>
+      <th scope="row">${l.ano}</th>
+      ${categorias.map((k) => html`<td>${l[k.chave] ? m.linkDaEdicao(l[k.chave], l.ano) : "–"}</td>`)}
+    </tr>`)}</tbody>
+  </table>
+  </div>
+
+  <h3>Desempenho</h3>
+  <div class="tabela-rolavel">
+  <table>
+    <thead><tr><th scope="col">Categoria</th>${m.cabecalhoDeDesempenho()}</tr></thead>
+    <tbody>${categorias.filter((k) => k.perfil).map((k) => html`<tr><th scope="row">${k.titulo}</th>${m.colunasDeDesempenho(k.desempenho)}</tr>`)}</tbody>
+    <tfoot>
+      <tr><th scope="row">Total</th>${m.colunasDeDesempenho(c.geral.desempenho)}</tr>
+    </tfoot>
+  </table>
+  </div>
+
+  ${blocoDeConfrontos(c.geral.confrontos, 3)}
+
+  <h3>Emissoras</h3>
+  <p>
+    <strong class="alerta">${tr.sem} de ${tr.jogos} jogos do clube (${porcentagem(tr.sem, tr.jogos)})</strong> não tiveram emissora,
+    e ${tr.com} (${porcentagem(tr.com, tr.jogos)}) tiveram ao menos uma.
+  </p>
+  ${grafico(contexto.grafico_transmissao, {descricao: `Jogos do clube com e sem emissora: ${tr.com} com, ${tr.sem} sem`, classe: "grafico-pizza"})}
+  ${notaSemEmissora()}
+</section>`;
+}
+return {tabelaPorEdicao,tabelaDeLocais,celulaDeEmissoras,linhaDeDocumento,blocoDoLado,blocoDeConfrontos,blocoDeResultados,blocoDoPerfil,blocoDeEquipes,blocoDaComissao,blocoDoElenco,blocoDaCategoria,secaoGeral};
+}});
+
+define({id: "6a31ce84", inputs: ["ano","d","categoria","display","secaoGeral","width","CATEGORIAS","site","html","blocoDaCategoria"], outputs: ["contexto"], body: (ano,d,categoria,display,secaoGeral,width,CATEGORIAS,site,html,blocoDaCategoria) => {
+// ================================================================== a categoria escolhida
+// todos os jogos ou só os do ano escolhido; a trajetória mostra sempre todos os anos, com o ano em destaque
+const contexto = ano === null ? d.todos : d.anos[ano];
+if (categoria === "geral") {
+  display(secaoGeral(contexto, width));
+} else {
+  const cat = CATEGORIAS.find((c) => c.chave === categoria);
+  const nota = site.nota_da_categoria[categoria];
+  display(html`<section id=${categoria} class=${`categoria-${categoria}`}>
+    <h2 class="titulo-de-secao">${cat.titulo}${ano ? ` · ${ano}` : ""}${nota ? html`<span class="sub">${nota}</span>` : ""}</h2>
+    ${blocoDaCategoria(contexto, categoria, 3, width)}
+  </section>`);
+}
+return {contexto};
+}});
+
+</script>
+</head>
+<body>
+<div id="observablehq-center">
+<header id="observablehq-header">
+<div class="faixa-redes">
+  <p><a href="https://instagram.com/raiox_futebol" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://x.com/raiox_futebol" target="_blank" rel="noopener noreferrer">X (Twitter)</a> · @raiox_futebol</p>
 </div>
-
-<details class="edicao-jogos">
-  <summary>2019 <span class="sub">22 atletas</span></summary>
-  <ul class="lista-de-nomes">
-    <li><a href="../jogadoras/ediane-pereira-da-silva.html">Ediane Pereira da Silva</a><span class="apelido">Ediane</span>      <span class="sub">5 jogos em campo · 4 como titular</span></li>
-    <li><a href="../jogadoras/jessica-alves-sales.html">Jessica Alves Sales</a><span class="apelido">Jessica</span>      <span class="sub">5 jogos em campo · 4 como titular</span></li>
-    <li><a href="../jogadoras/juliana-furtado-oliveira.html">Juliana Furtado Oliveira</a><span class="apelido">Juliana</span>      <span class="sub">5 jogos em campo · 3 como titular</span></li>
-    <li><a href="../jogadoras/julle-soares-da-costa.html">Julle Soares da Costa</a><span class="apelido">Julle</span>      <span class="sub">5 jogos em campo · 4 como titular · 2 gols</span></li>
-    <li><a href="../jogadoras/keila-thais-soares-da-cunha.html">Keila Thais Soares da Cunha</a><span class="apelido">Loirinha</span>      <span class="sub">5 jogos em campo · 5 como titular</span></li>
-    <li><a href="../jogadoras/thais-de-lima-correa.html">Thais de Lima Correa</a><span class="apelido">Thais</span>      <span class="sub">5 jogos em campo · 5 como titular</span></li>
-    <li><a href="../jogadoras/valeria-teixeira-da-cunha.html">Valeria Teixeira da Cunha</a><span class="apelido">Valeria</span>      <span class="sub">5 jogos em campo · 5 como titular</span></li>
-    <li><a href="../jogadoras/artemisia-pinheiro-de-oliveira.html">Artemisia Pinheiro de Oliveira</a><span class="apelido">Artemisia</span>      <span class="sub">4 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/ciranete-costa-almeida.html">Ciranete Costa Almeida</a><span class="apelido">Ciranete</span>      <span class="sub">4 jogos em campo · 4 como titular · 1 gol</span></li>
-    <li><a href="../jogadoras/lorrana-ferreira-morais.html">Lorrana Ferreira Morais</a><span class="apelido">Lorrana</span>      <span class="sub">4 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/danielly-santos-monteiro.html">Danielly Santos Monteiro</a><span class="apelido">Danizinha</span>      <span class="sub">3 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/maiza-flexa-teixeira.html">Maiza Flexa Teixeira</a><span class="apelido">Maiza</span>      <span class="sub">3 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/maria-santana-leao-almeida.html">Maria Santana Leao Almeida</a><span class="apelido">Santana</span>      <span class="sub">3 jogos em campo · 3 como titular</span></li>
-    <li><a href="../jogadoras/anny-victoria-mira-monteiro.html">Anny Victoria Mira Monteiro</a><span class="apelido">Vick</span>      <span class="sub">2 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/emy-tayna-fontes-tavares.html">Emy Tayna Fontes Tavares</a><span class="apelido">Emy</span>      <span class="sub">2 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/josiane-dos-santos-goncalves.html">Josiane dos Santos Goncalves</a><span class="apelido">Dika</span>      <span class="sub">2 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/rozangela-lemos-do-espirito-santo.html">Rozangela Lemos do Espirito Santo</a><span class="apelido">Rozangela</span>      <span class="sub">2 jogos em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/clarissa-oliveira-de-freitas.html">Clarissa Oliveira de Freitas</a><span class="apelido">Clarissa</span>      <span class="sub">1 jogo em campo</span></li>
-    <li><a href="../jogadoras/nivea-maria-borges-das-neves.html">Nivea Maria Borges das Neves</a><span class="apelido">Nivea Maria</span>      <span class="sub">1 jogo em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/renata-alfaia-santos.html">Renata Alfaia Santos</a><span class="apelido">Renatinha</span>      <span class="sub">1 jogo em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/rose-irlane-santos-do-espirito-santo.html">Rose Irlane Santos do Espirito Santo</a><span class="apelido">Rose</span>      <span class="sub">1 jogo em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/michele-da-conceicao-ataide-de-vasconcelos.html">Michele da Conceicao Ataide de Vasconcelos</a><span class="apelido">Michele</span>      <span class="sub">0 jogos em campo</span></li>
-  </ul>
-</details>
-<details class="edicao-jogos">
-  <summary>2020 <span class="sub">30 atletas</span></summary>
-  <ul class="lista-de-nomes">
-    <li><a href="../jogadoras/adely-ruany-monteiro-de-carvalho.html">Adely Ruany Monteiro de Carvalho</a><span class="apelido">Ruany</span>      <span class="sub">4 jogos em campo · 4 como titular</span></li>
-    <li><a href="../jogadoras/eloane-souza-de-aquino.html">Eloane Souza de Aquino</a><span class="apelido">Eloane</span>      <span class="sub">4 jogos em campo · 4 como titular</span></li>
-    <li><a href="../jogadoras/emily-de-jesus-rodrigues.html">Emily de Jesus Rodrigues</a><span class="apelido">Emily</span>      <span class="sub">4 jogos em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/emy-tayna-fontes-tavares.html">Emy Tayna Fontes Tavares</a><span class="apelido">Emy</span>      <span class="sub">4 jogos em campo · 4 como titular</span></li>
-    <li><a href="../jogadoras/maiza-flexa-teixeira.html">Maiza Flexa Teixeira</a><span class="apelido">Maiza</span>      <span class="sub">4 jogos em campo · 4 como titular · 1 gol</span></li>
-    <li><a href="../jogadoras/railana-ramos-de-almeida.html">Railana Ramos de Almeida</a><span class="apelido">Railana</span>      <span class="sub">4 jogos em campo · 4 como titular</span></li>
-    <li><a href="../jogadoras/gleici-kelli-santos-aguiar.html">Gleici Kelli Santos Aguiar</a><span class="apelido">Gleici</span>      <span class="sub">3 jogos em campo · 3 como titular · 1 gol</span></li>
-    <li><a href="../jogadoras/keila-thais-soares-da-cunha.html">Keila Thais Soares da Cunha</a><span class="apelido">Loirinha</span>      <span class="sub">3 jogos em campo · 3 como titular</span></li>
-    <li><a href="../jogadoras/mayara-cristina-dos-santos-carvalho.html">Mayara Cristina dos Santos Carvalho</a><span class="apelido">Mayara</span>      <span class="sub">3 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/clarissa-oliveira-de-freitas.html">Clarissa Oliveira de Freitas</a><span class="apelido">Clarissa</span>      <span class="sub">2 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/ediane-pereira-da-silva.html">Ediane Pereira da Silva</a><span class="apelido">Ediane</span>      <span class="sub">2 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/gessica-moraes-marques.html">Gessica Moraes Marques</a><span class="apelido">Ge</span>      <span class="sub">2 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/jhesica-viana-cavalcante.html">Jhesica Viana Cavalcante</a><span class="apelido">Jhesica</span>      <span class="sub">2 jogos em campo · 2 como titular · 1 gol</span></li>
-    <li><a href="../jogadoras/leandra-ferreira-gomes.html">Leandra Ferreira Gomes</a><span class="apelido">Leandra</span>      <span class="sub">2 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/naudima-duarte-da-silva.html">Naudima Duarte da Silva</a><span class="apelido">Naudima</span>      <span class="sub">2 jogos em campo</span></li>
-    <li><a href="../jogadoras/rayane-trindade-cruz.html">Rayane Trindade Cruz</a><span class="apelido">Rayane</span>      <span class="sub">2 jogos em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/vanessa-tiana-panteleao-de-sousa.html">Vanessa Tiana Panteleao de Sousa</a><span class="apelido">Vanessa</span>      <span class="sub">2 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/vivian-cristina-costa-de-souza.html">Vivian Cristina Costa de Souza</a><span class="apelido">Vivian</span>      <span class="sub">2 jogos em campo</span></li>
-    <li><a href="../jogadoras/adlyne-rayssa-da-costa-silva-borges.html">Adlyne Rayssa da Costa Silva Borges</a><span class="apelido">Adlyne</span>      <span class="sub">1 jogo em campo</span></li>
-    <li><a href="../jogadoras/fabiane-de-oliveira-da-conceicao.html">Fabiane de Oliveira da Conceicao</a><span class="apelido">Fabi</span>      <span class="sub">1 jogo em campo</span></li>
-    <li><a href="../jogadoras/gabriela-sullivan-ferreira-guerreiro.html">Gabriela Sullivan Ferreira Guerreiro</a><span class="apelido">Gaby</span>      <span class="sub">1 jogo em campo</span></li>
-    <li><a href="../jogadoras/juliana-goncalves-pereira.html">Juliana Goncalves Pereira</a><span class="apelido">Juh Lourenco</span>      <span class="sub">1 jogo em campo</span></li>
-    <li><a href="../jogadoras/laura-paula-souza-dos-santos.html">Laura Paula Souza dos Santos</a><span class="apelido">Laura</span>      <span class="sub">1 jogo em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/randryelle-serra-da-silva.html">Randryelle Serra da Silva</a><span class="apelido">Randryelle</span>      <span class="sub">1 jogo em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/renata-alfaia-santos.html">Renata Alfaia Santos</a><span class="apelido">Renatinha</span>      <span class="sub">1 jogo em campo</span></li>
-    <li><a href="../jogadoras/uli-patriny-nunes-pacheco.html">Uli Patriny Nunes Pacheco</a><span class="apelido">Uli</span>      <span class="sub">1 jogo em campo</span></li>
-    <li><a href="../jogadoras/daniela-de-oliveira-ribeiro.html">Daniela de Oliveira Ribeiro</a><span class="apelido">Daniela</span>      <span class="sub">0 jogos em campo</span></li>
-    <li><a href="../jogadoras/marcele-leao-almeida.html">Marcele Leao Almeida</a><span class="apelido">Marcele</span>      <span class="sub">0 jogos em campo</span></li>
-    <li><a href="../jogadoras/maria-santana-leao-almeida.html">Maria Santana Leao Almeida</a><span class="apelido">Santana</span>      <span class="sub">0 jogos em campo</span></li>
-    <li><a href="../jogadoras/neudiane-ubaiara-tavares.html">Neudiane Ubaiara Tavares</a><span class="apelido">Neudiane</span>      <span class="sub">0 jogos em campo</span></li>
-  </ul>
-</details>
-<details class="edicao-jogos">
-  <summary>2021 <span class="sub">28 atletas</span></summary>
-  <ul class="lista-de-nomes">
-    <li><a href="../jogadoras/adely-ruany-monteiro-de-carvalho.html">Adely Ruany Monteiro de Carvalho</a><span class="apelido">Ruany</span>      <span class="sub">5 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/leandra-ferreira-gomes.html">Leandra Ferreira Gomes</a><span class="apelido">Leandra</span>      <span class="sub">5 jogos em campo · 5 como titular</span></li>
-    <li><a href="../jogadoras/luana-silva-pereira.html">Luana Silva Pereira</a><span class="apelido">Makolly</span>      <span class="sub">5 jogos em campo · 5 como titular</span></li>
-    <li><a href="../jogadoras/maiza-flexa-teixeira.html">Maiza Flexa Teixeira</a><span class="apelido">Maiza</span>      <span class="sub">5 jogos em campo · 4 como titular</span></li>
-    <li><a href="../jogadoras/michele-da-conceicao-ataide-de-vasconcelos.html">Michele da Conceicao Ataide de Vasconcelos</a><span class="apelido">Michele</span>      <span class="sub">5 jogos em campo · 5 como titular</span></li>
-    <li><a href="../jogadoras/laura-paula-souza-dos-santos.html">Laura Paula Souza dos Santos</a><span class="apelido">Laura</span>      <span class="sub">4 jogos em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/mayara-cristina-dos-santos-carvalho.html">Mayara Cristina dos Santos Carvalho</a><span class="apelido">Mayara</span>      <span class="sub">4 jogos em campo · 4 como titular</span></li>
-    <li><a href="../jogadoras/railana-ramos-de-almeida.html">Railana Ramos de Almeida</a><span class="apelido">Railana</span>      <span class="sub">4 jogos em campo · 4 como titular</span></li>
-    <li><a href="../jogadoras/clarissa-oliveira-de-freitas.html">Clarissa Oliveira de Freitas</a><span class="apelido">Clarissa</span>      <span class="sub">3 jogos em campo · 3 como titular</span></li>
-    <li><a href="../jogadoras/emy-tayna-fontes-tavares.html">Emy Tayna Fontes Tavares</a><span class="apelido">Emy</span>      <span class="sub">3 jogos em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/gessica-moraes-marques.html">Gessica Moraes Marques</a><span class="apelido">Ge</span>      <span class="sub">3 jogos em campo · 3 como titular</span></li>
-    <li><a href="../jogadoras/julle-soares-da-costa.html">Julle Soares da Costa</a><span class="apelido">Julle</span>      <span class="sub">3 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/keila-thais-soares-da-cunha.html">Keila Thais Soares da Cunha</a><span class="apelido">Loirinha</span>      <span class="sub">3 jogos em campo · 3 como titular</span></li>
-    <li><a href="../jogadoras/livia-figueira-tavares.html">Livia Figueira Tavares</a><span class="apelido">Livia</span>      <span class="sub">3 jogos em campo · 3 como titular · 3 gols</span></li>
-    <li><a href="../jogadoras/rita-karollayne-pantoja-de-almondes.html">Rita Karollayne Pantoja de Almondes</a><span class="apelido">Rita</span>      <span class="sub">3 jogos em campo · 3 como titular</span></li>
-    <li><a href="../jogadoras/diele-da-costa-freitas.html">Diele da Costa Freitas</a><span class="apelido">Diele</span>      <span class="sub">2 jogos em campo</span></li>
-    <li><a href="../jogadoras/ediane-pereira-da-silva.html">Ediane Pereira da Silva</a><span class="apelido">Ediane</span>      <span class="sub">2 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/naudima-duarte-da-silva.html">Naudima Duarte da Silva</a><span class="apelido">Naudima</span>      <span class="sub">2 jogos em campo · 1 como titular · 1 gol</span></li>
-    <li><a href="../jogadoras/raissa-sabrina-cabral-ferreira.html">Raissa Sabrina Cabral Ferreira</a><span class="apelido">Lora</span>      <span class="sub">2 jogos em campo</span></li>
-    <li><a href="../jogadoras/thais-de-lima-correa.html">Thais de Lima Correa</a><span class="apelido">Thais</span>      <span class="sub">2 jogos em campo · 2 como titular</span></li>
-    <li><a href="../jogadoras/gleici-kelli-santos-aguiar.html">Gleici Kelli Santos Aguiar</a><span class="apelido">Gleici</span>      <span class="sub">1 jogo em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/monique-aparecida-almeida-de-carvalho.html">Monique Aparecida Almeida de Carvalho</a><span class="apelido">Monique</span>      <span class="sub">1 jogo em campo</span></li>
-    <li><a href="../jogadoras/neudiane-ubaiara-tavares.html">Neudiane Ubaiara Tavares</a><span class="apelido">Neudiane</span>      <span class="sub">1 jogo em campo · 1 como titular</span></li>
-    <li><a href="../jogadoras/rayane-trindade-cruz.html">Rayane Trindade Cruz</a><span class="apelido">Rayane</span>      <span class="sub">1 jogo em campo</span></li>
-    <li><a href="../jogadoras/adlyne-rayssa-da-costa-silva-borges.html">Adlyne Rayssa da Costa Silva Borges</a><span class="apelido">Adlyne</span>      <span class="sub">0 jogos em campo</span></li>
-    <li><a href="../jogadoras/edimara-correa-lima.html">Edimara Correa Lima</a><span class="apelido">Edimara</span>      <span class="sub">0 jogos em campo</span></li>
-    <li><a href="../jogadoras/marcele-leao-almeida.html">Marcele Leao Almeida</a><span class="apelido">Marcele</span>      <span class="sub">0 jogos em campo</span></li>
-    <li><a href="../jogadoras/maria-santana-leao-almeida.html">Maria Santana Leao Almeida</a><span class="apelido">Santana</span>      <span class="sub">0 jogos em campo</span></li>
-  </ul>
-</details>
-<p class="nota">Em campo: como titular ou citada numa substituição do clube, entrando ou saindo. W.O. não conta. Gols: sem os contra.</p>
-
-
-</section>
-
-<section id="sub20" class="categoria-sub20">
-  <h2 class="titulo-de-secao">Sub-20<span class="sub">inclui a Sub-18, de 2019 a 2021</span></h2>
-  <p class="sem-historico">O clube não tem histórico de disputa nesta categoria.</p>
-
-</section>
-
-<section id="sub17" class="categoria-sub17">
-  <h2 class="titulo-de-secao">Sub-17<span class="sub">inclui a Sub-16, de 2019 a 2021</span></h2>
-  <p class="sem-historico">O clube não tem histórico de disputa nesta categoria.</p>
-
-</section>
-  </main>
-
-  <footer class="rodape">
-    <p class="rodape-conteudo">Raio-X Futebol de Mulheres · dados oficiais da CBF · cobertura do banco de dados: 2026 · atualizado em 18/12/2026 14:00</p>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
-  <script src="../estatico/graficos.js"></script>
+<div class="topo-conteudo">
+  <a class="marca" href="../index.html"><img class="carimbo" src="../_file/estatico/carimbo.5c5343e5.png" alt="" width="40" height="40"><strong>Raio-X Futebol de Mulheres</strong></a>
+  <nav aria-label="Seções"><a href="../competicoes/index.html">Competições</a><a href="../estadios/index.html">Estádios</a><a href="./index.html" aria-current="page">Clubes</a><a href="../confrontos.html">Confrontos</a><a href="../jogadoras/index.html">Jogadoras</a><a href="../comissao/index.html">Comissão Técnica</a><a href="../arbitragem/index.html">Árbitras</a><a href="../emissoras/index.html">Emissoras</a><a href="../preservacao/index.html">Preservação</a><a href="../viz/index.html">Viz</a><a href="../graficos/index.html">Gráficos</a></nav>
+</div>
+</header>
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:14d8a7c3:--></div>
+<div class="observablehq observablehq--block"><!--:447f3b97:--></div>
+<div class="observablehq observablehq--block"><!--:ba3d0d34:--></div>
+<div class="observablehq observablehq--block"><!--:467038f3:--></div>
+<div class="observablehq observablehq--block"><!--:63db40f0:--></div>
+<div class="painel">
+  <div class="painel-linha"><span class="painel-rotulo">Categoria</span><observablehq-loading></observablehq-loading><!--:3ba0d26f:--></div>
+  <div class="painel-linha"><span class="painel-rotulo">Ano</span><observablehq-loading></observablehq-loading><!--:6f33aded:--></div>
+</div>
+<div class="observablehq observablehq--block"><!--:f74cb821:--></div>
+<div class="observablehq observablehq--block"><!--:6a31ce84:--></div>
+</main>
+<footer id="observablehq-footer">
+<div><p class="rodape-conteudo">Raio-X Futebol de Mulheres · dados oficiais da CBF · cobertura do banco de dados: 2026 · atualizado em 19/12/2026 10:32</p></div>
+</footer>
+</div>
 </body>
 </html>

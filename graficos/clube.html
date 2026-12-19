@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Clube · Gráficos · Raio-X Futebol de Mulheres</title>
+
+<link rel="preload" as="style" href="../_import/estilo.ee9d6818.css">
+<link rel="preload" as="style" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="stylesheet" type="text/css" href="../_import/estilo.ee9d6818.css">
+<link rel="stylesheet" type="text/css" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="modulepreload" href="../_observablehq/client.32764a53.js">
+<link rel="modulepreload" href="../_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="../_observablehq/stdlib.bff11564.js">
+<link rel="modulepreload" href="../_import/components/raiox.8b8545f2.js">
+<link rel="modulepreload" href="../_import/components/laboratorio.1d97f307.js">
+<link rel="modulepreload" href="../_import/components/trajetoria.fd70e7dc.js">
+<link rel="modulepreload" href="../_import/components/gantt.2eba783b.js">
+<link rel="modulepreload" href="../_npm/d3@7.9.2/172963d6.js">
+<link rel="modulepreload" href="../_npm/htl@1.0.0/11521f02.js">
+<link rel="modulepreload" href="../_observablehq/stdlib/inputs.3f460541.js">
+<link rel="modulepreload" href="../_npm/@observablehq/plot@0.6.19/2e9f152c.js">
+<link rel="modulepreload" href="../_observablehq/stdlib/zip.5ef8eb0e.js">
+<link rel="modulepreload" href="../_npm/isoformat@0.2.1/604cb63b.js">
+<link rel="modulepreload" href="../_npm/jszip@3.10.2/1a2e9f10.js">
+<link rel="modulepreload" href="../_npm/d3-array@3.2.5/52d144d7.js">
+<link rel="modulepreload" href="../_npm/d3-axis@3.0.1/c0e5fbdf.js">
+<link rel="modulepreload" href="../_npm/d3-brush@3.0.1/321ca391.js">
+<link rel="modulepreload" href="../_npm/d3-chord@3.0.2/468a53d3.js">
+<link rel="modulepreload" href="../_npm/d3-color@3.1.1/91613843.js">
+<link rel="modulepreload" href="../_npm/d3-contour@4.0.3/8e79d948.js">
+<link rel="modulepreload" href="../_npm/d3-delaunay@6.0.6/d6c84ddb.js">
+<link rel="modulepreload" href="../_npm/d3-dispatch@3.0.2/a70bd0ef.js">
+<link rel="modulepreload" href="../_npm/d3-drag@3.0.1/47229f37.js">
+<link rel="modulepreload" href="../_npm/d3-dsv@3.0.2/4a4147a2.js">
+<link rel="modulepreload" href="../_npm/d3-ease@3.0.2/ca4f77fd.js">
+<link rel="modulepreload" href="../_npm/d3-fetch@3.0.2/eef84249.js">
+<link rel="modulepreload" href="../_npm/d3-force@3.0.1/c1b23a7b.js">
+<link rel="modulepreload" href="../_npm/d3-format@3.1.3/b1442952.js">
+<link rel="modulepreload" href="../_npm/d3-geo@3.1.2/e07dc79e.js">
+<link rel="modulepreload" href="../_npm/d3-hierarchy@3.1.3/d3b0a1aa.js">
+<link rel="modulepreload" href="../_npm/d3-interpolate@3.0.2/6de199be.js">
+<link rel="modulepreload" href="../_npm/d3-path@3.1.1/9eb769d3.js">
+<link rel="modulepreload" href="../_npm/d3-polygon@3.0.2/93595b54.js">
+<link rel="modulepreload" href="../_npm/d3-quadtree@3.0.2/80bafd54.js">
+<link rel="modulepreload" href="../_npm/d3-random@3.0.2/8bf3f736.js">
+<link rel="modulepreload" href="../_npm/d3-scale@4.0.3/d15d690b.js">
+<link rel="modulepreload" href="../_npm/d3-scale-chromatic@3.1.1/287966da.js">
+<link rel="modulepreload" href="../_npm/d3-selection@3.0.1/c4158eb5.js">
+<link rel="modulepreload" href="../_npm/d3-shape@3.2.1/a41eab18.js">
+<link rel="modulepreload" href="../_npm/d3-time@3.1.1/acaa76bc.js">
+<link rel="modulepreload" href="../_npm/d3-time-format@4.1.1/d561e9cd.js">
+<link rel="modulepreload" href="../_npm/d3-timer@3.0.2/ea7e7cf7.js">
+<link rel="modulepreload" href="../_npm/d3-transition@3.0.2/f861168f.js">
+<link rel="modulepreload" href="../_npm/d3-zoom@3.0.1/c1f09323.js">
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QZ8F2M42MD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QZ8F2M42MD');
+</script>
+<meta name="description" content="Laboratório de gráficos: a página de clube do piloto">
+<link rel="icon" type="image/png" href="../_file/estatico/favicon.5df2eec0.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<script type="module">
+
+import {define} from "../_observablehq/client.32764a53.js";
+import {registerFile} from "../_observablehq/stdlib.bff11564.js";
+
+registerFile("../data/campanhas.json", {"name":"../data/campanhas.json","mimeType":"application/json","path":"../_file/data/campanhas.e21e9fd3.json","lastModified":1797687284318,"size":116910});
+registerFile("../data/clubes.json", {"name":"../data/clubes.json","mimeType":"application/json","path":"../_file/data/clubes.69ed4768.json","lastModified":1797687244034,"size":14308});
+registerFile("../data/incompletude.json", {"name":"../data/incompletude.json","mimeType":"application/json","path":"../_file/data/incompletude.90ccbd70.json","lastModified":1797687252539,"size":499});
+registerFile("../data/laboratorio.zip", {"name":"../data/laboratorio.zip","mimeType":"application/zip","path":"../_file/data/laboratorio.d4de9a82.zip","lastModified":1797687282508,"size":523477});
+
+define({id: "44b597e6", inputs: ["FileAttachment"], outputs: ["CATEGORIAS","CATEGORIA","desempenho","disputado","dataBR","diaDaSemana","milhar","normaliza","ordemDaCompeticao","botoes","incompletude","rolavel","cabecalhoDeDesempenho","colunasDeDesempenho","cartoesDeDesempenho","documentos","trajetoria","blocoDeTecnicas","clubes","laboratorio","campanhasDoSite","incompletudePorAno"], body: async (FileAttachment) => {
+const [{CATEGORIAS, CATEGORIA, desempenho, disputado, dataBR, diaDaSemana, milhar, normaliza, ordemDaCompeticao}, {botoes, incompletude, rolavel, cabecalhoDeDesempenho, colunasDeDesempenho, cartoesDeDesempenho, documentos}, {trajetoria}, {blocoDeTecnicas}] = await Promise.all([import("../_import/components/raiox.8b8545f2.js"), import("../_import/components/laboratorio.1d97f307.js"), import("../_import/components/trajetoria.fd70e7dc.js"), import("../_import/components/gantt.2eba783b.js")]);
+// Laboratório de gráficos, só em desenvolvimento: a página de clube do piloto, com o que não foi para a página do
+// clube do site (Gantt das técnicas, filtros do jogo a jogo, adversários com link para Confrontos). Uma página para
+// todos os clubes: o clube vem do endereço (clube.html?corinthians) e pode ser trocado no seletor do topo.
+// Dados: src/data/laboratorio.zip.py (um JSON por clube), campanhas.json.py, incompletude.json.py e clubes.json.py.
+
+const clubes = await FileAttachment("../data/clubes.json").json();
+const laboratorio = await FileAttachment("../data/laboratorio.zip").zip();
+const campanhasDoSite = await FileAttachment("../data/campanhas.json").json();
+const incompletudePorAno = await FileAttachment("../data/incompletude.json").json();
+return {CATEGORIAS,CATEGORIA,desempenho,disputado,dataBR,diaDaSemana,milhar,normaliza,ordemDaCompeticao,botoes,incompletude,rolavel,cabecalhoDeDesempenho,colunasDeDesempenho,cartoesDeDesempenho,documentos,trajetoria,blocoDeTecnicas,clubes,laboratorio,campanhasDoSite,incompletudePorAno};
+}});
+
+define({id: "10b2ef13", inputs: ["location","view","Inputs","clubes"], outputs: ["doEndereco","escolhido"], body: (location,view,Inputs,clubes) => {
+// Seletor do clube: começa pelo clube do endereço (ou o Corinthians) e, a cada troca, atualiza o endereço.
+const doEndereco = decodeURIComponent(location.search.slice(1));
+const escolhido = view(Inputs.select(clubes, {
+  label: "Clube", format: (c) => c.nome,
+  value: clubes.find((c) => c.slug === doEndereco) ?? clubes.find((c) => c.slug === "corinthians") ?? clubes[0]
+}));
+return {doEndereco,escolhido};
+}});
+
+define({id: "fd630870", inputs: ["history","escolhido","laboratorio"], outputs: ["clube","escudo","jogos","tecnicas"], body: async (history,escolhido,laboratorio) => {
+history.replaceState(null, "", `?${escolhido.slug}`);
+const {clube, escudo, jogos, tecnicas} = await laboratorio.file(`${escolhido.slug}.json`).json();
+return {clube,escudo,jogos,tecnicas};
+}});
+
+define({id: "58ae01e5", inputs: ["campanhasDoSite","clube","milhar"], outputs: ["campanhas","titulos","anosDoSite","anosDaCategoria","plural"], body: (campanhasDoSite,clube,milhar) => {
+// Contas que não dependem dos seletores.
+const campanhas = campanhasDoSite.filter((c) => c.id_clube === clube.id);
+const titulos = campanhas.filter((c) => c.fase === "Campeão").length;
+// eixo X da trajetória: na Geral, os anos do site; numa categoria, os anos em que ela teve edição no site
+const anosDoSite = [...new Set(campanhasDoSite.map((c) => c.ano))].sort((a, b) => a - b);
+const anosDaCategoria = (chave) => [...new Set(campanhasDoSite.filter((c) => c.categoria === chave).map((c) => c.ano))].sort((a, b) => a - b);
+const plural = (n, um, varios) => `${milhar(n)} ${n === 1 ? um : varios}`;
+document.title = `${clube.nome} · Gráficos · Raio-X Futebol de Mulheres`;
+return {campanhas,titulos,anosDoSite,anosDaCategoria,plural};
+}});
+
+define({id: "8b12d18b", inputs: ["display","html","escudo","clube","plural","campanhas","titulos"], body: (display,html,escudo,clube,plural,campanhas,titulos) => {
+// Topo: escudo, nome, UF, edições e títulos, e o botão para os confrontos do clube. Fica em JS (e não em HTML no
+// Markdown) porque o link do botão leva o nome do clube, e o Markdown não aceita ${…} dentro de atributos.
+display(html`<div class="destaque">
+  <p class="voltar"><a href="./index.html">← Gráficos</a></p>
+  <div class="destaque-clube">
+    ${escudo ? html`<img src=${escudo} alt="">` : ""}
+    <div>
+      <h1>${clube.nome}</h1>
+      <p>${clube.uf} · ${plural(campanhas.length, "edição", "edições")} · ${plural(titulos, "título", "títulos")}</p>
+    </div>
+  </div>
+  <a class="botao" href="../confrontos.html?a=${clube.slug}">Veja o histórico de confrontos do clube</a>
+</div>`);
+}});
+
+define({id: "867e7ebd", mode: "inline", inputs: ["incompletude","incompletudePorAno","display"], body: async (incompletude,incompletudePorAno,display) => {
+display(await(
+incompletude(incompletudePorAno)
+))
+}});
+
+define({id: "07f1d3cf", inputs: ["botoes","CATEGORIAS","Generators"], outputs: ["seletorDeCategoria","categoria"], body: (botoes,CATEGORIAS,Generators) => {
+// Seletor de categoria: Geral, Adulto, Sub-20 e Sub-17, cada um na cor da categoria.
+const seletorDeCategoria = botoes(CATEGORIAS.map((c) => ({valor: c.chave, rotulo: c.titulo, cor: c.cor})), {rotulo: "Categoria"});
+const categoria = Generators.input(seletorDeCategoria);
+return {seletorDeCategoria,categoria};
+}});
+
+define({id: "3f794af4", inputs: ["categoria","jogos","CATEGORIA","botoes","Generators"], outputs: ["jogosDaCategoria","anosDoClube","cor","seletorDeAno","ano"], body: (categoria,jogos,CATEGORIA,botoes,Generators) => {
+// Seletor de ano: os anos em que o clube jogou na categoria escolhida. Trocar a categoria refaz os botões e volta
+// para "Todos".
+const jogosDaCategoria = categoria === "geral" ? jogos : jogos.filter((j) => j.categoria === categoria);
+const anosDoClube = [...new Set(jogosDaCategoria.map((j) => j.ano))].sort((a, b) => a - b);
+const cor = CATEGORIA[categoria].cor;
+const seletorDeAno = botoes(
+  [{valor: null, rotulo: "Todos"}, ...anosDoClube.map((a) => ({valor: a, rotulo: String(a)}))].map((o) => ({...o, cor})),
+  {classe: "anos", rotulo: "Ano"}
+);
+const ano = Generators.input(seletorDeAno);
+return {jogosDaCategoria,anosDoClube,cor,seletorDeAno,ano};
+}});
+
+define({id: "3ba0d26f", mode: "inline", inputs: ["seletorDeCategoria","display"], body: async (seletorDeCategoria,display) => {
+display(await(
+seletorDeCategoria
+))
+}});
+
+define({id: "6f33aded", mode: "inline", inputs: ["seletorDeAno","display"], body: async (seletorDeAno,display) => {
+display(await(
+seletorDeAno
+))
+}});
+
+define({id: "be81d2bb", inputs: ["ano","jogosDaCategoria","campanhas","categoria","ordemDaCompeticao","CATEGORIA"], outputs: ["selecionados","campanhasDaSelecao","semJogos","nota"], body: (ano,jogosDaCategoria,campanhas,categoria,ordemDaCompeticao,CATEGORIA) => {
+// O recorte escolhido: os jogos e as campanhas da categoria e do ano.
+const selecionados = ano === null ? jogosDaCategoria : jogosDaCategoria.filter((j) => j.ano === ano);
+const campanhasDaSelecao = campanhas
+  .filter((c) => (categoria === "geral" || c.categoria === categoria) && (ano === null || c.ano === ano))
+  .sort((a, b) => a.ano - b.ano || ordemDaCompeticao(a.competicao) - ordemDaCompeticao(b.competicao));
+const semJogos = jogosDaCategoria.length === 0;
+const nota = CATEGORIA[categoria].nota;
+return {selecionados,campanhasDaSelecao,semJogos,nota};
+}});
+
+define({id: "c778a1fd", inputs: ["display","html","cor","CATEGORIA","categoria","ano","nota","semJogos"], body: (display,html,cor,CATEGORIA,categoria,ano,nota,semJogos) => {
+// Título da seção, na cor da categoria, e o aviso quando o clube não jogou nela.
+display(html`<div style="--cor: ${cor}">
+  <h2 class="titulo-de-secao">${CATEGORIA[categoria].titulo}${ano ? ` · ${ano}` : ""}${nota ? html`<span class="sub">${nota}</span>` : ""}</h2>
+  ${semJogos ? html`<p class="aviso">O clube não tem histórico de disputa nesta categoria</p>` : ""}
+</div>`);
+}});
+
+define({id: "981760d4", inputs: ["semJogos","display","html","cor","trajetoria","campanhas","categoria","anosDoSite","anosDaCategoria","ano","width","cartoesDeDesempenho","selecionados"], body: (semJogos,display,html,cor,trajetoria,campanhas,categoria,anosDoSite,anosDaCategoria,ano,width,cartoesDeDesempenho,selecionados) => {
+// Trajetória e números: a trajetória mostra sempre todos os anos; o ano escolhido fica destacado.
+if (!semJogos) {
+  display(html`<h3 style="--cor: ${cor}">Trajetória</h3>`);
+  display(trajetoria(campanhas, {
+    anos: categoria === "geral" ? anosDoSite : anosDaCategoria(categoria),
+    categoria, anoDestacado: ano, largura: width
+  }));
+  display(html`<h3 style="--cor: ${cor}">Desempenho</h3>`);
+  display(cartoesDeDesempenho(selecionados, cor));
+}
+}});
+
+define({id: "fe8ed5fa", inputs: ["semJogos","campanhasDaSelecao","desempenho","selecionados","display","html","cor","rolavel","cabecalhoDeDesempenho","colunasDeDesempenho"], body: (semJogos,campanhasDaSelecao,desempenho,selecionados,display,html,cor,rolavel,cabecalhoDeDesempenho,colunasDeDesempenho) => {
+// Campanha: uma linha por edição, com o total. O desempenho de cada edição vem dos jogos do clube nela.
+if (!semJogos) {
+  const linhas = campanhasDaSelecao.map((c) => ({
+    ...c, desempenho: desempenho(selecionados.filter((j) => j.ano === c.ano && j.competicao === c.competicao))
+  }));
+  display(html`<h3 style="--cor: ${cor}">Campanha</h3>`);
+  display(rolavel(html`<table>
+    <thead><tr><th>Edição</th><th>Campanha</th>${cabecalhoDeDesempenho()}</tr></thead>
+    <tbody>${linhas.map((l) => html`<tr><th>${l.competicao} ${l.ano}</th><td>${l.texto}</td>${colunasDeDesempenho(l.desempenho)}</tr>`)}</tbody>
+    ${linhas.length > 1 ? html`<tfoot><tr><th>Total</th><td></td>${colunasDeDesempenho(desempenho(selecionados))}</tr></tfoot>` : ""}
+  </table>`));
+}
+}});
+
+define({id: "57f390ef", inputs: ["semJogos","d3","selecionados","disputado","desempenho","display","html","cor","plural","rolavel","cabecalhoDeDesempenho","clube","colunasDeDesempenho"], body: (semJogos,d3,selecionados,disputado,desempenho,display,html,cor,plural,rolavel,cabecalhoDeDesempenho,clube,colunasDeDesempenho) => {
+// Confrontos: os 10 adversários que o clube mais enfrentou no recorte (W.O. conta; cancelado não). O histórico de
+// qualquer adversário fica na página Confrontos.
+if (!semJogos) {
+  const porAdversario = d3.groups(selecionados.filter(disputado), (j) => j.adversario.slug);
+  const linhas = porAdversario
+    .map(([slug, js]) => ({adversario: js[0].adversario, desempenho: desempenho(js)}))
+    .sort((a, b) => b.desempenho.jogos - a.desempenho.jogos || a.adversario.nome.localeCompare(b.adversario.nome))
+    .slice(0, 10);
+  display(html`<h3 style="--cor: ${cor}">Confrontos</h3>`);
+  display(html`<p>${plural(porAdversario.length, "adversário diferente", "adversários diferentes")} no recorte. Os ${linhas.length} que mais enfrentou:</p>`);
+  display(rolavel(html`<table>
+    <thead><tr><th>Adversário</th>${cabecalhoDeDesempenho()}</tr></thead>
+    <tbody>${linhas.map((l) => html`<tr>
+      <th><a href="../confrontos.html?a=${clube.slug}&b=${l.adversario.slug}">${l.adversario.nome}</a></th>
+      ${colunasDeDesempenho(l.desempenho)}</tr>`)}</tbody>
+  </table>`));
+  display(html`<p><a href="../confrontos.html?a=${clube.slug}">Veja outros adversários aqui</a></p>`);
+}
+}});
+
+define({id: "fa33a8ba", inputs: ["semJogos","tecnicas","campanhasDaSelecao","d3","ordemDaCompeticao","display","html","cor","selecionados","disputado","blocoDeTecnicas","CATEGORIA","width"], body: (semJogos,tecnicas,campanhasDaSelecao,d3,ordemDaCompeticao,display,html,cor,selecionados,disputado,blocoDeTecnicas,CATEGORIA,width) => {
+// Comissão técnica: o Gantt das técnicas no posto, um gráfico por edição do recorte (view profissional_por_clube).
+// A comissão vem da súmula: hoje só 2026 tem o dado.
+if (!semJogos) {
+  const tecnicasDaSelecao = tecnicas.filter((t) => campanhasDaSelecao.some((c) => c.ano === t.ano && c.competicao === t.competicao));
+  // edições em ordem de ano e, no mesmo ano, na ordem das categorias (A1, A2, A3, Sub-20, Sub-18, Sub-17, Sub-16)
+  const edicoes = d3.groups(tecnicasDaSelecao, (t) => `${t.competicao} ${t.ano}`)
+    .sort(([, [a]], [, [b]]) => a.ano - b.ano || ordemDaCompeticao(a.competicao) - ordemDaCompeticao(b.competicao));
+  display(html`<h3 style="--cor: ${cor}">Comissão técnica</h3>`);
+  if (!edicoes.length) {
+    display(html`<p class="aviso">Sem técnica informada na súmula neste recorte. A comissão técnica vem da súmula, e hoje só 2026 tem esse dado.</p>`);
+  } else {
+    display(html`<p class="sub">Cada linha é uma técnica: a barra vai do primeiro ao último jogo no posto, e cada traço é um jogo. Passe o mouse num traço para ver o jogo e o desempenho. Só jogos com a bola rolando (sem W.O.). A comissão vem da súmula: hoje só 2026 tem esse dado.</p>`);
+    for (const [edicao, daEdicao] of edicoes) {
+      const [{competicao, ano}] = daEdicao;
+      const jogosDaEdicao = selecionados.filter((j) => j.ano === ano && j.competicao === competicao && disputado(j));
+      display(blocoDeTecnicas(edicao, daEdicao, jogosDaEdicao, {cor: CATEGORIA[jogosDaEdicao[0].categoria].cor, largura: width}));
+    }
+  }
+}
+}});
+
+define({id: "3c8ed134", inputs: ["selecionados","ordemDaCompeticao","semJogos","view","Inputs","html","cor"], outputs: ["competicoesDaSelecao","filtros"], body: (selecionados,ordemDaCompeticao,semJogos,view,Inputs,html,cor) => {
+// Filtros do jogo a jogo. Valem só para a tabela abaixo; a categoria e o ano vêm do painel do topo.
+const competicoesDaSelecao = [...new Set(selecionados.map((j) => j.competicao))].sort((a, b) => ordemDaCompeticao(a) - ordemDaCompeticao(b));
+const filtros = semJogos ? null : view(Inputs.form({
+  competicao: Inputs.select(["Todas", ...competicoesDaSelecao], {label: "Competição", disabled: competicoesDaSelecao.length < 2}),
+  mando: Inputs.select(["Todos", "Mandante", "Visitante"], {label: "Mando"}),
+  resultado: Inputs.select(["Todos", "Vitórias", "Empates", "Derrotas"], {label: "Resultado"}),
+  emissora: Inputs.select(["Todas", "Com emissora", "Sem emissora"], {label: "Emissora"}),
+  adversario: Inputs.text({label: "Adversário", placeholder: "buscar pelo nome"})
+}, {template: (campos) => html`<div><h3 style="--cor: ${cor}">Jogo a jogo</h3><div class="filtros">${Object.values(campos)}</div></div>`}));
+return {competicoesDaSelecao,filtros};
+}});
+
+define({id: "0b439ae3", inputs: ["filtros","normaliza","html","clube","semJogos","selecionados","display","plural","rolavel","dataBR","diaDaSemana","documentos"], outputs: ["RESULTADO","passa","jogoComPlacar"], body: (filtros,normaliza,html,clube,semJogos,selecionados,display,plural,rolavel,dataBR,diaDaSemana,documentos) => {
+// Jogo a jogo: os jogos do recorte que passam pelos filtros, em ordem de data.
+const RESULTADO = {"Vitórias": "V", "Empates": "E", "Derrotas": "D"};
+function passa(j) {
+  if (filtros.competicao !== "Todas" && j.competicao !== filtros.competicao) return false;
+  if (filtros.mando !== "Todos" && j.lado !== filtros.mando.toLowerCase()) return false;
+  if (filtros.resultado !== "Todos" && j.resultado !== RESULTADO[filtros.resultado]) return false;
+  if (filtros.emissora === "Com emissora" && !j.emissoras.length) return false;
+  if (filtros.emissora === "Sem emissora" && j.emissoras.length) return false;
+  if (filtros.adversario && !normaliza(j.adversario.nome).includes(normaliza(filtros.adversario))) return false;
+  return true;
+}
+
+// "Corinthians 2 x 1 Palmeiras", mandante primeiro; embaixo, os pênaltis ou o W.O.
+function jogoComPlacar(j) {
+  const adversario = html`<a href="./clube.html?${j.adversario.slug}">${j.adversario.nome}</a>`;
+  const mandante = j.lado === "mandante";
+  const [casa, fora] = mandante ? [clube.nome, adversario] : [adversario, clube.nome];
+  if (j.particularidade === "cancelado") return html`${casa} x ${fora}<div class="sub">Cancelado</div>`;
+  const [gc, gf] = mandante ? [j.gols_pro, j.gols_contra] : [j.gols_contra, j.gols_pro];
+  const [pc, pf] = mandante ? [j.penaltis_pro, j.penaltis_contra] : [j.penaltis_contra, j.penaltis_pro];
+  return html`${j.resultado ? html`<span class="resultado resultado-${j.resultado}">${j.resultado}</span>` : ""}${casa} <strong>${gc} x ${gf}</strong> ${fora}
+    ${pc !== null ? html`<div class="sub">Pênaltis: ${pc} x ${pf}</div>` : ""}
+    ${j.particularidade === "wo" ? html`<div class="sub">W.O.</div>` : ""}`;
+}
+
+if (!semJogos) {
+  const linhas = selecionados.filter(passa);
+  display(html`<p class="contagem">${plural(linhas.length, "jogo", "jogos")}</p>`);
+  display(rolavel(html`<table>
+    <thead><tr><th>CBF</th><th>Data</th><th>Jogo</th><th>Fase</th><th>Local</th><th>Emissoras</th><th>Documentos</th></tr></thead>
+    <tbody>${linhas.map((j) => html`<tr>
+      <td><a href=${j.url}>CBF</a></td>
+      <td class="linhas"><div>${dataBR(j.data)}</div><div class="sub">${diaDaSemana(j.dia)}</div><div class="sub">${j.hora ?? ""}</div></td>
+      <td>${jogoComPlacar(j)}<div class="sub">${j.competicao} ${j.ano}</div></td>
+      <td>${j.fase}</td>
+      <td>${j.estadio}<div class="sub">${j.cidade}-${j.uf}</div></td>
+      <td>${j.emissoras.length ? j.emissoras.join(", ") : html`<span class="sub">Sem emissora</span>`}</td>
+      <td class="linhas">${documentos(j.documentos)}</td>
+    </tr>`)}</tbody>
+  </table>`));
+}
+return {RESULTADO,passa,jogoComPlacar};
+}});
+
+</script>
+</head>
+<body>
+<div id="observablehq-center">
+<header id="observablehq-header">
+<div class="faixa-redes">
+  <p><a href="https://instagram.com/raiox_futebol" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://x.com/raiox_futebol" target="_blank" rel="noopener noreferrer">X (Twitter)</a> · @raiox_futebol</p>
+</div>
+<div class="topo-conteudo">
+  <a class="marca" href="../index.html"><img class="carimbo" src="../_file/estatico/carimbo.5c5343e5.png" alt="" width="40" height="40"><strong>Raio-X Futebol de Mulheres</strong></a>
+  <nav aria-label="Seções"><a href="../competicoes/index.html">Competições</a><a href="../estadios/index.html">Estádios</a><a href="../clubes/index.html">Clubes</a><a href="../confrontos.html">Confrontos</a><a href="../jogadoras/index.html">Jogadoras</a><a href="../comissao/index.html">Comissão Técnica</a><a href="../arbitragem/index.html">Árbitras</a><a href="../emissoras/index.html">Emissoras</a><a href="../preservacao/index.html">Preservação</a><a href="../viz/index.html">Viz</a><a href="./index.html" aria-current="page">Gráficos</a></nav>
+</div>
+</header>
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:44b597e6:--></div>
+<div class="observablehq observablehq--block"><!--:10b2ef13:--></div>
+<div class="observablehq observablehq--block"><!--:fd630870:--></div>
+<div class="observablehq observablehq--block"><!--:58ae01e5:--></div>
+<div class="observablehq observablehq--block"><!--:8b12d18b:--></div>
+<p><observablehq-loading></observablehq-loading><!--:867e7ebd:--></p>
+<div class="observablehq observablehq--block"><!--:07f1d3cf:--></div>
+<div class="observablehq observablehq--block"><!--:3f794af4:--></div>
+<div class="painel">
+  <div class="painel-linha"><span class="painel-rotulo">Categoria</span><observablehq-loading></observablehq-loading><!--:3ba0d26f:--></div>
+  <div class="painel-linha"><span class="painel-rotulo">Ano</span><observablehq-loading></observablehq-loading><!--:6f33aded:--></div>
+</div>
+<div class="observablehq observablehq--block"><!--:be81d2bb:--></div>
+<div class="observablehq observablehq--block"><!--:c778a1fd:--></div>
+<div class="observablehq observablehq--block"><!--:981760d4:--></div>
+<div class="observablehq observablehq--block"><!--:fe8ed5fa:--></div>
+<div class="observablehq observablehq--block"><!--:57f390ef:--></div>
+<div class="observablehq observablehq--block"><!--:fa33a8ba:--></div>
+<div class="observablehq observablehq--block"><!--:3c8ed134:--></div>
+<div class="observablehq observablehq--block"><!--:0b439ae3:--></div>
+</main>
+<footer id="observablehq-footer">
+<div><p class="rodape-conteudo">Raio-X Futebol de Mulheres · dados oficiais da CBF · cobertura do banco de dados: 2026 · atualizado em 19/12/2026 10:32</p></div>
+</footer>
+</div>
+</body>
+</html>

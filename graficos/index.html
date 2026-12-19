@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Gráficos · Raio-X Futebol de Mulheres</title>
+
+<link rel="preload" as="style" href="../_import/estilo.ee9d6818.css">
+<link rel="preload" as="style" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="stylesheet" type="text/css" href="../_import/estilo.ee9d6818.css">
+<link rel="stylesheet" type="text/css" href="../_observablehq/stdlib/inputs.f7bf0e12.css">
+<link rel="modulepreload" href="../_observablehq/client.32764a53.js">
+<link rel="modulepreload" href="../_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="../_observablehq/stdlib.bff11564.js">
+<link rel="modulepreload" href="../_import/components/raiox.8b8545f2.js">
+<link rel="modulepreload" href="../_npm/d3-sankey@0.12.3/71f31d3c.js">
+<link rel="modulepreload" href="../_npm/d3@7.9.2/172963d6.js">
+<link rel="modulepreload" href="../_npm/htl@1.0.0/11521f02.js">
+<link rel="modulepreload" href="../_observablehq/stdlib/inputs.3f460541.js">
+<link rel="modulepreload" href="../_npm/@observablehq/plot@0.6.19/2e9f152c.js">
+<link rel="modulepreload" href="../_npm/isoformat@0.2.1/604cb63b.js">
+<link rel="modulepreload" href="../_npm/d3-array@2.12.1/3d99bd49.js">
+<link rel="modulepreload" href="../_npm/d3-shape@1.3.7/0a3dd07d.js">
+<link rel="modulepreload" href="../_npm/d3-array@3.2.5/52d144d7.js">
+<link rel="modulepreload" href="../_npm/d3-axis@3.0.1/c0e5fbdf.js">
+<link rel="modulepreload" href="../_npm/d3-brush@3.0.1/321ca391.js">
+<link rel="modulepreload" href="../_npm/d3-chord@3.0.2/468a53d3.js">
+<link rel="modulepreload" href="../_npm/d3-color@3.1.1/91613843.js">
+<link rel="modulepreload" href="../_npm/d3-contour@4.0.3/8e79d948.js">
+<link rel="modulepreload" href="../_npm/d3-delaunay@6.0.6/d6c84ddb.js">
+<link rel="modulepreload" href="../_npm/d3-dispatch@3.0.2/a70bd0ef.js">
+<link rel="modulepreload" href="../_npm/d3-drag@3.0.1/47229f37.js">
+<link rel="modulepreload" href="../_npm/d3-dsv@3.0.2/4a4147a2.js">
+<link rel="modulepreload" href="../_npm/d3-ease@3.0.2/ca4f77fd.js">
+<link rel="modulepreload" href="../_npm/d3-fetch@3.0.2/eef84249.js">
+<link rel="modulepreload" href="../_npm/d3-force@3.0.1/c1b23a7b.js">
+<link rel="modulepreload" href="../_npm/d3-format@3.1.3/b1442952.js">
+<link rel="modulepreload" href="../_npm/d3-geo@3.1.2/e07dc79e.js">
+<link rel="modulepreload" href="../_npm/d3-hierarchy@3.1.3/d3b0a1aa.js">
+<link rel="modulepreload" href="../_npm/d3-interpolate@3.0.2/6de199be.js">
+<link rel="modulepreload" href="../_npm/d3-path@3.1.1/9eb769d3.js">
+<link rel="modulepreload" href="../_npm/d3-polygon@3.0.2/93595b54.js">
+<link rel="modulepreload" href="../_npm/d3-quadtree@3.0.2/80bafd54.js">
+<link rel="modulepreload" href="../_npm/d3-random@3.0.2/8bf3f736.js">
+<link rel="modulepreload" href="../_npm/d3-scale@4.0.3/d15d690b.js">
+<link rel="modulepreload" href="../_npm/d3-scale-chromatic@3.1.1/287966da.js">
+<link rel="modulepreload" href="../_npm/d3-selection@3.0.1/c4158eb5.js">
+<link rel="modulepreload" href="../_npm/d3-shape@3.2.1/a41eab18.js">
+<link rel="modulepreload" href="../_npm/d3-time@3.1.1/acaa76bc.js">
+<link rel="modulepreload" href="../_npm/d3-time-format@4.1.1/d561e9cd.js">
+<link rel="modulepreload" href="../_npm/d3-timer@3.0.2/ea7e7cf7.js">
+<link rel="modulepreload" href="../_npm/d3-transition@3.0.2/f861168f.js">
+<link rel="modulepreload" href="../_npm/d3-zoom@3.0.1/c1f09323.js">
+<link rel="modulepreload" href="../_npm/internmap@1.0.1/7c7cfadd.js">
+<link rel="modulepreload" href="../_npm/d3-path@1.0.9/63ec8738.js">
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QZ8F2M42MD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QZ8F2M42MD');
+</script>
+<meta name="description" content="Laboratório de gráficos com dados reais">
+<link rel="icon" type="image/png" href="../_file/estatico/favicon.5df2eec0.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<script type="module">
+
+import {define} from "../_observablehq/client.32764a53.js";
+import {registerFile} from "../_observablehq/stdlib.bff11564.js";
+
+registerFile("../data/clubes.json", {"name":"../data/clubes.json","mimeType":"application/json","path":"../_file/data/clubes.69ed4768.json","lastModified":1797687244034,"size":14308});
+registerFile("../data/confrontos.json", {"name":"../data/confrontos.json","mimeType":"application/json","path":"../_file/data/confrontos.ef1b3c18.json","lastModified":1797687244279,"size":1511344});
+registerFile("../data/exemplos.json", {"name":"../data/exemplos.json","mimeType":"application/json","path":"../_file/data/exemplos.8b6ba507.json","lastModified":1797687286730,"size":43207});
+registerFile("../data/incompletude.json", {"name":"../data/incompletude.json","mimeType":"application/json","path":"../_file/data/incompletude.90ccbd70.json","lastModified":1797687252539,"size":499});
+
+define({id: "f6c1f07c", inputs: ["FileAttachment"], outputs: ["CATEGORIA","COR","comOpacidade","milhar","porcentagem","exemplos","incompletudePorAno","jogos","clubes","nomeDoClube","ESTILO"], body: async (FileAttachment) => {
+const {CATEGORIA, COR, comOpacidade, milhar, porcentagem} = await import("../_import/components/raiox.8b8545f2.js");
+// Laboratório de gráficos, só em desenvolvimento (como a Viz, mas com dados reais): mapa de calor, waffle, bump
+// chart, enxame de pontos, diagrama de Venn e Sankey; e, em clube.html, a página de clube do piloto. Os quatro
+// primeiros são do Observable Plot; o Venn é desenhado à mão em SVG, porque o Plot não tem esse tipo; o Sankey usa o
+// d3-sankey.
+
+const exemplos = await FileAttachment("../data/exemplos.json").json();
+const incompletudePorAno = await FileAttachment("../data/incompletude.json").json();
+const jogos = await FileAttachment("../data/confrontos.json").json();
+const clubes = await FileAttachment("../data/clubes.json").json();
+const nomeDoClube = new Map(clubes.map((c) => [c.id, c.nome]));
+const ESTILO = {fontFamily: "var(--fonte-texto)", fontSize: "13px", color: COR.textoSecundario};
+return {CATEGORIA,COR,comOpacidade,milhar,porcentagem,exemplos,incompletudePorAno,jogos,clubes,nomeDoClube,ESTILO};
+}});
+
+define({id: "d02b02c3", inputs: ["d3","exemplos","display","Plot","width","ESTILO","COR","milhar","porcentagem"], body: (d3,exemplos,display,Plot,width,ESTILO,COR,milhar,porcentagem) => {
+{
+  // parte de cada célula nos gols do ano
+  const totalDoAno = d3.rollup(exemplos.gols_por_faixa, (v) => d3.sum(v, (d) => d.gols), (d) => d.ano);
+  const dados = exemplos.gols_por_faixa.map((d) => ({...d, parte: d.gols / totalDoAno.get(d.ano)}));
+  display(Plot.plot({
+    width,
+    height: 440,
+    marginLeft: 50,
+    marginBottom: 70,
+    style: ESTILO,
+    fx: {label: null},
+    x: {domain: exemplos.faixas, label: null, tickRotate: -40},
+    y: {type: "band", label: null},
+    color: {type: "linear", range: ["#fff", COR.contraste], legend: true, label: "Parte dos gols do ano", tickFormat: ".0%"},
+    marks: [
+      Plot.cell(dados, {fx: "tempo", x: "faixa", y: "ano", fill: "parte", inset: 1}),
+      Plot.text(dados, {fx: "tempo", x: "faixa", y: "ano", text: (d) => d.gols, fill: (d) => (d.parte > 0.1 ? "white" : COR.textoSecundario), fontSize: 11}),
+      Plot.tip(dados, Plot.pointer({fx: "tempo", x: "faixa", y: "ano",
+        title: (d) => `${d.ano} · ${d.tempo} · ${d.faixa}\n${milhar(d.gols)} gols (${porcentagem(d.gols, totalDoAno.get(d.ano))} do ano)`}))
+    ]
+  }));
+}
+}});
+
+define({id: "3db7a486", inputs: ["incompletudePorAno","display","Plot","width","ESTILO","COR","comOpacidade","milhar"], body: (incompletudePorAno,display,Plot,width,ESTILO,COR,comOpacidade,milhar) => {
+{
+  const dados = incompletudePorAno.filter((l) => !l.nao_publicada).flatMap((l) => [
+    {ano: l.ano, situacao: "Sem súmula", jogos: l.faltam},
+    {ano: l.ano, situacao: "Com súmula", jogos: l.jogos - l.faltam}
+  ]);
+  display(Plot.plot({
+    width,
+    height: 460,
+    style: ESTILO,
+    x: {type: "band", label: null},
+    y: {label: "Jogos", grid: true},
+    color: {domain: ["Sem súmula", "Com súmula"], range: [COR.alerta, comOpacidade(COR.contraste, 0.35)], legend: true},
+    marks: [
+      Plot.waffleY(dados, {x: "ano", y: "jogos", fill: "situacao", unit: 1, gap: 0.5, rx: 1}),
+      Plot.tip(dados, Plot.pointer(Plot.stackY({x: "ano", y: "jogos", fill: "situacao",
+        title: (d) => `${d.ano} · ${d.situacao}: ${milhar(d.jogos)} jogos`})))
+    ]
+  }));
+}
+}});
+
+define({id: "dcc27ac8", inputs: ["exemplos","view","Inputs"], outputs: ["clubesDaTabela","destaque"], body: (exemplos,view,Inputs) => {
+const clubesDaTabela = [...new Set(exemplos.classificacao.map((d) => d.clube))].sort();
+const destaque = view(Inputs.select([null, ...clubesDaTabela], {label: "Destacar", format: (c) => c ?? "Os 4 primeiros"}));
+return {clubesDaTabela,destaque};
+}});
+
+define({id: "ec2faa6f", inputs: ["d3","exemplos","destaque","COR","display","Plot","width","ESTILO"], body: (d3,exemplos,destaque,COR,display,Plot,width,ESTILO) => {
+{
+  const ultima = d3.max(exemplos.classificacao, (d) => d.rodada);
+  const finais = exemplos.classificacao.filter((d) => d.rodada === ultima);
+  const quatro = new Set(finais.filter((d) => d.posicao <= 4).map((d) => d.clube));
+  const emDestaque = (c) => (destaque ? c === destaque : quatro.has(c));
+  const corDaLinha = d3.scaleOrdinal([...quatro], [COR.violeta, COR.contraste, COR.rosa, COR.ambar]);
+  const cor = (c) => (!emDestaque(c) ? COR.linha : destaque ? COR.violeta : corDaLinha(c));
+  // as linhas apagadas primeiro, as em destaque por cima
+  const dados = [...exemplos.classificacao].sort((a, b) => emDestaque(a.clube) - emDestaque(b.clube));
+  display(Plot.plot({
+    width,
+    height: 520,
+    marginRight: 130,
+    style: ESTILO,
+    x: {label: "Rodada", ticks: d3.range(1, ultima + 1)},
+    y: {label: "Posição", reverse: true, ticks: d3.range(1, finais.length + 1)},
+    color: {type: "identity"},
+    marks: [
+      Plot.line(dados, {x: "rodada", y: "posicao", z: "clube", stroke: (d) => cor(d.clube), strokeWidth: (d) => (emDestaque(d.clube) ? 3 : 1.5)}),
+      Plot.dot(dados, {x: "rodada", y: "posicao", fill: (d) => cor(d.clube), r: (d) => (emDestaque(d.clube) ? 4 : 2.5)}),
+      Plot.text(finais, {x: "rodada", y: "posicao", text: "clube", dx: 10, textAnchor: "start",
+        fill: (d) => (emDestaque(d.clube) ? COR.texto : COR.apoio), fontWeight: (d) => (emDestaque(d.clube) ? 600 : 400)}),
+      Plot.tip(exemplos.classificacao, Plot.pointer({x: "rodada", y: "posicao",
+        title: (d) => `${d.clube}\nRodada ${d.rodada}: ${d.posicao}º lugar, ${d.pontos} pontos`}))
+    ]
+  }));
+}
+}});
+
+define({id: "d78b3353", inputs: ["jogos","nomeDoClube","exemplos","display","Plot","width","ESTILO","CATEGORIA","comOpacidade","COR"], body: (jogos,nomeDoClube,exemplos,display,Plot,width,ESTILO,CATEGORIA,comOpacidade,COR) => {
+{
+  // pontos e jogos de cada clube em cada edição do A1, a partir dos jogos (vitória 3, empate 1)
+  const linhas = new Map();
+  for (const j of jogos.filter((j) => j.competicao === "Brasileiro A1" && j.particularidade !== "cancelado")) {
+    for (const [clube, pro, contra] of [[j.mandante, j.gols_mandante, j.gols_visitante], [j.visitante, j.gols_visitante, j.gols_mandante]]) {
+      const chave = `${j.ano}|${clube}`;
+      const l = linhas.get(chave) ?? {ano: j.ano, clube: nomeDoClube.get(clube), jogos: 0, pontos: 0};
+      l.jogos += 1;
+      l.pontos += pro > contra ? 3 : pro === contra ? 1 : 0;
+      linhas.set(chave, l);
+    }
+  }
+  const campeao = new Set(exemplos.campeoes.filter((c) => c.competicao === "Brasileiro A1").map((c) => `${c.ano}|${c.clube}`));
+  const dados = [...linhas.values()].map((l) => ({...l, aproveitamento: l.pontos / (3 * l.jogos), campeao: campeao.has(`${l.ano}|${l.clube}`)}));
+  display(Plot.plot({
+    width,
+    height: 820,
+    marginLeft: 50,
+    style: ESTILO,
+    fy: {label: null, padding: 0},
+    x: {label: "Aproveitamento", domain: [0, 1], tickFormat: ".0%", grid: true},
+    color: {type: "identity"},
+    marks: [
+      Plot.dot(dados, Plot.dodgeY("middle", {x: "aproveitamento", fy: "ano", r: 7,
+        fill: (d) => (d.campeao ? CATEGORIA.adulto.cor : comOpacidade(CATEGORIA.adulto.cor, 0.3)),
+        stroke: (d) => (d.campeao ? COR.texto : "white"), strokeWidth: (d) => (d.campeao ? 1.5 : 0.5),
+        title: (d) => `${d.clube} · A1 ${d.ano}${d.campeao ? " · campeão" : ""}\n${d.pontos} pontos em ${d.jogos} jogos (${Math.round(d.aproveitamento * 100)}%)`,
+        tip: true}))
+    ]
+  }));
+}
+}});
+
+define({id: "33a99da0", inputs: ["d3","exemplos","display","html","svg","comOpacidade","CATEGORIA","COR"], body: (d3,exemplos,display,html,svg,comOpacidade,CATEGORIA,COR) => {
+{
+  // clube -> {competição: [anos]}
+  const titulos = d3.rollup(exemplos.campeoes, (v) => d3.group(v, (d) => d.competicao), (d) => d.clube);
+  const DIVISOES = ["Brasileiro A1", "Brasileiro A2", "Brasileiro A3"];
+  const regiao = (c) => DIVISOES.filter((d) => titulos.get(c).has(d)).map((d) => d.slice(-2)).join("+");
+
+  // posição fixa de cada círculo e do centro de cada região (três círculos iguais)
+  const CIRCULOS = {A1: {cx: 250, cy: 190}, A2: {cx: 410, cy: 190}, A3: {cx: 330, cy: 330}};
+  const R = 150;
+  const CENTROS = {"A1": [175, 150], "A2": [485, 150], "A3": [330, 420], "A1+A2": [330, 110],
+    "A1+A3": [235, 300], "A2+A3": [425, 300], "A1+A2+A3": [330, 240]};
+  const OPACIDADE = {A1: 1, A2: 0.65, A3: 0.3};
+  const porRegiao = d3.group([...titulos.keys()].sort(), regiao);
+
+  display(html`<figure class="grafico"><svg viewBox="0 0 660 500" width="660" style="max-width: 100%; font: 13px var(--fonte-texto)">
+    ${Object.entries(CIRCULOS).map(([nome, c]) => svg`
+      <circle cx=${c.cx} cy=${c.cy} r=${R} fill=${comOpacidade(CATEGORIA.adulto.cor, 0.12 * OPACIDADE[nome] + 0.04)}
+        stroke=${comOpacidade(CATEGORIA.adulto.cor, OPACIDADE[nome])} stroke-width="2.5"/>`)}
+    ${svg`<text x="85" y="55" fill=${CATEGORIA.adulto.cor} font-weight="700" font-size="16">A1</text>
+      <text x="560" y="55" fill=${comOpacidade(CATEGORIA.adulto.cor, 0.65)} font-weight="700" font-size="16">A2</text>
+      <text x="320" y="495" fill=${comOpacidade(CATEGORIA.adulto.cor, 0.45)} font-weight="700" font-size="16">A3</text>`}
+    ${Object.entries(CENTROS).flatMap(([r, [x, y]]) => {
+      const nomes = porRegiao.get(r) ?? [];
+      const topo = y - ((nomes.length - 1) * 17) / 2;
+      return nomes.map((n, i) => svg`<text x=${x} y=${topo + i * 17} text-anchor="middle" dominant-baseline="middle" fill=${COR.texto}>
+        <title>${DIVISOES.filter((d) => titulos.get(n).has(d)).map((d) => `${d}: ${titulos.get(n).get(d).map((t) => t.ano).join(", ")}`).join("\n")}</title>${n}</text>`);
+    })}
+  </svg></figure>`);
+
+  const linhas = [...titulos.keys()].sort((a, b) => regiao(a).localeCompare(regiao(b)) || a.localeCompare(b));
+  display(html`<div class="tabela-rolavel"><table>
+    <thead><tr><th>Clube</th>${DIVISOES.map((d) => html`<th>${d}</th>`)}</tr></thead>
+    <tbody>${linhas.map((c) => html`<tr><th>${c}</th>${DIVISOES.map((d) =>
+      html`<td>${titulos.get(c).get(d)?.map((t) => t.ano).join(", ") ?? "–"}</td>`)}</tr>`)}</tbody>
+  </table></div>`);
+}
+}});
+
+define({id: "d45b640c", inputs: ["exemplos","view","Inputs"], outputs: ["sankey","sankeyLinkHorizontal","trocas","origens","clubeDeOrigem"], body: async (exemplos,view,Inputs) => {
+const {sankey, sankeyLinkHorizontal} = await import("../_npm/d3-sankey@0.12.3/71f31d3c.js");
+// Sankey com a biblioteca d3-sankey (o Plot não tem esse tipo): ela calcula a posição dos blocos e das faixas, e o
+// desenho é feito em SVG.
+const trocas = exemplos.trocas;
+const origens = [...new Set(trocas.map((t) => t.origem))].sort();
+const clubeDeOrigem = view(Inputs.select([null, ...origens], {label: "Saíram do clube", format: (c) => c ?? "Todos os clubes"}));
+return {sankey,sankeyLinkHorizontal,trocas,origens,clubeDeOrigem};
+}});
+
+define({id: "898cbd38", inputs: ["d3","trocas","sankey","width","clubeDeOrigem","comOpacidade","CATEGORIA","COR","sankeyLinkHorizontal","display","html","svg"], body: (d3,trocas,sankey,width,clubeDeOrigem,comOpacidade,CATEGORIA,COR,sankeyLinkHorizontal,display,html,svg) => {
+{
+  // um fluxo por par de clubes (origem em 2025, destino em 2026), com os nomes das atletas
+  const fluxos = d3.groups(trocas, (t) => t.origem, (t) => t.destino).flatMap(([origem, destinos]) =>
+    destinos.map(([destino, atletas]) => ({source: `${origem} · 2025`, target: `${destino} · 2026`, value: atletas.length, origem, destino, atletas})));
+  const nomes = [...new Set(fluxos.flatMap((f) => [f.source, f.target]))];
+  const altura = 760;
+  const {nodes, links} = sankey()
+    .nodeId((n) => n.name)
+    .nodeWidth(12)
+    .nodePadding(10)
+    .nodeSort((a, b) => a.name.localeCompare(b.name))
+    .extent([[170, 10], [width - 170, altura - 10]])({nodes: nomes.map((name) => ({name})), links: fluxos.map((f) => ({...f}))});
+
+  const ativo = (l) => !clubeDeOrigem || l.origem === clubeDeOrigem;
+  const corDaFaixa = (l) => (!clubeDeOrigem ? comOpacidade(CATEGORIA.adulto.cor, 0.3) : ativo(l) ? comOpacidade(CATEGORIA.adulto.cor, 0.75) : comOpacidade(COR.apoio, 0.08));
+  const destaqueDoBloco = (n) => !clubeDeOrigem || n.sourceLinks.some(ativo) || n.targetLinks.some(ativo);
+  const caminho = sankeyLinkHorizontal();
+
+  display(html`<figure class="grafico"><svg width=${width} height=${altura} style="font: 13px var(--fonte-texto); overflow: visible">
+    ${[...links].sort((a, b) => ativo(a) - ativo(b)).map((l) => svg`<path d=${caminho(l)} fill="none" stroke=${corDaFaixa(l)} stroke-width=${Math.max(1, l.width)}>
+      <title>${l.origem} → ${l.destino}: ${l.value} ${l.value === 1 ? "atleta" : "atletas"}\n${l.atletas.map((t) => t.atleta).join("\n")}</title></path>`)}
+    ${nodes.map((n) => {
+      const esquerda = n.x0 < width / 2;
+      return svg`<g opacity=${destaqueDoBloco(n) ? 1 : 0.35}>
+        <rect x=${n.x0} y=${n.y0} width=${n.x1 - n.x0} height=${Math.max(1, n.y1 - n.y0)} fill=${CATEGORIA.adulto.cor} rx="2"/>
+        <text x=${esquerda ? n.x0 - 6 : n.x1 + 6} y=${(n.y0 + n.y1) / 2} text-anchor=${esquerda ? "end" : "start"} dominant-baseline="middle" fill=${COR.texto}>
+          ${n.name.replace(/ · \d{4}$/, "")} (${n.value})</text></g>`;
+    })}
+    ${svg`<text x="170" y="0" dy="-4" fill=${COR.apoio} font-size="12">Clube em 2025</text>
+      <text x=${width - 170} y="0" dy="-4" text-anchor="end" fill=${COR.apoio} font-size="12">Clube em 2026</text>`}
+  </svg></figure>`);
+
+  // os nomes: as atletas que saíram do clube escolhido, por clube de destino
+  if (clubeDeOrigem) {
+    const saidas = trocas.filter((t) => t.origem === clubeDeOrigem);
+    display(html`<p>${saidas.length} ${saidas.length === 1 ? "atleta saiu" : "atletas saíram"} do ${clubeDeOrigem} para outro clube do A1:</p>`);
+    display(html`<div class="tabela-rolavel"><table>
+      <thead><tr><th>Atleta</th><th>Foi para</th><th class="num">Jogos em 2025</th><th class="num">Jogos em 2026</th></tr></thead>
+      <tbody>${d3.sort(saidas, (t) => t.destino, (t) => t.atleta).map((t) => html`<tr><th>${t.atleta}</th><td>${t.destino}</td>
+        <td class="num">${t.jogos_origem}</td><td class="num">${t.jogos_destino}</td></tr>`)}</tbody>
+    </table></div>`);
+  } else {
+    display(html`<p class="sub">Escolha um clube no seletor acima para ver os nomes das atletas.</p>`);
+  }
+}
+}});
+
+</script>
+</head>
+<body>
+<div id="observablehq-center">
+<header id="observablehq-header">
+<div class="faixa-redes">
+  <p><a href="https://instagram.com/raiox_futebol" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://x.com/raiox_futebol" target="_blank" rel="noopener noreferrer">X (Twitter)</a> · @raiox_futebol</p>
+</div>
+<div class="topo-conteudo">
+  <a class="marca" href="../index.html"><img class="carimbo" src="../_file/estatico/carimbo.5c5343e5.png" alt="" width="40" height="40"><strong>Raio-X Futebol de Mulheres</strong></a>
+  <nav aria-label="Seções"><a href="../competicoes/index.html">Competições</a><a href="../estadios/index.html">Estádios</a><a href="../clubes/index.html">Clubes</a><a href="../confrontos.html">Confrontos</a><a href="../jogadoras/index.html">Jogadoras</a><a href="../comissao/index.html">Comissão Técnica</a><a href="../arbitragem/index.html">Árbitras</a><a href="../emissoras/index.html">Emissoras</a><a href="../preservacao/index.html">Preservação</a><a href="../viz/index.html">Viz</a><a href="./index.html" aria-current="page">Gráficos</a></nav>
+</div>
+</header>
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:f6c1f07c:--></div>
+<div class="destaque">
+  <h1>Gráficos: laboratório</h1>
+  <p>Tipos de gráfico com dados reais do banco, para avaliar antes de levar às páginas. Só em desenvolvimento.</p>
+  <p><a class="botao" href="./clube.html">Veja a página de clube do piloto →</a></p>
+</div>
+<h2 id="1-mapa-de-calor-gols-por-minuto" tabindex="-1"><a class="observablehq-header-anchor" href="#1-mapa-de-calor-gols-por-minuto">1. Mapa de calor: gols por minuto</a></h2>
+<p>Cada célula é uma faixa de 5 minutos de um tempo, mais os acréscimos; a cor é a parte dos gols do ano que saiu naquela faixa. Todos os gols do jogo, inclusive os contra. Passe o mouse para ver o número.</p>
+<div class="observablehq observablehq--block"><!--:d02b02c3:--></div>
+<h2 id="2-waffle-jogos-com-e-sem-sumula" tabindex="-1"><a class="observablehq-header-anchor" href="#2-waffle-jogos-com-e-sem-sumula">2. Waffle: jogos com e sem súmula</a></h2>
+<p>Cada quadradinho é um jogo. Em vermelho, os jogos sem súmula no acervo. As temporadas que a CBF não publica (A1 2013 a 2016) ficam de fora, porque o número de jogos delas é desconhecido.</p>
+<div class="observablehq observablehq--block"><!--:3db7a486:--></div>
+<h2 id="3-bump-chart-a-classificacao-rodada-a-rodada" tabindex="-1"><a class="observablehq-header-anchor" href="#3-bump-chart-a-classificacao-rodada-a-rodada">3. Bump chart: a classificação rodada a rodada</a></h2>
+<p>A posição de cada clube ao fim de cada rodada da 1ª fase do Brasileiro A1 2026 (critérios de desempate provisórios do site: pontos, vitórias, saldo, gols pró). Escolha um clube para destacar a linha dele.</p>
+<div class="observablehq observablehq--block"><!--:dcc27ac8:--></div>
+<div class="observablehq observablehq--block"><!--:ec2faa6f:--></div>
+<h2 id="4-enxame-de-pontos-aproveitamento-dos-clubes-em-cada-edicao-do-a1" tabindex="-1"><a class="observablehq-header-anchor" href="#4-enxame-de-pontos-aproveitamento-dos-clubes-em-cada-edicao-do-a1">4. Enxame de pontos: aproveitamento dos clubes em cada edição do A1</a></h2>
+<p>Cada ponto é um clube numa edição, posicionado pelo aproveitamento (pontos ganhos sobre os possíveis, em todas as fases; W.O. conta, cancelado não). Em destaque, o campeão. Passe o mouse para ver o clube.</p>
+<div class="observablehq observablehq--block"><!--:d78b3353:--></div>
+<h2 id="5-diagrama-de-venn-campeoes-das-divisoes-do-adulto" tabindex="-1"><a class="observablehq-header-anchor" href="#5-diagrama-de-venn-campeoes-das-divisoes-do-adulto">5. Diagrama de Venn: campeões das divisões do adulto</a></h2>
+<p>Um conjunto por divisão (A1, A2, A3), com a escala de opacidade do adulto usada no site. O clube fica na região de todas as divisões que já venceu. Embaixo, a tabela com os anos.</p>
+<div class="observablehq observablehq--block"><!--:33a99da0:--></div>
+<h2 id="6-sankey-trocas-de-atletas-entre-clubes-do-a1-de-2025-para-2026" tabindex="-1"><a class="observablehq-header-anchor" href="#6-sankey-trocas-de-atletas-entre-clubes-do-a1-de-2025-para-2026">6. Sankey: trocas de atletas entre clubes do A1, de 2025 para 2026</a></h2>
+<p>Cada faixa liga o clube de uma atleta no A1 2025 (à esquerda) ao clube dela no A1 2026 (à direita); a largura é o número de atletas. Entram só as atletas que jogaram (em campo) pelos dois anos do A1 por clubes diferentes. A atleta que foi para um clube fora do A1, ou que parou de jogar, não aparece. Em cada ano, o clube da atleta é aquele pelo qual ela mais jogou. Escolha um clube para ver para onde foram as atletas que saíram dele.</p>
+<div class="observablehq observablehq--block"><!--:d45b640c:--></div>
+<div class="observablehq observablehq--block"><!--:898cbd38:--></div>
+</main>
+<footer id="observablehq-footer">
+<div><p class="rodape-conteudo">Raio-X Futebol de Mulheres · dados oficiais da CBF · cobertura do banco de dados: 2026 · atualizado em 19/12/2026 10:32</p></div>
+</footer>
+</div>
+</body>
+</html>

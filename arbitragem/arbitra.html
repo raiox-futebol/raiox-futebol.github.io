@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Árbitras · Raio-X Futebol de Mulheres</title>
+
+<link rel="preload" as="style" href="../_import/estilo.ee9d6818.css">
+<link rel="stylesheet" type="text/css" href="../_import/estilo.ee9d6818.css">
+<link rel="modulepreload" href="../_observablehq/client.32764a53.js">
+<link rel="modulepreload" href="../_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="../_observablehq/stdlib.bff11564.js">
+<link rel="modulepreload" href="../_import/components/pecas.96a8d53e.js">
+<link rel="modulepreload" href="../_import/components/pessoa.11eb781a.js">
+<link rel="modulepreload" href="../_import/components/formato.8289f1f3.js">
+<link rel="modulepreload" href="../_npm/htl@1.0.0/11521f02.js">
+<link rel="modulepreload" href="../_import/components/graficos.05c24154.js">
+<link rel="modulepreload" href="../_npm/@observablehq/plot@0.6.19/2e9f152c.js">
+<link rel="modulepreload" href="../_npm/d3@7.9.2/172963d6.js">
+<link rel="modulepreload" href="../_npm/d3-array@3.2.5/52d144d7.js">
+<link rel="modulepreload" href="../_npm/d3-axis@3.0.1/c0e5fbdf.js">
+<link rel="modulepreload" href="../_npm/d3-brush@3.0.1/321ca391.js">
+<link rel="modulepreload" href="../_npm/d3-chord@3.0.2/468a53d3.js">
+<link rel="modulepreload" href="../_npm/d3-color@3.1.1/91613843.js">
+<link rel="modulepreload" href="../_npm/d3-contour@4.0.3/8e79d948.js">
+<link rel="modulepreload" href="../_npm/d3-delaunay@6.0.6/d6c84ddb.js">
+<link rel="modulepreload" href="../_npm/d3-dispatch@3.0.2/a70bd0ef.js">
+<link rel="modulepreload" href="../_npm/d3-drag@3.0.1/47229f37.js">
+<link rel="modulepreload" href="../_npm/d3-dsv@3.0.2/4a4147a2.js">
+<link rel="modulepreload" href="../_npm/d3-ease@3.0.2/ca4f77fd.js">
+<link rel="modulepreload" href="../_npm/d3-fetch@3.0.2/eef84249.js">
+<link rel="modulepreload" href="../_npm/d3-force@3.0.1/c1b23a7b.js">
+<link rel="modulepreload" href="../_npm/d3-format@3.1.3/b1442952.js">
+<link rel="modulepreload" href="../_npm/d3-geo@3.1.2/e07dc79e.js">
+<link rel="modulepreload" href="../_npm/d3-hierarchy@3.1.3/d3b0a1aa.js">
+<link rel="modulepreload" href="../_npm/d3-interpolate@3.0.2/6de199be.js">
+<link rel="modulepreload" href="../_npm/d3-path@3.1.1/9eb769d3.js">
+<link rel="modulepreload" href="../_npm/d3-polygon@3.0.2/93595b54.js">
+<link rel="modulepreload" href="../_npm/d3-quadtree@3.0.2/80bafd54.js">
+<link rel="modulepreload" href="../_npm/d3-random@3.0.2/8bf3f736.js">
+<link rel="modulepreload" href="../_npm/d3-scale@4.0.3/d15d690b.js">
+<link rel="modulepreload" href="../_npm/d3-scale-chromatic@3.1.1/287966da.js">
+<link rel="modulepreload" href="../_npm/d3-selection@3.0.1/c4158eb5.js">
+<link rel="modulepreload" href="../_npm/d3-shape@3.2.1/a41eab18.js">
+<link rel="modulepreload" href="../_npm/d3-time@3.1.1/acaa76bc.js">
+<link rel="modulepreload" href="../_npm/d3-time-format@4.1.1/d561e9cd.js">
+<link rel="modulepreload" href="../_npm/d3-timer@3.0.2/ea7e7cf7.js">
+<link rel="modulepreload" href="../_npm/d3-transition@3.0.2/f861168f.js">
+<link rel="modulepreload" href="../_npm/d3-zoom@3.0.1/c1f09323.js">
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QZ8F2M42MD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QZ8F2M42MD');
+</script>
+<meta name="description" content="Dados oficiais sobre o futebol de mulheres no Brasil">
+<link rel="icon" type="image/png" href="../_file/estatico/favicon.5df2eec0.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<script type="module">
+
+import {define} from "../_observablehq/client.32764a53.js";
+import {registerFile} from "../_observablehq/stdlib.bff11564.js";
+
+registerFile("../data/site.json", {"name":"../data/site.json","mimeType":"application/json","path":"../_file/data/site.fff061e4.json","lastModified":1797687256548,"size":11090});
+
+define({id: "2ffd5896", inputs: ["FileAttachment"], outputs: ["pecas","cabecalhoIndividual","metadados","dadosDaPessoa","pessoaNaoEncontrada","porcentagem","site"], body: async (FileAttachment) => {
+const [{pecas, cabecalhoIndividual, metadados}, {dadosDaPessoa, pessoaNaoEncontrada}, {porcentagem}] = await Promise.all([import("../_import/components/pecas.96a8d53e.js"), import("../_import/components/pessoa.11eb781a.js"), import("../_import/components/formato.8289f1f3.js")]);
+// Página de profissional de arbitragem: uma página para todas, que mostra
+// a do endereço (arbitra.html?maria-silva; components/pessoa.js). Dados: /dados/arbitragem/<nome>.json
+// (grava_pessoas.py, gera_site.contextos_de_oficiais) e src/data/site.json.py.
+const site = FileAttachment("../data/site.json").json();
+return {pecas,cabecalhoIndividual,metadados,dadosDaPessoa,pessoaNaoEncontrada,porcentagem,site};
+}});
+
+define({id: "6ce5eb9d", inputs: ["dadosDaPessoa"], outputs: ["p"], body: async (dadosDaPessoa) => {
+const p = await dadosDaPessoa("arbitragem");
+return {p};
+}});
+
+define({id: "6f4b8657", inputs: ["p","display","pessoaNaoEncontrada","pecas","site","metadados","cabecalhoIndividual","html","porcentagem"], body: (p,display,pessoaNaoEncontrada,pecas,site,metadados,cabecalhoIndividual,html,porcentagem) => {
+if (!p) display(pessoaNaoEncontrada("Árbitras"));
+else {
+  const m = pecas(site, p.links ?? {});
+  const {oficial, totais, principal: pr} = p;
+  metadados(`${oficial.nome} · Árbitras`, `Os jogos de ${oficial.nome} na arbitragem dos Brasileiros Femininos`);
+  display(cabecalhoIndividual("Árbitras", oficial.nome, `${oficial.uf} · ${oficial.categoria || "categoria não informada"}`));
+
+  const comoPrincipal = pr ? html`<section id="arbitra-principal">
+  <h2 class="titulo-de-secao">Como árbitra principal</h2>
+  <p>
+    ${pr.jogos} jogo${pr.jogos > 1 ? "s" : ""} como árbitra principal.
+    ${pr.com_var ? `${pr.com_var} com VAR.` : ""}
+    Em ${pr.uf_de_clube} (${porcentagem(pr.uf_de_clube, pr.jogos)}), a UF dela era a de um dos clubes.
+  </p>
+  <p>
+    ${pr.sem_sumula ? html.fragment`<strong class="alerta">${pr.sem_sumula} jogo${pr.sem_sumula > 1 ? "s" : ""} sem súmula</strong> no acervo público da CBF.`
+      : "Todos os jogos têm súmula no acervo público da CBF."}
+    A árbitra principal assina a súmula. <a href="/preservacao/index.html">Veja a Preservação</a>.
+  </p>
+  ${pr.medias.jogos ? html.fragment`<h3>Cartões, pênaltis e acréscimos</h3>
+  ${m.tabelaDeMedias(pr.medias, {rotulo: "Nos jogos dela", comparacao: pr.medias_das_edicoes, rotuloComparacao: "Nas mesmas edições"})}
+  <p class="nota">"Nas mesmas edições": todos os jogos das edições em que ela foi árbitra principal, os dela incluídos.</p>` : ""}
+</section>` : "";
+
+  const colegas = p.colegas.length ? html`<section id="colegas">
+  <h2 class="titulo-de-secao">Com quem trabalhou</h2>
+  <p>As pessoas que mais estiveram na mesma equipe de arbitragem, em qualquer função.</p>
+  <div class="tabela-rolavel">
+  <table>
+    <thead><tr><th scope="col">Nome</th><th scope="col">UF</th><th scope="col" class="num">Jogos juntas</th></tr></thead>
+    <tbody>${p.colegas.map((l) => html`<tr><th scope="row">${m.oficial(l.id_oficial, l.nome)}</th><td>${l.uf}</td><td class="num">${l.jogos}</td></tr>`)}</tbody>
+  </table>
+  </div>
+</section>` : "";
+
+  display(html`<div class="categoria-geral">
+<nav class="sumario" aria-label="Nesta página">
+  <a href="#dados-gerais">Dados gerais</a>
+  ${pr ? html`<a href="#arbitra-principal">Como árbitra principal</a>` : ""}
+  <a href="#edicoes">Edições</a>
+  ${p.colegas.length ? html`<a href="#colegas">Com quem trabalhou</a>` : ""}
+</nav>
+
+${m.secaoIncompletude()}
+
+<section id="dados-gerais">
+  <h2 class="titulo-de-secao">Dados gerais</h2>
+  ${m.totaisIndividuais([
+    [totais.jogos, "jogo", "jogos"],
+    [totais.edicoes, "edição", "edições"],
+    [totais.funcoes, "função", "funções"]
+  ])}
+  <p><strong>Carreira:</strong> ${p.carreira.map((c) => `${c.funcao} desde ${c.desde}`).join(" · ")}</p>
+  <h3>Funções</h3>
+  <div class="tabela-rolavel">
+  <table>
+    <thead><tr><th scope="col">Função</th><th scope="col" class="num">Jogos</th></tr></thead>
+    <tbody>${p.por_funcao.map((l) => html`<tr><th scope="row">${l.funcao}</th><td class="num">${l.jogos}</td></tr>`)}</tbody>
+  </table>
+  </div>
+  <p class="nota">Categoria informada pela CBF. Carreira: o primeiro ano em cada função no banco, que começa em 2017.</p>
+</section>
+
+${comoPrincipal}
+
+<section id="edicoes">
+  <h2 class="titulo-de-secao">Edições</h2>
+  <div class="tabela-rolavel">
+  <table>
+    <thead><tr><th scope="col">Edição</th><th scope="col" class="num">Jogos</th><th scope="col">Funções</th></tr></thead>
+    <tbody>${p.por_edicao.map((l) => html`<tr>
+      <th scope="row">${m.linkDaEdicao(l.competicao, l.ano)}</th>
+      <td class="num">${l.jogos}</td>
+      <td>${l.funcoes.map((f) => `${f.funcao} (${f.jogos})`).join(", ")}</td>
+    </tr>`)}</tbody>
+  </table>
+  </div>
+</section>
+
+${colegas}
+</div>`);
+}
+}});
+
+</script>
+</head>
+<body>
+<div id="observablehq-center">
+<header id="observablehq-header">
+<div class="faixa-redes">
+  <p><a href="https://instagram.com/raiox_futebol" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://x.com/raiox_futebol" target="_blank" rel="noopener noreferrer">X (Twitter)</a> · @raiox_futebol</p>
+</div>
+<div class="topo-conteudo">
+  <a class="marca" href="../index.html"><img class="carimbo" src="../_file/estatico/carimbo.5c5343e5.png" alt="" width="40" height="40"><strong>Raio-X Futebol de Mulheres</strong></a>
+  <nav aria-label="Seções"><a href="../competicoes/index.html">Competições</a><a href="../estadios/index.html">Estádios</a><a href="../clubes/index.html">Clubes</a><a href="../confrontos.html">Confrontos</a><a href="../jogadoras/index.html">Jogadoras</a><a href="../comissao/index.html">Comissão Técnica</a><a href="./index.html" aria-current="page">Árbitras</a><a href="../emissoras/index.html">Emissoras</a><a href="../preservacao/index.html">Preservação</a><a href="../viz/index.html">Viz</a><a href="../graficos/index.html">Gráficos</a></nav>
+</div>
+</header>
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:2ffd5896:--></div>
+<div class="observablehq observablehq--block"><!--:6ce5eb9d:--></div>
+<div class="observablehq observablehq--block"><!--:6f4b8657:--></div>
+</main>
+<footer id="observablehq-footer">
+<div><p class="rodape-conteudo">Raio-X Futebol de Mulheres · dados oficiais da CBF · cobertura do banco de dados: 2026 · atualizado em 19/12/2026 10:32</p></div>
+</footer>
+</div>
+</body>
+</html>

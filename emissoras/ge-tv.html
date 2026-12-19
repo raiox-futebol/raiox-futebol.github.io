@@ -1,212 +1,170 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html>
 <head>
-  <meta charset="utf-8">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QZ8F2M42MD"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'G-QZ8F2M42MD');
-  </script>
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>GE TV · Emissoras · Raio-X Futebol de Mulheres</title>
-  <meta name="description" content="Os jogos dos Brasileiros Femininos com GE TV">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
-  <style>
-:root {
-  --filme-fundo: #0B1118;
-  --filme-texto: #E8EEF3;
-  --filme-texto-secundario: #C9D3DC;
-  --filme-apoio: #8D9CAA;
-  --filme-linha: #26333F;
-  --filme-vazio: #1C2732;
-  --filme-destaque-texto: #7FD3F5;
-  --laudo-fundo: #F4F6F8;
-  --laudo-texto: #0F1A24;
-  --laudo-texto-secundario: #33424F;
-  --laudo-apoio: #56677A;
-  --laudo-linha: #D6DDE3;
-  --laudo-vazio: #E1E7EC;
-  --laudo-destaque-texto: #0B7FAE;
-  --cor-contraste: #0B7FAE;
-  --cor-alerta: #D9472B;
-  --cor-violeta: #6E4FD8;
-  --cor-ambar: #B7791F;
-  --cor-rosa: #C0407F;
-  --cor-mostarda: #977A0C;
-  --cor-indigo: #4A63D0;
-  --cor-turquesa: #0A8F7F;
-  --fonte-texto: &#39;IBM Plex Sans&#39;, system-ui, sans-serif;
-  --fonte-mono: &#39;IBM Plex Mono&#39;, ui-monospace, monospace;
-}
-  </style>
-  <link rel="stylesheet" href="../estatico/estilo.css">
-  <link rel="icon" type="image/png" href="../estatico/favicon.png">
-</head>
-<body>
-  <header class="topo">
-    <div class="faixa-redes">
-      <p><a href="https://instagram.com/raiox_futebol">Instagram</a> · <a href="https://x.com/raiox_futebol">X (Twitter)</a> · @raiox_futebol</p>
-    </div>
-    <div class="topo-conteudo">
-      <a class="marca" href="../index.html"><img class="carimbo" src="../estatico/carimbo.png" alt="" width="40" height="40"><strong>Raio-X Futebol de Mulheres</strong></a>
-      <nav aria-label="Seções">
-        <a href="../competicoes/index.html">Competições</a>
-        <a href="../estadios/index.html">Estádios</a>
-        <a href="../clubes/index.html">Clubes</a>
-        <a href="../jogadoras/index.html">Jogadoras</a>
-        <a href="../comissao/index.html">Comissão Técnica</a>
-        <a href="../arbitragem/index.html">Árbitras</a>
-        <a href="../emissoras/index.html" aria-current="page">Emissoras</a>
-        <a href="../preservacao/index.html">Preservação</a>
-        <a href="../viz/index.html">Viz</a>
-      </nav>
-    </div>
-<div class="destaque">
-  <p class="voltar"><a href="index.html">← Emissoras</a></p>
-  <h1>GE TV</h1>
-<p class="apoio-individual">09/10/2019 a 03/10/2026</p></div>
-  </header>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<meta name="generator" content="Observable Framework v1.13.4">
+<title>Emissoras · Raio-X Futebol de Mulheres</title>
 
-  <main>
-<div class="categoria-geral">
+<link rel="preload" as="style" href="../_import/estilo.ee9d6818.css">
+<link rel="stylesheet" type="text/css" href="../_import/estilo.ee9d6818.css">
+<link rel="modulepreload" href="../_observablehq/client.32764a53.js">
+<link rel="modulepreload" href="../_observablehq/runtime.13bc3751.js">
+<link rel="modulepreload" href="../_observablehq/stdlib.bff11564.js">
+<link rel="modulepreload" href="../_import/components/pecas.96a8d53e.js">
+<link rel="modulepreload" href="../_import/components/formato.8289f1f3.js">
+<link rel="modulepreload" href="../_npm/htl@1.0.0/11521f02.js">
+<link rel="modulepreload" href="../_import/components/graficos.05c24154.js">
+<link rel="modulepreload" href="../_npm/@observablehq/plot@0.6.19/2e9f152c.js">
+<link rel="modulepreload" href="../_npm/d3@7.9.2/172963d6.js">
+<link rel="modulepreload" href="../_npm/d3-array@3.2.5/52d144d7.js">
+<link rel="modulepreload" href="../_npm/d3-axis@3.0.1/c0e5fbdf.js">
+<link rel="modulepreload" href="../_npm/d3-brush@3.0.1/321ca391.js">
+<link rel="modulepreload" href="../_npm/d3-chord@3.0.2/468a53d3.js">
+<link rel="modulepreload" href="../_npm/d3-color@3.1.1/91613843.js">
+<link rel="modulepreload" href="../_npm/d3-contour@4.0.3/8e79d948.js">
+<link rel="modulepreload" href="../_npm/d3-delaunay@6.0.6/d6c84ddb.js">
+<link rel="modulepreload" href="../_npm/d3-dispatch@3.0.2/a70bd0ef.js">
+<link rel="modulepreload" href="../_npm/d3-drag@3.0.1/47229f37.js">
+<link rel="modulepreload" href="../_npm/d3-dsv@3.0.2/4a4147a2.js">
+<link rel="modulepreload" href="../_npm/d3-ease@3.0.2/ca4f77fd.js">
+<link rel="modulepreload" href="../_npm/d3-fetch@3.0.2/eef84249.js">
+<link rel="modulepreload" href="../_npm/d3-force@3.0.1/c1b23a7b.js">
+<link rel="modulepreload" href="../_npm/d3-format@3.1.3/b1442952.js">
+<link rel="modulepreload" href="../_npm/d3-geo@3.1.2/e07dc79e.js">
+<link rel="modulepreload" href="../_npm/d3-hierarchy@3.1.3/d3b0a1aa.js">
+<link rel="modulepreload" href="../_npm/d3-interpolate@3.0.2/6de199be.js">
+<link rel="modulepreload" href="../_npm/d3-path@3.1.1/9eb769d3.js">
+<link rel="modulepreload" href="../_npm/d3-polygon@3.0.2/93595b54.js">
+<link rel="modulepreload" href="../_npm/d3-quadtree@3.0.2/80bafd54.js">
+<link rel="modulepreload" href="../_npm/d3-random@3.0.2/8bf3f736.js">
+<link rel="modulepreload" href="../_npm/d3-scale@4.0.3/d15d690b.js">
+<link rel="modulepreload" href="../_npm/d3-scale-chromatic@3.1.1/287966da.js">
+<link rel="modulepreload" href="../_npm/d3-selection@3.0.1/c4158eb5.js">
+<link rel="modulepreload" href="../_npm/d3-shape@3.2.1/a41eab18.js">
+<link rel="modulepreload" href="../_npm/d3-time@3.1.1/acaa76bc.js">
+<link rel="modulepreload" href="../_npm/d3-time-format@4.1.1/d561e9cd.js">
+<link rel="modulepreload" href="../_npm/d3-timer@3.0.2/ea7e7cf7.js">
+<link rel="modulepreload" href="../_npm/d3-transition@3.0.2/f861168f.js">
+<link rel="modulepreload" href="../_npm/d3-zoom@3.0.1/c1f09323.js">
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-QZ8F2M42MD"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-QZ8F2M42MD');
+</script>
+<meta name="description" content="Dados oficiais sobre o futebol de mulheres no Brasil">
+<link rel="icon" type="image/png" href="../_file/estatico/favicon.5df2eec0.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=IBM+Plex+Sans:wght@400;500;600;700&amp;display=swap">
+<script type="module">
+
+import {define} from "../_observablehq/client.32764a53.js";
+import {registerFile} from "../_observablehq/stdlib.bff11564.js";
+
+registerFile("../data/emissoras/ge-tv.json", {"name":"../data/emissoras/ge-tv.json","mimeType":"application/json","path":"../_file/data/emissoras/ge-tv.f7543bd1.json","lastModified":1797687303851,"size":603});
+registerFile("../data/site.json", {"name":"../data/site.json","mimeType":"application/json","path":"../_file/data/site.fff061e4.json","lastModified":1797687256548,"size":11090});
+
+define({id: "28bca044", inputs: ["FileAttachment"], outputs: ["pecas","cabecalhoIndividual","metadados","notaSemEmissora","dataBR","milhar","porcentagem","site","e"], body: async (FileAttachment) => {
+const [{pecas, cabecalhoIndividual, metadados, notaSemEmissora}, {dataBR, milhar, porcentagem}] = await Promise.all([import("../_import/components/pecas.96a8d53e.js"), import("../_import/components/formato.8289f1f3.js")]);
+// Uma página por emissora (parâmetro `emissora`: o nome da página, "sportv"). "Sem emissora" tem página própria,
+// como uma emissora: os rótulos dizem "sem emissora" em vez de "com <emissora>". Dados: src/data/emissoras.zip.py
+// (gera_site.contexto_de_emissoras) e src/data/site.json.py.
+const site = FileAttachment("../data/site.json").json();
+const e = FileAttachment("../data/emissoras/ge-tv.json").json();
+return {pecas,cabecalhoIndividual,metadados,notaSemEmissora,dataBR,milhar,porcentagem,site,e};
+}});
+
+define({id: "0473194f", inputs: ["pecas","site","e","metadados","display","cabecalhoIndividual","dataBR"], outputs: ["m","sem","comAEmissora","totais"], body: (pecas,site,e,metadados,display,cabecalhoIndividual,dataBR) => {
+const m = pecas(site);
+const sem = e.emissora === site.sem_emissora;
+const comAEmissora = sem ? "sem emissora" : `com ${e.emissora}`;
+const {totais} = e;
+metadados(`${e.emissora} · Emissoras`, `Os jogos dos Brasileiros Femininos ${comAEmissora}`);
+display(cabecalhoIndividual("Emissoras", e.emissora,
+  `${dataBR(e.primeiro_jogo)}${e.ultimo_jogo !== e.primeiro_jogo ? ` a ${dataBR(e.ultimo_jogo)}` : ""}`));
+return {m,sem,comAEmissora,totais};
+}});
+
+define({id: "2f493ba7", inputs: ["html","milhar","porcentagem","display","m","totais","comAEmissora","e","sem","notaSemEmissora"], outputs: ["parte"], body: (html,milhar,porcentagem,display,m,totais,comAEmissora,e,sem,notaSemEmissora) => {
+// "3 de 10 (30%)": os jogos com a emissora e o total do ano ou da edição
+const parte = (jogos, total) => html.fragment`${jogos} de ${milhar(total)} <span class="pct">(${porcentagem(jogos, total)})</span>`;
+
+display(html`<div class="categoria-geral">
 <nav class="sumario" aria-label="Nesta página">
   <a href="#dados-gerais">Dados gerais</a>
   <a href="#edicoes">Edições</a>
   <a href="#clubes">Clubes</a>
 </nav>
 
-<section id="incompletude" class="incompletude">
-  <div class="incompletude-texto">
-    <h2>Incompletude: a falta de súmulas compromete os dados</h2>
-    <p>Acesse a aba <a href="../preservacao/index.html">Preservação</a> e saiba mais</p>
-  </div>
-  <ol class="incompletude-anos">
-    <li title="2013: a CBF não publica nada desta temporada (falta 100%)">
-      <span class="incompletude-ano">2013</span>
-      <span class="incompletude-barra" style="--p: 100%"></span>
-    </li>
-    <li title="2014: a CBF não publica nada desta temporada (falta 100%)">
-      <span class="incompletude-ano">2014</span>
-      <span class="incompletude-barra" style="--p: 100%"></span>
-    </li>
-    <li title="2015: a CBF não publica nada desta temporada (falta 100%)">
-      <span class="incompletude-ano">2015</span>
-      <span class="incompletude-barra" style="--p: 100%"></span>
-    </li>
-    <li title="2016: a CBF não publica nada desta temporada (falta 100%)">
-      <span class="incompletude-ano">2016</span>
-      <span class="incompletude-barra" style="--p: 100%"></span>
-    </li>
-    <li title="2017: 62 de 188 jogos sem súmula (33%)">
-      <span class="incompletude-ano">2017</span>
-      <span class="incompletude-barra" style="--p: 33.0%"></span>
-    </li>
-    <li title="2018: 78 de 201 jogos sem súmula (39%)">
-      <span class="incompletude-ano">2018</span>
-      <span class="incompletude-barra" style="--p: 38.8%"></span>
-    </li>
-    <li title="2019: 0 de 366 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2019</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2020: 1 de 366 jogos sem súmula (&lt;1%)">
-      <span class="incompletude-ano">2020</span>
-      <span class="incompletude-barra" style="--p: 0.3%"></span>
-    </li>
-    <li title="2021: 0 de 366 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2021</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2022: 0 de 372 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2022</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2023: 0 de 404 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2023</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2024: 0 de 408 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2024</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2025: 0 de 452 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2025</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-    <li title="2026: 0 de 599 jogos sem súmula (0%)">
-      <span class="incompletude-ano">2026</span>
-      <span class="incompletude-barra" style="--p: 0.0%"></span>
-    </li>
-  </ol>
-</section>
-
+${m.secaoIncompletude()}
 
 <section id="dados-gerais">
   <h2 class="titulo-de-secao">Dados gerais</h2>
-  <ul class="totais">
-  <li><strong>11</strong> <span>jogos</span></li>
-  <li><strong>2</strong> <span>edições</span></li>
-  <li><strong>6</strong> <span>clubes</span></li>
-  <li><strong>9</strong> <span>estádios</span></li>
-</ul>
-
+  ${m.totaisIndividuais([
+    [totais.jogos, "jogo", "jogos"],
+    [totais.edicoes, "edição", "edições"],
+    [totais.clubes, "clube", "clubes"],
+    [totais.estadios, "estádio", "estádios"]
+  ])}
   <h3>Por ano</h3>
   <div class="tabela-rolavel">
   <table>
-    <thead><tr><th scope="col">Ano</th><th scope="col" class="num">Jogos com GE TV</th></tr></thead>
-    <tbody>
-      <tr><th scope="row">2019</th><td class="num">2 de 366 <span class="pct">(&lt;1%)</span></td></tr>
-      <tr><th scope="row">2026</th><td class="num">9 de 599 <span class="pct">(2%)</span></td></tr>
-    </tbody>
+    <thead><tr><th scope="col">Ano</th><th scope="col" class="num">Jogos ${comAEmissora}</th></tr></thead>
+    <tbody>${e.por_ano.map((l) => html`<tr><th scope="row">${l.ano}</th><td class="num">${parte(l.jogos, l.do_ano)}</td></tr>`)}</tbody>
   </table>
   </div>
   <p class="nota">De todos os jogos do ano, em todas as competições.</p>
+  ${sem ? notaSemEmissora() : ""}
 </section>
 
 <section id="edicoes">
   <h2 class="titulo-de-secao">Edições</h2>
   <div class="tabela-rolavel">
   <table>
-    <thead><tr><th scope="col">Edição</th><th scope="col" class="num">Jogos com GE TV</th></tr></thead>
-    <tbody>
-      <tr><th scope="row"><a href="../competicoes/2019_brasileiro-sub-18.html">Sub-18 2019</a></th><td class="num">2 de 90 <span class="pct">(2%)</span></td></tr>
-      <tr><th scope="row"><a href="../competicoes/2026_brasileiro-a1.html">A1 2026</a></th><td class="num">9 de 167 <span class="pct">(5%)</span></td></tr>
-    </tbody>
+    <thead><tr><th scope="col">Edição</th><th scope="col" class="num">Jogos ${comAEmissora}</th></tr></thead>
+    <tbody>${e.por_edicao.map((l) => html`<tr><th scope="row">${m.linkDaEdicao(l.competicao, l.ano)}</th><td class="num">${parte(l.jogos, l.da_edicao)}</td></tr>`)}</tbody>
   </table>
   </div>
 </section>
 
 <section id="clubes">
   <h2 class="titulo-de-secao">Clubes</h2>
-  <p>Os clubes dos jogos com GE TV, como mandante ou visitante.</p>
+  <p>Os clubes dos jogos ${comAEmissora}, como mandante ou visitante.</p>
   <div class="tabela-rolavel">
   <table>
     <thead><tr><th scope="col">Clube</th><th scope="col" class="num">Jogos</th></tr></thead>
-    <tbody>
-      <tr><th scope="row"><a class="link-clube" href="../clubes/corinthians.html">Corinthians</a></th><td class="num">6</td></tr>
-      <tr><th scope="row"><a class="link-clube" href="../clubes/sao-paulo.html">Sao Paulo</a></th><td class="num">6</td></tr>
-      <tr><th scope="row"><a class="link-clube" href="../clubes/flamengo-rj.html">Flamengo-RJ</a></th><td class="num">4</td></tr>
-      <tr><th scope="row"><a class="link-clube" href="../clubes/internacional.html">Internacional</a></th><td class="num">3</td></tr>
-      <tr><th scope="row"><a class="link-clube" href="../clubes/ferroviaria.html">Ferroviaria</a></th><td class="num">2</td></tr>
-      <tr><th scope="row"><a class="link-clube" href="../clubes/palmeiras.html">Palmeiras</a></th><td class="num">1</td></tr>
-    </tbody>
+    <tbody>${e.clubes.map((l) => html`<tr><th scope="row">${m.clube(l.clube)}</th><td class="num">${l.jogos}</td></tr>`)}</tbody>
   </table>
   </div>
 </section>
+</div>`);
+return {parte};
+}});
+
+</script>
+</head>
+<body>
+<div id="observablehq-center">
+<header id="observablehq-header">
+<div class="faixa-redes">
+  <p><a href="https://instagram.com/raiox_futebol" target="_blank" rel="noopener noreferrer">Instagram</a> · <a href="https://x.com/raiox_futebol" target="_blank" rel="noopener noreferrer">X (Twitter)</a> · @raiox_futebol</p>
 </div>
-  </main>
-
-  <footer class="rodape">
-    <p class="rodape-conteudo">Raio-X Futebol de Mulheres · dados oficiais da CBF · cobertura do banco de dados: 2026 · atualizado em 18/12/2026 14:00</p>
-  </footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/vega@5"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vega-lite@5"></script>
-  <script src="https://cdn.jsdelivr.net/npm/vega-embed@6"></script>
-  <script src="../estatico/graficos.js"></script>
+<div class="topo-conteudo">
+  <a class="marca" href="../index.html"><img class="carimbo" src="../_file/estatico/carimbo.5c5343e5.png" alt="" width="40" height="40"><strong>Raio-X Futebol de Mulheres</strong></a>
+  <nav aria-label="Seções"><a href="../competicoes/index.html">Competições</a><a href="../estadios/index.html">Estádios</a><a href="../clubes/index.html">Clubes</a><a href="../confrontos.html">Confrontos</a><a href="../jogadoras/index.html">Jogadoras</a><a href="../comissao/index.html">Comissão Técnica</a><a href="../arbitragem/index.html">Árbitras</a><a href="./index.html" aria-current="page">Emissoras</a><a href="../preservacao/index.html">Preservação</a><a href="../viz/index.html">Viz</a><a href="../graficos/index.html">Gráficos</a></nav>
+</div>
+</header>
+<main id="observablehq-main" class="observablehq">
+<div class="observablehq observablehq--block"><!--:28bca044:--></div>
+<div class="observablehq observablehq--block"><!--:0473194f:--></div>
+<div class="observablehq observablehq--block"><!--:2f493ba7:--></div>
+</main>
+<footer id="observablehq-footer">
+<div><p class="rodape-conteudo">Raio-X Futebol de Mulheres · dados oficiais da CBF · cobertura do banco de dados: 2026 · atualizado em 19/12/2026 10:32</p></div>
+</footer>
+</div>
 </body>
 </html>
